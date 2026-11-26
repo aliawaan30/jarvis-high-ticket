@@ -3,7 +3,7 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-15.1
+Version: 2026-11-27.1
 
 # Jarvis Solution Design
 
@@ -91,8 +91,9 @@ In chat, lead with a short summary under 200 words: what to build, the verdict, 
 
 Offer these, do not run them unasked:
 1. Build the proposal from this design (jarvis-proposal-builder).
-2. Write the message to the client that clears the open questions.
-3. Send the quote request to a developer (Module 7, Find and Vet Developers).
+2. Build the call two demo of section 3 (jarvis-workflow-demo).
+3. Write the message to the client that clears the open questions.
+4. Send the quote request to a developer (Module 7, Find and Vet Developers).
 
 When a real developer quote comes back, update section 6 and 7 with the quote and rerun the price check. Mark the design with a new version and date.
 

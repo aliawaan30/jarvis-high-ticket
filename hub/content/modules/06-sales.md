@@ -3,14 +3,14 @@ module: 6
 slug: sales
 title: Sales
 short: Two calls: find the pain on call one, present and close on call two.
-time: About 30 minutes per deal
-outcome: A call brief after every first call, a solution priced from the problem, and a one page proposal.
+time: About an hour per deal, plus 10 minutes setup
+outcome: A call brief and review after every call, a solution priced from the problem, a one page proposal, a demo for custom builds, and an agreement when they say yes.
 gate: A booked call. You can read ahead before then.
 packs: sales
 missions: 15 to 17
 ---
 
-Every deal follows the same path: call one finds the pain and its cost, Jarvis designs the solution and the proposal, call two presents it and closes. Watch the sales lessons before your first call.
+Every deal follows the same path: call one finds the pain and its cost, Jarvis designs the solution, the proposal and the demo, call two presents it and closes. Watch the sales lessons before your first call.
 
 ## Install Module 6 {2 min}
 
@@ -24,7 +24,7 @@ Every deal follows the same path: call one finds the pain and its cost, Jarvis d
 Install Module 6, Sales, from the attached file. Add every skill inside, replace any older versions, and don't run anything yet. When you're done, show me what you installed and where we start.
 ```
 
-> see: Jarvis lists 3 skills and where to start.
+> see: Jarvis lists 4 skills and where to start.
 > fix: No call booked yet? Install it anyway and read ahead. Jarvis pushes outreach until you have one.
 
 ## Set up call recording {10 min}
@@ -44,10 +44,12 @@ Use the call to close playbook. Set up my call recording first.
 Use the call to close playbook. Here's my call with [business].
 ```
 
-> see: A call brief with the problem, the yearly cost the owner agreed to, and a review with one thing to change.
-> fix: Want a person to review it too? Post the recording in your Discord channel.
+> see: A call brief with the problem and the yearly cost the owner agreed to, and a review scored on 8 points with one thing to change.
+> fix: No number agreed on the call? Jarvis tells you. Get it agreed in a short follow up before any proposal.
 
 ## Design the solution {10 min}
+
+Jarvis usually does this straight after call one. Use this prompt to run it again, for example after the client answers an open question.
 
 What to build, who builds it, what it costs to run, and a price check before you quote.
 
@@ -55,12 +57,14 @@ What to build, who builds it, what it costs to run, and a price check before you
 Use the solution design skill to design the solution for [business].
 ```
 
-> see: Two to four parts, each tied to a problem, with build cost and running cost.
-> fix: Not sure it can be built? Bring it to your weekly technical call before you quote.
+> see: Two to four parts, each tied to a problem, with build cost, running cost and a go, shrink or too small verdict.
+> fix: Not sure it can be built? Send the quote request Jarvis wrote to a developer before you quote.
 
 ## Write the proposal {10 min}
 
-One page, one premium design. Jarvis suggests a price from the problem's yearly cost. You approve it.
+Also done after call one when the price check says go. Use this prompt for a new version.
+
+One page, one premium design. Jarvis suggests a price from 5 to 10 percent of the problem's yearly cost. You approve it.
 
 ```prompt Send to Jarvis
 Use the proposal builder skill to write the proposal for [business].
@@ -68,6 +72,35 @@ Use the proposal builder skill to write the proposal for [business].
 
 > see: A one page proposal and short notes for call two.
 > fix: Price feels wrong? Tell Jarvis your number. It checks it still covers the build.
+
+## Build the demo {15 min} optional
+
+For custom builds. One job and one exception, clickable, on sample data. The first time, Jarvis gives you one message to create your Sales Demos app.
+
+```prompt Send to Jarvis
+Use the workflow demo skill to build the demo for [business].
+```
+
+> see: A link to the demo, a 3 line plan and your talk track.
+> fix: Selling a fixed offer like a receptionist? Skip this. Need a demo website instead? Use the Websites pack.
+
+## Get ready for call two {5 min}
+
+```prompt Send to Jarvis
+Use the call to close playbook. Call two with [business] is tomorrow. Get me ready.
+```
+
+> see: Your presenter notes with their words and numbers, the three objections to expect with answers, and your last three changes to work on.
+> fix: Rehearse the anchor and the silence out loud once before the call.
+
+## After call two {10 min}
+
+```prompt Send to Jarvis
+Use the call to close playbook. Here's my call two with [business].
+```
+
+> see: A review scored on 6 points. On a yes, a one page agreement for you to send. The deal moves to won when the deposit lands.
+> fix: Want a person to look at a call? Post one a week in the Discord sales review channel with one timestamp.
 
 ## Need a demo site to close? optional
 

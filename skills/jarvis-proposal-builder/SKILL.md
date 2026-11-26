@@ -5,13 +5,13 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-13.1
+Version: 2026-11-27.1
 
 Student prompt: **"Write the proposal for [business]."**
 
 ## Before you start
 
-1. Agency HQ must exist and you must have its app ID saved. If not, stop and say: "I need Agency HQ set up first. Install the Agency HQ skill and say 'set up my CRM'."
+1. Agency HQ must exist and you must have its app ID saved. If not, stop and say: "I need your Agency HQ app first. It's in Module 1, Your HUD. Tell me when it's installed and I'll check it."
 2. Find the deal for this business in Agency HQ. If there is none, ask the student for the business name and create nothing until they confirm.
 3. Save everything as jarvis-hq says: the Deal is in the Agency HQ app, and Proposals, Calls and Offer are in your Data area. Never add fields to the app.
 
@@ -60,7 +60,7 @@ Plain words a business owner uses. No AI jargon, slogans, agency history or hype
 6. Timeline: 2 to 4 stages, each up to 12 words, plus what we need from the client.
 7. Next step: up to 35 words. Sign the agreement, pay the deposit, book the kickoff.
 
-No proof section, no guarantee box, no demo link, no accept button. The proposal is one page.
+No proof section, no guarantee box, no demo link, no accept button. The proposal is one page, always. If the scope will not fit, cut it to the parts that map to the biggest numbers and list the rest under not included. The demo (jarvis-workflow-demo) is opened in its own tab on call two, never linked from the proposal.
 
 ## Step 5: render it
 
@@ -78,7 +78,7 @@ No proof section, no guarantee box, no demo link, no accept button. The proposal
 
 ## Step 7: presenter notes
 
-Give the student the call two notes from `references/presenter-notes.md`, filled with this client's words and numbers. These are private. They never go in the proposal.
+Give the student the call two notes from `references/presenter-notes.md`, filled with this client's words and numbers. These are private. They never go in the proposal. For a custom build with no demo yet, offer jarvis-workflow-demo.
 
 ## Rules
 

@@ -1092,7 +1092,7 @@ Download **jarvis-skills-module-6-sales.zip** from this lesson, attach it in you
 Install Module 6, Sales, from the attached file. Add every skill inside, replace any older versions, and don&#x27;t run anything yet. When you&#x27;re done, show me what you installed and where we start.
 
 ```
-**Before continuing:** Jarvis lists all 3 skills with a version next to each.
+**Before continuing:** Jarvis lists all 4 skills with a version next to each.
 
 In this module, you’ll learn how to run the sales conversation, understand a business owner’s problem and present the right solution. We’ll use a two-call process, with a proposal and relevant demo prepared between calls.
 
@@ -1236,11 +1236,12 @@ One last thing. Is there anyone else who'd need to be in that conversation if we
 Dump everything into Jarvis while it is fresh.
 
 ```
-I just finished a discovery call. Here are my raw notes and the transcript if I have one: [paste]. Build me a call one brief with these sections: 1. The business in one paragraph. 2. The problem as a sequence of events, in their words where possible. 3. What they have now and what it costs. 4. Who does the work and what they cost. 5. The number they agreed to, and how we got there. 6. Anything they said that sounded like a buying signal or an objection. 7. Questions I should have asked and did not. Keep their exact phrases in quotes. Do not suggest a solution yet.
+Use the call to close playbook. Here's my call with [business].
 
 ```
+Paste the transcript or drop the recording in. Jarvis writes the call one brief (the business, the problem in their words, what it costs, the number they agreed and how, signals, objections and the questions you missed), reviews the call, and saves both to the deal. First time? Say "set up my call recording first" and it walks you through it.
 
-If section 5 has a number in it, you ran the call properly.
+If the brief has an agreed number in it, you ran the call properly. If it does not, Jarvis says so first, and you get it agreed before any proposal.
 
 ### m6.3 Prescribe the Solution
 
@@ -1274,9 +1275,9 @@ I charge 5 to 10 percent of the problem's annual cost for the build, and I show 
 
 **4. Job efficiency, start to completion.** Each job took several weeks. By introducing a few automations into the CRM, they could add an extra four jobs a week with no extra staff.
 
-Their problem was costing them around $110k a year in platform fees, per job charges and wages, plus the extra jobs they could not take with their current stack, probably another $500k a year in revenue, not profit. So when the price was $22k, it was an easy sell.
+Their problem was costing them around $110k a year in platform fees, per job charges and wages, plus the extra jobs they could not take with their current stack, probably another $500k a year in revenue, not profit. About $610k in all. 5 percent of that is about $30k. The price was $22k, about 3.6 percent, below the range, because $500k of the number was an estimate, not a cost they could see on a statement. Priced there, the $110k they could see paid it back in under three months. It was an easy sell.
 
-That is the structure of every good deal. Four pains, each with a number. A cost side and a revenue side. A price that is a small fraction of the cost side alone. The client is not deciding whether to spend $22k. They are deciding whether to keep spending $110k.
+That is the structure of every good deal. Four pains, each with a number. A cost side and a revenue side. A price inside the range of the whole number, that the cost side alone pays back fast. When part of the number is a guess, price at the 5 percent end and lean on the part they can see. The client is not deciding whether to spend $22k. They are deciding whether to keep spending $110k.
 
 ## What a prescribed solution looks like
 A prescription is not a feature list. It is three things, in order.
@@ -1292,13 +1293,15 @@ Take the brief to your technical partner and ask what they will charge to build 
 Show the real monthly running cost next to the build price: AI usage, subscriptions, whatever it needs. Hiding it feels clever until month two when their card gets charged. On the page it becomes part of the story: "you were paying $13k a year to a platform that would not change, this runs for a fraction of that and it is yours."
 
 ## Let Jarvis do the first draft
-Paste your call one brief. Jarvis gives you the solution, the scoping request for your technical partner, and a first pass at price.
+Jarvis already has your call one brief. It gives you the solution, the build route, a quote request for your technical partner, and a price check against the 5 to 10 percent range.
 
 ```
-Here is my call one brief: [paste]. Do three things. First, write a prescribed solution: what we would install, in what order, and which of their pains each part fixes, with the dollar figure from the brief next to it. Plain language, no AI jargon. Second, write a scoping request I can send to a developer: the systems involved, the integrations needed, the data that moves, what the client has to provide, and the questions a builder would need answered before quoting. Third, using the agreed problem cost of [number] a year, show me 10 percent and 5 percent, and list the likely monthly running costs (platforms, AI usage, hosting) as separate lines. Flag anything in the brief that is an assumption rather than something the client said.
+Use the solution design skill to design the solution for [business].
 
 ```
-Send the scoping request to your technical partner the same day. Call two is already booked, so do not sit on it.
+Check it says go before you write the proposal. If it says shrink, cut the part it names. If it flags an assumption, clear it with the client before call two.
+
+Send the quote request to your technical partner the same day. Call two is already booked, so do not sit on it.
 
 ### m6.4 The Short Proposal and Separate Demo
 
@@ -1309,7 +1312,7 @@ Send the scoping request to your technical partner the same day. Call two is alr
 By this point you know the buyer’s problem and have checked the proposed solution with the delivery team. This lesson turns that into a document you can walk through on the sales call. The buyer should understand what is wrong, what it costs, what changes, when it happens and what they pay.
 
 ## A document about their business
-Default to one readable page where the scope fits. If you need a second page or a scope appendix, use it. Don’t squeeze tiny text onto one page, and don’t turn every heading into a slide.
+One readable page, always. If the scope will not fit, cut it to the parts tied to the biggest numbers and list the rest as not included. Don’t squeeze tiny text onto the page, and don’t turn every heading into a slide.
 
 - **Overview:** who the proposal is for, what we are building and why.
 - **The problem and impact:** what the owner and team told you, the consequences and any agreed cost calculation.
@@ -1322,18 +1325,18 @@ No marketing headlines, agency history or embedded demo. Missing numbers stay mi
 ## Build the proposal
 
 ```
-Run the proposal skill for this prospect using my saved discovery and approved scope. Keep the demo separate.
+Use the proposal builder skill to write the proposal for [business].
 
 ```
 Read it as the owner. Check every number, deliverable, date and payment term against what was actually agreed. If the scope or price still needs approval, keep it as an internal draft.
 
 ## Show one useful workflow separately
-For a custom build, a short demonstration can make the solution easier to understand. Open it in its own file or tab, then return to the proposal. The proposal can contain a simple link.
+For a custom build, a short demonstration can make the solution easier to understand. Open it in its own tab, then return to the proposal. The proposal never links to it.
 
-Use either a clearly labelled illustrative mock-up with sample data, or a connected test using authorised records. Show one useful job and one realistic exception. A clickable front end is not proof the integrations work.
+Jarvis builds it in your Sales Demos app: one job, three to five steps, one realistic exception handed to their person, all on sample data with a banner that says so. The first time, it gives you one message to create that app. A clickable mock up is not proof the integrations work, so say it is a mock up.
 
 ```
-Using this prospect’s saved solution brief, build a separate short demonstration of one workflow and one exception. Tell me whether it is a mock-up or a connected test. Keep it outside the proposal.
+Use the workflow demo skill to build the demo for [business].
 
 ```
 
@@ -1348,11 +1351,11 @@ Can the buyer explain the problem, the change and what they are buying after a q
 
 Call two is where the money is, and it is the easier call if call one did its job. You are not persuading anyone. You are presenting a fix for a problem they already told you costs them real money, at a fraction of that money.
 
-If you are in the group or private tier, bring the draft and the call one recording to the weekly session before you present. Closing a specific offer on one call, the same four moves apply, straight after the number.
+The day before, tell Jarvis call two is coming. It fills your presenter notes with their words and numbers, and picks the three objections this client is most likely to raise. Closing a specific offer on one call, the same four moves apply, straight after the number.
 
 ## How to present the proposal
 
-Four moves, in order. Recap the problem before the solution and price. Open a separate demo when it helps explain the proposed work; return to the short proposal for the terms.
+Four moves, in order. Recap the problem before the solution and price. Open the demo in its own tab when it helps explain the work, then return to the proposal for the terms.
 
 ### 1. Recap their words and collect the yeses
 
@@ -1404,17 +1407,17 @@ Well, I agree, 10 percent would be a fair charge to solve this. But I'm not char
 
 [Stop. Do not speak. Let the silence sit until they fill it.]
 
-The same move in dollars, the way I ran it on a $150k problem:
+The same move in dollars, on a $150k problem:
 
-> SAY THIS: So this is costing you about $150k a year. If I could remove that for $50k, would that be a smart business investment? Take $150k of expense off the books for $50k?
+> SAY THIS: So this is costing you about $150k a year. If I could remove that for $15k, 10 percent, would that be a smart business investment? Take $150k of expense off the books for $15k?
 
 [Yeah, I guess.]
 
-Good. I'm not going to charge you $50k. It's $5k to set the whole thing up, and $500 a month for maintenance and any changes after that.
+Good. I'm not going to charge you $15k. It's $7,500 to set the whole thing up, and $500 a month for maintenance and any changes after that.
 
 [Silence.]
 
-Anchored at fifty, five is a no brainer.
+Anchored at fifteen, seven and a half is a no brainer. The running cost is its own line, never folded into the price.
 
 ## How to speak
 
@@ -1449,9 +1452,10 @@ That last line sorts every vague hesitation into one of three objections.
 Payment is the same every time: a deposit to start, the balance at launch, running costs as their own monthly line. Send the agreement the same day.
 
 ```
-Use the Proposed build out, Timeline and Costs sections of this saved proposal into a one page plain language service agreement for a [country] small business: deliverables, exclusions, what the client provides and when, milestones with dates, [price] paid as [deposit] on signing and the balance at launch, monthly running costs as separate lines, support included for [period], how either side ends it. Flag anything a lawyer should check.
+Use the call to close playbook. Call two with [business] was a yes. Here's the call. Draft the agreement.
 
 ```
+Jarvis drafts a one page agreement from the saved proposal and flags anything a lawyer should check. You send it. The deal moves to won when the deposit lands, not at the verbal yes. A no or a follow up gets logged the same way, with the reason in their words.
 
 Rehearse the anchor out loud with your real numbers, and practise not filling the silence. Hardest five seconds in sales, and where the money is.
 
@@ -1485,7 +1489,7 @@ Rare if you asked on call one who else decides. Never let the partner hear a sec
 ## 4. "We tried AI and it didn't work"
 Gold. It is almost always a generic tool bolted on, which is exactly what you are not selling.
 
-> SAY THIS: What did you try? [Listen.] Yeah, that's the pattern. Someone plugged a chatbot in and hoped. What we mapped on the last call is different, it's built around how [person] actually runs a job, and you saw the step where it hands the edge cases back to a human instead of guessing. That's the bit the last one didn't have.
+> SAY THIS: What did you try? [Listen.] Yeah, that's the pattern. Someone plugged a chatbot in and hoped. What we mapped on the last call is different, it's built around how [person] actually runs a job, and it hands the edge cases back to a human instead of guessing. That's the bit the last one didn't have.
 
 ## 5. "Just send me the proposal"
 A proposal read without you is a price list. It follows call two, it never replaces it.
@@ -1500,7 +1504,7 @@ Timing is a cost of delay. You have the annual number. Divide it.
 ## 7. "What if it breaks?"
 A fulfilment question in an objection costume. Answer with the support line and the exception step they saw in the demo.
 
-> SAY THIS: Good question, and it's why the support line is on page five. For [period] after launch I'm the one who fixes it, included. After that it's [monthly retainer], and you saw in the demo it's built to hand things back to [person] rather than guess, so when something's off you know the same minute, not the next month.
+> SAY THIS: Good question, and it's why support is its own line in the costs. For [period] after launch I'm the one who fixes it, included. After that it's [monthly retainer], and it's built to hand things back to [person] rather than guess, so when something's off you know the same minute, not the next month.
 
 ## 8. "We could build this ourselves"
 Maybe they could. Agree, then ask what the attempt costs. You sell the outcome by a date, not the code.
@@ -1515,49 +1519,49 @@ If the number is genuinely small, say so and walk away. If it is real, size is i
 ## The three you will hear
 
 ```
-Here is my proposal [paste] and my call one brief [paste]. Based on what this specific client said, which three objections from this list are they most likely to raise on call two: too expensive, need to think, check with partner, tried AI before, send me the proposal, not right now, what if it breaks, guarantee, build it ourselves, too small? For each, quote the thing they said that makes you think so, and write a two sentence answer in my voice using their own numbers and words.
+Use the call to close playbook. Call two with [business] is tomorrow. Get me ready.
 
 ```
+Jarvis picks the three objections this client is most likely to raise, quotes what they said that points to each, and writes a two sentence answer in your voice with their own numbers.
+
 Say the three that scare you most out loud until they sound like you.
 
 ### m6.7 Get Your Calls Reviewed
 
-*You will not get good at this alone in a room. Record every call, review it with Jarvis the same day, and bring the hard ones to me.*
+*You will not get good at this alone in a room. Record every call, review it with Jarvis the same day, and post the hard ones in Discord.*
 
 **They leave with:** A recorded call, reviewed, and one change for the next one.
 
-Sales is a skill you build by watching yourself do it badly, often, with someone who can tell you why. The people who get good fast turn up to the weekly session with a recording. The ones who stay stuck turn up with a story about one.
+Sales is a skill you build by watching yourself do it badly, often, with someone who can tell you why. The people who get good fast post a recording. The ones who stay stuck post a story about one.
 
 ## Record every call
 Every call one and every call two, from the first one you ever do. Tell them at the start, lightly.
 
 > SAY THIS: Quick one before we start, I record these so I can go back over the details properly rather than scribbling while you talk. All good?
 
-Use whatever your meeting tool does natively. The transcript is what matters, because Jarvis reads transcripts and so do I. Save it to the prospect in your CRM the same day.
+Use whatever your meeting tool does natively. The transcript is what matters, because Jarvis reads transcripts. Save it to the prospect in your CRM the same day.
 
 ## Review it with Jarvis within the hour
 
 ```
-Here is the transcript of a [call one / call two] I ran today: [paste]. Review it against the course structure. For call one: did I avoid opening with thanks, did I ask the opening question, which branch was it, did I ask the four questions, did I get a dollar figure, did they agree to it out loud, did I pitch or price when I should not have, and did I book call two with the decision makers named? For call two: did I recap in their words and collect yeses, did I present the root cause before the system, did I walk the demo with an exception, did I run the anchoring ladder in order, did I stay silent after the price, and how did I handle the objection? Score each item yes or no with the timestamp and the exact words. Then give me the single biggest thing to change on the next call, and the one thing I did well. Be direct. Do not be kind for the sake of it.
+Use the call to close playbook. Here's my call with [business].
 
 ```
+Same prompt for call one and call two. Jarvis scores every item on the checklist yes or no, with the timestamp and their exact words: 8 for call one (no thanks at the open, the opening question, the story before the fix, the four questions, a dollar figure, agreed out loud, no pitch or price, call two booked with the decision makers), 6 for call two (recap in their words, root cause before the system, demo with an exception, the anchor ladder in order, silence after the price, the objection found and handled). Then the single biggest change and the one thing you did well. It is direct on purpose.
 
-## Submit one call a week
+## Post one call a week in Discord
 Not your best one. The one you are least sure about. Three things.
 
 - The recording or transcript.
 - Jarvis's review, unedited.
-- One sentence: the moment you want us to look at, with the timestamp.
+- One sentence: the moment you want looked at, with the timestamp.
 
-I listen to the part you flagged, go back to where it actually went sideways, which is usually earlier than you think, and give you one change for the next call. One. You will want five. One is what people actually do.
+Post it in the sales review channel. Other members who are further along see where it went sideways, which is usually earlier than you think. Take one change from it. One. You will want five. One is what people actually do.
 
 ## Keep the changes where Jarvis can hold you to them
+You do not need to ask. After every review Jarvis saves the one change to your sales log, reminds you of it and the two before it before each of your next three calls, and asks afterwards whether you did it.
 
-```
-Add this to my sales log: on [date] I ran a [call one / call two] with [prospect]. The review said the one thing to change is [the change]. Before each of my next three calls, remind me of this change and the last two before it, and after each call ask me whether I did it.
-
-```
-Record your next call, review it within the hour, send it in with one timestamp. Then book another call, because a review is only useful if there is a next call to use it on.
+Record your next call, review it within the hour, post it with one timestamp. Then book another call, because a review is only useful if there is a next call to use it on.
 
 ## Module 7. Fulfilment
 
