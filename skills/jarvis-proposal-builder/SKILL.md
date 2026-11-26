@@ -1,11 +1,11 @@
 ---
 name: jarvis-proposal-builder
-description: Write a one page client proposal after a sales call, in one fixed premium design. Use when the student says "write the proposal for [business]" or asks for a proposal, quote or pricing document for a prospect. Reads the deal from Agency HQ, suggests a price from the course method, renders the page and saves it back to Agency HQ.
+description: Write a one page client proposal after a sales call, in one fixed premium design, as an artifact the member can present and share by link. Use when the student says "write the proposal for [business]" or asks for a proposal, quote or pricing document for a prospect. Reads the deal from Agency HQ, suggests a full build price and a phase 1 option from the course method, builds the page from the template and saves it back to Agency HQ.
 ---
 
 # Proposal builder
 
-Version: 2026-11-27.1
+Version: 2026-11-27.2
 
 Student prompt: **"Write the proposal for [business]."**
 
@@ -17,7 +17,7 @@ Student prompt: **"Write the proposal for [business]."**
 
 ## Step 1: pick the mode
 
-1. **Quick mode.** The student sells a fixed offer (for example an AI receptionist) and the deal has no solution design. Build from the approved offer in the Offer table. This must be fast enough to use live on call one.
+1. **Quick mode.** The student sells a fixed offer (for example an AI receptionist) and the deal has no solution design. Build from the approved offer in the Offer table. To use it live on call one, build it before the call from the Account and the offer, with the problem and cost lines left for the call. On the call, fill only those and update the same artifact.
 2. **Custom mode.** The deal has a call brief and a solution design. Build from those.
 
 Tell the student which mode you picked in one line.
@@ -46,35 +46,48 @@ Skip this if the student already gave a price.
 1. Suggest a build price of 5 to 10 percent of the agreed yearly problem cost. Show the range and your suggestion.
 2. Check it against the build cost in the solution design. If 5 percent does not cover the build cost with margin, say so plainly: the problem is too small or the build is too big.
 3. Show the monthly running costs separately.
-4. Ask: "Use [price], or tell me the number you want." Do not render until they approve.
+4. Suggest a phase 1 option: only the part that fixes the biggest confirmed number, priced lower, live sooner. It must still clear its own build cost. Skip it only if the build cannot be split or the student says one price only.
+5. Ask: "Use [price] for the full build and [phase 1 price] for phase 1, or tell me your numbers." Do not build the page until they approve.
 
 ## Step 4: write the content
 
 Plain words a business owner uses. No AI jargon, slogans, agency history or hype. No em or en dashes. Stay inside these limits or the page will not fit:
 
 1. Title: up to 8 words, names the system, not the agency.
-2. Overview: up to 60 words. The problem in their words, what we will build, the result.
-3. Problems: 1 or 2. Each has a number, a short unit and up to 25 words.
-4. Calculation: up to 70 words, using only the owner's figures, ending with when they gave them.
-5. Build parts: 2 to 4, each up to 25 words. Then what it connects to, what people still decide, and what is not included.
-6. Timeline: 2 to 4 stages, each up to 12 words, plus what we need from the client.
-7. Next step: up to 35 words. Sign the agreement, pay the deposit, book the kickoff.
+2. Overview: up to 45 words. The problem in their words, what we will build, the result.
+3. Problems: 1 or 2. Each has a number, a short unit and up to 20 words.
+4. Calculation: up to 55 words, using only the owner's figures, ending with when they gave them.
+5. Build parts: 2 to 4, each up to 20 words. Then what it connects to, what people still decide, and what is not included: up to 30 words for those three together.
+6. Timeline: 2 to 4 stages, each up to 12 words, plus what we need from the client, up to 15 words.
+7. Phase 1 option: a name up to 6 words, up to 18 words on what it includes and when it is live, and its price, lower than the full build.
+8. Next step: up to 30 words. Sign the agreement, pay the deposit, book the kickoff.
+
+Count the words. These limits are what keeps it on one printed page.
 
 No proof section, no guarantee box, no demo link, no accept button. The proposal is one page, always. If the scope will not fit, cut it to the parts that map to the biggest numbers and list the rest under not included. The demo (jarvis-workflow-demo) is opened in its own tab on call two, never linked from the proposal.
 
-## Step 5: render it
+## Step 5: build the page
 
-1. Write the content to `proposal.json` in the same shape as `assets/example-proposal.json`.
-2. Run `python3 assets/render_proposal.py proposal.json proposal-[business].html`.
-3. If it prints "NOT RENDERED", fix each listed problem and run it again. Never edit the HTML by hand and never change the design.
-4. Show the student the page and ask: "Anything to change before you send it?"
+Do not run the render script on Base44. Build the page from the template.
+
+1. Open `assets/proposal-template.html`. It is the finished design filled with an example. The `FILL` comments say what repeats.
+2. Make a copy and replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. Set the anchor bar width to build price divided by the yearly problem cost, times 100, at least 1.5. Remove the anchor block if there is no agreed cost, and the phase 1 row if there is no phase 1.
+3. Never change the CSS, the layout or the class names. Never add sections.
+4. Check before you show it: every limit in Step 4, no em or en dashes, no brackets or placeholders left, every number matches HQ, the currency is the client's.
+5. Create an interactive artifact named "Proposal: [business] v[n]" with that exact HTML, in an Artifacts folder named "Proposals". Updating it later uses Update with agent on the same item, saved as a new version number in HQ.
+6. Show the student the artifact and ask: "Anything to change before you send it?"
+
+The member presents it on call two with Present mode, and sends it with a public link (read only, no sign in). For a PDF, they download the HTML and print it to PDF: the design prints on one A4 page.
+
+`assets/render_proposal.py` stays for local checks by the course team. It enforces the same limits.
 
 ## Step 6: save and follow up
 
 1. Save to the Proposals table (your Data area): deal_id, version, build_price, currency, monthly_running_cost, timeline, status "draft", and the file link.
 2. Put the link on the Deal's proposal_link in the app.
-3. Only when the student says they have sent it: set the status to "sent", move the deal to "proposal sent", and add a due item in 2 days: "Follow up [business] on the proposal."
-4. If they change anything later, save it as a new version. Keep the old one.
+3. Only when the student says they have sent it: set the status to "sent", sent_date, move the deal to "proposal sent", and add two due items: in 2 days "Follow up [business] on the proposal", in 5 days "Last nudge: [business] proposal". Proposals not acted on within about 5 days rarely close.
+4. Speed: send it the same day as call two if they did not sign on the call, never later than 24 hours. Send the public link to every decision maker in the brief, not only the contact. Proposals seen by more than one person close far more often.
+5. If they change anything later, save it as a new version. Keep the old one.
 
 ## Step 7: presenter notes
 

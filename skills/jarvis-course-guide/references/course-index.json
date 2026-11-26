@@ -1,6 +1,6 @@
 {
   "version": "2026-11-08-course-guide",
-  "snapshot_sha256": "4a0d889ad588235ae2fb6ea8a4a4e0af0133a7b6922b580574f4fba96c99ecac",
+  "snapshot_sha256": "b2cd5fbba5da8343f90e80bf551343d5d480e33ff2149c9ab38997ea6ff11904",
   "modules": [
     {
       "slug": "m1",
@@ -230,42 +230,42 @@
           "title": "Call One: Find the Pain",
           "file": "lessons/m6-call-one-find-the-pain.json",
           "has_body": true,
-          "sha256": "628c5a987e1ddf8cf053b44bdd4a05a2f3c841a8a5ec31f08163a7f6d122bf4d"
+          "sha256": "dc241cafd945b6a2ce39d9d800407dcb6396a5ea3233bf9e82309fdd40fb575d"
         },
         {
           "id": "m6-prescribe-the-solution",
           "title": "Prescribe the Solution",
           "file": "lessons/m6-prescribe-the-solution.json",
           "has_body": true,
-          "sha256": "e533793010a957380173e47e6804fdd9b495ca52cddd8769afd200a354f63577"
+          "sha256": "b3bb505e2d99e82153f2e52e9306aa544ed1e23e342edb560f172451e0d662a3"
         },
         {
           "id": "m6-the-proposal-and-demo-generator",
           "title": "The Short Proposal and Separate Demo",
           "file": "lessons/m6-the-proposal-and-demo-generator.json",
           "has_body": true,
-          "sha256": "ec1a440c192fc8d9737c1b6db2adebb970ce6628b90dae0c1d8c45308f09efe3"
+          "sha256": "288503c992ccf68daf76544d1ad98d116e71e25f082b7539ab1d393c6f7cea42"
         },
         {
           "id": "m6-call-two-present-and-close",
           "title": "Call Two: Present and Close",
           "file": "lessons/m6-call-two-present-and-close.json",
           "has_body": true,
-          "sha256": "53db800b54df40c7e9b4f812009a4ef610e55d69cb6abd30b82a2c9537ede5a4"
+          "sha256": "df7afdbf8ab4a24a8e083bc47c9bd416bb8107a70537cc5d32707d157b2e3b48"
         },
         {
           "id": "m6-objections",
           "title": "Objections",
           "file": "lessons/m6-objections.json",
           "has_body": true,
-          "sha256": "a708a7e01c8cf8bfac13831bc00c091fc352e1966d0257e868a3a1f4bc4d6361"
+          "sha256": "08b5caf1b1066c30c18e5acaaddcd82120e2d40c5e63d5209af4a3e26f5cbe2a"
         },
         {
           "id": "m6-get-your-calls-reviewed",
           "title": "Get Your Calls Reviewed",
           "file": "lessons/m6-get-your-calls-reviewed.json",
           "has_body": true,
-          "sha256": "eb91318616799d13a5a83c4f4405ea7427d670612dfe137e1dd14a632bb40f67"
+          "sha256": "787223cac3fee7426642c13890f5b1b87be36bc2c51041dc6d851eb6001c19ce"
         }
       ]
     },

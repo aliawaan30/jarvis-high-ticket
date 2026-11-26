@@ -1207,6 +1207,8 @@ Okay. So let's put a number on it. [Person] is costing you what, roughly, a year
 
 **Before you move on:** you have the parts: wages, software, lost jobs, each with a rough number.
 
+> NOTE: Large studies of recorded sales calls point the same way as this script: the best first calls ask around 11 to 14 real questions, spread through the call, across three or four problems, and the seller talks less than the buyer. Jarvis counts both from your recording after every call.
+
 ## Step 5. Say the number and get the yes
 
 Add it up out loud and ask them if it is right. You want a figure they own, not one you sold them. If they push back, lower it until they agree. A conservative number they said yes to beats an impressive number they rolled their eyes at.
@@ -1289,6 +1291,9 @@ A prescription is not a feature list. It is three things, in order.
 ## Get the real build cost before you price
 Take the brief to your technical partner and ask what they will charge to build it fully. Mark up from there. Building it yourself with Jarvis, scope it the same way. If 5 percent of the problem does not clear your build cost with margin, the problem is too small or the solution is too big. Fix one before call two.
 
+## Always have a phase 1
+Split out the part that fixes the biggest confirmed number. It goes on the proposal as a smaller option under the full build. You still anchor and say the full price. Phase 1 is how a client who agrees with the problem but flinches at the price still says yes today. Proposals with more than one option close noticeably more often, and the rest of the build becomes your next sale. Phase 1 must clear its own build cost too.
+
 ## The proposal must show the running costs
 Show the real monthly running cost next to the build price: AI usage, subscriptions, whatever it needs. Hiding it feels clever until month two when their card gets charged. On the page it becomes part of the story: "you were paying $13k a year to a platform that would not change, this runs for a fraction of that and it is yours."
 
@@ -1318,7 +1323,7 @@ One readable page, always. If the scope will not fit, cut it to the parts tied t
 - **The problem and impact:** what the owner and team told you, the consequences and any agreed cost calculation.
 - **Proposed build out:** the included work, what it solves, what connects and what people still approve.
 - **Timeline:** stages, reviews, testing and handover.
-- **Costs and next step:** approved build price, ongoing costs, payment terms and how to proceed.
+- **Costs and next step:** the full build price, a smaller phase 1 option, ongoing costs, payment terms and how to proceed.
 
 No marketing headlines, agency history or embedded demo. Missing numbers stay missing until you confirm them. Time released is not automatically cash saved.
 
@@ -1328,12 +1333,16 @@ No marketing headlines, agency history or embedded demo. Missing numbers stay mi
 Use the proposal builder skill to write the proposal for [business].
 
 ```
+Jarvis builds it as an artifact in your Artifacts library, from one fixed design. You present it on call two in Present mode, and send it with a read only link that opens without a sign in. It prints on one page if a client wants a PDF.
+
 Read it as the owner. Check every number, deliverable, date and payment term against what was actually agreed. If the scope or price still needs approval, keep it as an internal draft.
 
-## Show one useful workflow separately
-For a custom build, a short demonstration can make the solution easier to understand. Open it in its own tab, then return to the proposal. The proposal never links to it.
+Not signed on the call? Send the link the same day, to every decision maker, not only your contact. Proposals that sit unopened for five days rarely close. Jarvis sets your follow ups for day 2 and day 5.
 
-Jarvis builds it in your Sales Demos app: one job, three to five steps, one realistic exception handed to their person, all on sample data with a banner that says so. The first time, it gives you one message to create that app. A clickable mock up is not proof the integrations work, so say it is a mock up.
+## Show one useful workflow separately
+For a custom build, a short demonstration can make the solution easier to understand. Open it in Present mode, then return to the proposal. The proposal never links to it.
+
+Jarvis builds it as an interactive artifact: one job, three to five steps, one realistic exception handed to their person, all on sample data with a banner that says so. No app to set up. A clickable mock up is not proof the integrations work, so say it is a mock up.
 
 ```
 Use the workflow demo skill to build the demo for [business].
@@ -1355,7 +1364,7 @@ The day before, tell Jarvis call two is coming. It fills your presenter notes wi
 
 ## How to present the proposal
 
-Four moves, in order. Recap the problem before the solution and price. Open the demo in its own tab when it helps explain the work, then return to the proposal for the terms.
+Four moves, in order. Recap the problem before the solution and price. Open the proposal and the demo from your Artifacts in Present mode. Show the demo when it helps explain the work, then return to the proposal for the terms. The price you say is the full build. Phase 1 stays in your pocket until money comes up.
 
 ### 1. Recap their words and collect the yeses
 
@@ -1441,7 +1450,7 @@ When they frame the price as a cost, do not argue. Ask: "Compared to the [number
 
 When they speak again it is a yes, a question or an objection. A yes goes straight to logistics. A question gets answered, then you ask again. You are not chasing. You are scheduling the treatment.
 
-> SAY THIS: [On a yes:] Great. Here's how it works from here. I'll send the agreement tonight, the deposit of [amount] secures your build slot, and we'll do a one hour onboarding call on [day] where we collect access and the sample data. You'll see the first piece live by [date]. Running costs are in the Costs section, so no surprises on your card. Shall I send the agreement to this email?
+> SAY THIS: [On a yes:] Great. Here's how it works from here. I'll send the agreement and the deposit link today, the deposit of [amount] secures your build slot, and we'll do a one hour onboarding call on [day] where we collect access and the sample data. You'll see the first piece live by [date]. Running costs are in the Costs section, so no surprises on your card. Shall I send the agreement to this email?
 
 [On a question:] Good question. [Answer it in two sentences.] So, with that cleared up, does the plan make sense to you?
 
@@ -1475,6 +1484,10 @@ Money, timing or fit. Every objection lives in one of those.
 If they say this after the anchor, the number was never really theirs. Go back to the number.
 
 > SAY THIS: Fair enough. Let me check something, because I'd rather you say no than buy something that doesn't make sense. We agreed this is costing you around [number] a year, right? So the question isn't really whether [price] is a lot. It's whether you'd rather keep paying [number] a year. If the number's wrong, tell me, and we'll re-look at the whole thing.
+
+If the number holds and the money is still the issue, offer phase 1 from your proposal. Then stop talking again.
+
+> SAY THIS: If you'd rather start smaller, phase 1 is [phase 1] for [phase 1 price]. It fixes [the biggest pain] first, and the rest can follow when you've seen it work.
 
 ## 2. "I need to think about it"
 Nobody thinks about it. There is an unspoken objection or no urgency. Sort it.
@@ -1547,7 +1560,7 @@ Use whatever your meeting tool does natively. The transcript is what matters, be
 Use the call to close playbook. Here's my call with [business].
 
 ```
-Same prompt for call one and call two. Jarvis scores every item on the checklist yes or no, with the timestamp and their exact words: 8 for call one (no thanks at the open, the opening question, the story before the fix, the four questions, a dollar figure, agreed out loud, no pitch or price, call two booked with the decision makers), 6 for call two (recap in their words, root cause before the system, demo with an exception, the anchor ladder in order, silence after the price, the objection found and handled). Then the single biggest change and the one thing you did well. It is direct on purpose.
+Same prompt for call one and call two. Jarvis scores every item on the checklist yes or no, with the timestamp and their exact words: 8 for call one (no thanks at the open, the opening question, the story before the fix, the four questions, a dollar figure, agreed out loud, no pitch or price, call two booked with the decision makers), 6 for call two (recap in their words, root cause before the system, demo with an exception, the anchor ladder in order, silence after the price, the objection found and handled). It also counts your questions, your share of the talking, your longest monologue and whether the next step was booked on the call. Then the single biggest change and the one thing you did well. It is direct on purpose.
 
 ## Post one call a week in Discord
 Not your best one. The one you are least sure about. Three things.

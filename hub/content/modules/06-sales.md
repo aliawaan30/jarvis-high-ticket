@@ -44,7 +44,7 @@ Use the call to close playbook. Set up my call recording first.
 Use the call to close playbook. Here's my call with [business].
 ```
 
-> see: A call brief with the problem and the yearly cost the owner agreed to, and a review scored on 8 points with one thing to change.
+> see: A call brief with the problem, the yearly cost the owner agreed to and every decision maker, plus a review scored on 8 points with your call numbers and one thing to change.
 > fix: No number agreed on the call? Jarvis tells you. Get it agreed in a short follow up before any proposal.
 
 ## Design the solution {10 min}
@@ -64,24 +64,24 @@ Use the solution design skill to design the solution for [business].
 
 Also done after call one when the price check says go. Use this prompt for a new version.
 
-One page, one premium design. Jarvis suggests a price from 5 to 10 percent of the problem's yearly cost. You approve it.
+One page, one premium design, built in your Artifacts. Jarvis suggests a full build price from 5 to 10 percent of the problem's yearly cost, plus a smaller phase 1 option. You approve both.
 
 ```prompt Send to Jarvis
 Use the proposal builder skill to write the proposal for [business].
 ```
 
-> see: A one page proposal and short notes for call two.
+> see: A one page proposal you can present or send by link, and short notes for call two.
 > fix: Price feels wrong? Tell Jarvis your number. It checks it still covers the build.
 
 ## Build the demo {15 min} optional
 
-For custom builds. One job and one exception, clickable, on sample data. The first time, Jarvis gives you one message to create your Sales Demos app.
+For custom builds. One job and one exception, clickable, on sample data. Jarvis builds it in your Artifacts, ready for Present mode. No app to set up.
 
 ```prompt Send to Jarvis
 Use the workflow demo skill to build the demo for [business].
 ```
 
-> see: A link to the demo, a 3 line plan and your talk track.
+> see: The demo in Artifacts, a 3 line plan and your talk track.
 > fix: Selling a fixed offer like a receptionist? Skip this. Need a demo website instead? Use the Websites pack.
 
 ## Get ready for call two {5 min}
@@ -99,7 +99,7 @@ Use the call to close playbook. Call two with [business] is tomorrow. Get me rea
 Use the call to close playbook. Here's my call two with [business].
 ```
 
-> see: A review scored on 6 points. On a yes, a one page agreement for you to send. The deal moves to won when the deposit lands.
+> see: A review scored on 6 points. On a yes, a one page agreement to send today with e-sign and your deposit link. No yes yet: the proposal link goes to every decision maker, with follow ups on day 2 and day 5. The deal moves to won when the deposit lands.
 > fix: Want a person to look at a call? Post one a week in the Discord sales review channel with one timestamp.
 
 ## Need a demo site to close? optional

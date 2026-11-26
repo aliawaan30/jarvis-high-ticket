@@ -3,7 +3,7 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-27.1
+Version: 2026-11-27.2
 
 # Jarvis Solution Design
 
@@ -52,7 +52,7 @@ Work through these steps in order. Read the references when the step says so.
 6. **Check every integration.** Read [the appendix "platform facts" below](appendix "platform facts" below). For each tool, record what the build reads and writes, and give it one status: verified, plausible but untested, unknown, or not supported. A tool having an API does not mean this client's plan or account exposes what is needed.
 7. **Choose the build route for each part.** Ladder, cheapest first: configure a tool they already pay for; connect existing tools with a workflow; build on Base44 with Jarvis; custom developer build. Base44 is the default build platform when it fits, because members already pay for it and it keeps hosting, login and data in one place. Say why when it does not fit.
 8. **Estimate.** Read [the appendix "estimating" below](appendix "estimating" below). Give effort bands per part and list running costs as separate monthly lines. Every figure is labelled estimate, quote or confirmed.
-9. **Price check.** Show 10 percent and 5 percent of the agreed annual problem cost next to the estimated build cost. Give one verdict: go, shrink the scope, or the problem is too small for a custom build. Never set the final price. That is the member's and Blake's call.
+9. **Price check.** Show 10 percent and 5 percent of the agreed annual problem cost next to the estimated build cost and the market band in the estimating appendix. Give one verdict: go, shrink the scope, or the problem is too small for a custom build. Also name a phase 1: the part with the biggest confirmed number on its own, with its own build cost and verdict. Never set the final price. That is the member's call.
 10. **Find the riskiest assumption.** The one unknown that would most change the design or the cost. Give the smallest test that settles it before call two, for example "log in to their Jobber sandbox and confirm a webhook fires on new quote".
 11. **Write the outputs** in the shape in [the appendix "solution design template" below](appendix "solution design template" below).
 
@@ -147,8 +147,9 @@ Build cost range: hours times rate, or hours only.
 Monthly running costs: one line each, labelled.
 
 ## 7. Price check
-Problem cost [x]. 10 percent [x]. 5 percent [x]. Build cost [range].
+Problem cost [x]. 10 percent [x]. 5 percent [x]. Build cost [range]. Market band [range].
 Verdict: go, shrink, too small or not ready, with one sentence on why.
+Phase 1: [part], build cost [range], suggested price [x], verdict.
 
 ## 8. Risks
 Riskiest assumption: [one line]. Test before call two: [smallest test].
@@ -302,6 +303,9 @@ Show:
    Too small: the problem is too small for a custom build. Suggest configuring an existing tool or a lower priced offer.
 If no developer rate exists, show the break even instead: the highest hourly rate at which the low and high hour estimates still pass the floor. It tells the member quickly whether the deal can work.
 If the client never agreed the problem cost, write "not ready" instead of a verdict.
+
+## Market band (sanity check, not a price)
+Published 2026 agency guides put small business single workflows at roughly $1,500 to $5,000 to set up plus $500 to $1,500 a month, CRM level builds at roughly $5,000 to $25,000, and custom AI systems at roughly $10,000 to $50,000. If the 5 to 10 percent figure is far above the band, check the problem number was really agreed. If it is far below, the problem may be too small for custom work. Recheck these bands every quarter.
 
 ---
 
