@@ -38,13 +38,20 @@ Use the call to close playbook. Set up my call recording first.
 > see: Jarvis confirms how your calls get recorded and sent to it.
 > fix: Not sure which tool to use? Jarvis suggests one and walks you through it.
 
+## Before call one {1 min}
+
+Open the lead in your HUD. The Call card shows your call one script, filled in for this prospect. Keep it open while you talk.
+
+> see: CALL ONE SCRIPT on the lead's page, with their name and why they booked.
+> fix: No card? Ask Jarvis: "Write the call one script for [business]."
+
 ## After call one {10 min}
 
 ```prompt Send to Jarvis
 Use the call to close playbook. Here's my call with [business].
 ```
 
-> see: A call brief with the problem, the yearly cost the owner agreed to and every decision maker, plus a review scored on 8 points with your call numbers and one thing to change.
+> see: A call brief with the problem, the yearly cost the owner agreed to and every decision maker, plus a review scored on 8 points with your call numbers and one thing to change. The Call card in your HUD switches to your call two notes.
 > fix: No number agreed on the call? Jarvis flags it. A quick follow up to confirm it makes the proposal stronger.
 
 ## Design the solution {10 min}
@@ -100,7 +107,7 @@ Use the call to close playbook. Here's my call two with [business].
 ```
 
 > see: A review scored on 6 points. On a yes, a one page agreement to send today with e-sign and your deposit link. No yes yet: the proposal link goes to every decision maker, with follow ups on day 2 and day 5. The deal moves to won when the deposit lands.
-> fix: Want a person to look at a call? Post one a week in the Discord sales review channel with one timestamp.
+> fix: Forgot to send the transcript? Jarvis asks at your next check-in. Want a person to look at a call? Post one a week in the Discord sales review channel with one timestamp.
 
 ## Need a demo site to close? optional
 

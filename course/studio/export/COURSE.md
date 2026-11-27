@@ -1233,6 +1233,8 @@ One last thing. Is there anyone else who'd need to be in that conversation if we
 
 **Before you hang up:** call two is in both diaries and the decision makers are named. That last question is what stops "I need to check with my partner" killing the deal next week.
 
+> NOTE: You do not need this page open on the call. When a call is booked, Jarvis puts this script, filled in for that prospect, in the Call card on the lead's page in your HUD.
+
 ## Straight after the call
 
 Dump everything into Jarvis while it is fresh.

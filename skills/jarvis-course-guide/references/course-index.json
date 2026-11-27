@@ -1,6 +1,6 @@
 {
   "version": "2026-11-08-course-guide",
-  "snapshot_sha256": "6f2fdfbcb3f908e7aa6119dd8bd944a8346888f80cf96039a2cd473e2e6ee26a",
+  "snapshot_sha256": "4f70e67627bad2d114067bff2a83c09eb50d76cee9807d8d6a0f8d7b70f6873b",
   "modules": [
     {
       "slug": "m1",
@@ -230,7 +230,7 @@
           "title": "Call One: Find the Pain",
           "file": "lessons/m6-call-one-find-the-pain.json",
           "has_body": true,
-          "sha256": "06734940466272d54b0eaee48a9b8442ea69005daf7fa235fb68e9301ada817b"
+          "sha256": "0be0afe9c20a90da17f8d054f4f69da4f791b0185611cdbb2ba1dbe42c688ae9"
         },
         {
           "id": "m6-prescribe-the-solution",
