@@ -6,103 +6,120 @@
 <title>Proposal for Coastline Plumbing</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,300;6..72,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --brand:#1D4ED8; --brand-soft:#EEF3FE;
-  --ink:#14213D; --ink-2:#4B5568; --ink-3:#8590A2; --line:#E3E7ED; --sunk:#F6F8FB; --bar:#14213D; --bar-2:#AEB8C8;
-  --paper:#FFFFFF; --page:#EDEFF3;
+  --brand:#1D4ED8;
+  --ink:#0F1720; --ink-2:#4A5361; --ink-3:#8A92A0; --line:#E6E8EC; --soft:#F7F7F5; --paper:#FFFFFF; --page:#EEEEEA;
   --sans:'Hanken Grotesk', Arial, Helvetica, sans-serif; --serif:'Newsreader', Georgia, serif; color-scheme: light;
 }
 *{box-sizing:border-box}
-html{height:100%}
-body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);font-size:14px;line-height:1.55;-webkit-font-smoothing:antialiased;
-  padding:max(24px, env(safe-area-inset-top, 0px)) 16px max(40px, env(safe-area-inset-bottom, 0px))}
-.doc{max-width:794px;margin:0 auto;background:var(--paper);padding:52px 60px 40px;border-top:3px solid var(--brand)}
+body{margin:0;background:var(--page);color:var(--ink);font-family:var(--sans);font-size:13.5px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  padding:max(28px, env(safe-area-inset-top, 0px)) 16px max(40px, env(safe-area-inset-bottom, 0px))}
+.doc{max-width:794px;margin:0 auto;background:var(--paper);padding:56px 64px 36px;box-shadow:0 1px 2px rgba(15,23,32,.04),0 12px 40px rgba(15,23,32,.06)}
 p{margin:0}
-.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.agency{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px}
-.logo{width:30px;height:30px;border-radius:7px;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px}
-.meta{font-size:12.5px;color:var(--ink-3);text-align:right;line-height:1.5}
-.meta b{color:var(--ink);font-weight:600}
-h1{font-family:var(--serif);font-weight:400;font-size:34px;line-height:1.15;letter-spacing:-0.01em;margin:38px 0 12px;max-width:20ch}
-.lead{font-size:15px;color:var(--ink-2);max-width:64ch}
-
-.row{display:grid;grid-template-columns:150px 1fr;gap:28px;padding:22px 0;border-top:1px solid var(--line)}
-.row:first-of-type{margin-top:30px}
-.label{font-size:13px;font-weight:600;color:var(--ink);padding-top:2px}
-.label span{display:block;font-weight:400;color:var(--ink-3);margin-top:2px}
-
-.facts{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.fact .n{font-family:var(--serif);font-size:30px;line-height:1;color:var(--ink);font-variant-numeric:tabular-nums}
-.fact .u{font-size:12.5px;color:var(--ink-3);margin:4px 0 6px}
+.top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;padding-bottom:22px;border-bottom:1px solid var(--line)}
+.agency{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px;letter-spacing:.01em}
+.mark{width:26px;height:26px;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:600;font-size:12px}
+.logo-img{height:26px;width:auto}
+.meta{font-size:12px;color:var(--ink-3);text-align:right;line-height:1.6}
+.eyebrow,.for,.label,.cell .k,.next .k{font-size:10.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{color:var(--ink)}
+.hero{padding:34px 0 26px}
+.for{color:var(--brand)}
+h1{font-family:var(--serif);font-weight:300;font-size:40px;line-height:1.08;letter-spacing:-.015em;margin:10px 0 14px;max-width:18ch}
+.lead{font-size:14.5px;color:var(--ink-2);max-width:60ch}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.cell{padding:14px 18px 16px 0}
+.cell + .cell{padding-left:18px;border-left:1px solid var(--line)}
+.cell .k{color:var(--ink-3)}
+.cell .v{font-family:var(--serif);font-size:30px;line-height:1.1;margin-top:6px;font-variant-numeric:lining-nums tabular-nums}
+.cell .s{font-size:11.5px;color:var(--ink-3);margin-top:2px}
+.pct{display:block;color:var(--brand);font-weight:600}
+.row{display:grid;grid-template-columns:140px 1fr;gap:28px;padding:22px 0;border-bottom:1px solid var(--line)}
+.label{color:var(--ink);padding-top:3px}
+.label .no{display:block;font-family:var(--serif);font-size:15px;font-weight:400;letter-spacing:0;color:var(--brand);margin-bottom:4px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+.fact .n{font-family:var(--serif);font-size:30px;line-height:1;font-variant-numeric:lining-nums}
+.fact .u{font-size:11.5px;color:var(--ink-3);margin:5px 0 6px}
 .fact p{color:var(--ink-2)}
-.calc{margin-top:14px;font-size:12.5px;color:var(--ink-2);font-variant-numeric:tabular-nums}
-.calc b{color:var(--ink);font-weight:600}
-
-.build{list-style:none;margin:0;padding:0;display:grid;gap:9px}
-.build li{display:grid;grid-template-columns:22px 1fr;gap:10px}
-.build .k{width:22px;height:22px;border-radius:50%;border:1px solid var(--brand);color:var(--brand);font-size:11.5px;font-weight:600;display:grid;place-items:center;margin-top:1px}
-.build b{font-weight:600;color:var(--ink)}
+.calc{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:12px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.build{list-style:none;margin:0;padding:0}
+.build li{display:grid;grid-template-columns:30px 1fr;gap:8px;padding:9px 0;border-top:1px solid var(--line)}
+.build li:first-child{border-top:0;padding-top:0}
+.build .k{font-family:var(--serif);font-size:15px;color:var(--brand);line-height:1.4}
+.build b{display:block;font-weight:600;color:var(--ink);margin-bottom:1px}
 .build li p{color:var(--ink-2)}
-.scope{margin-top:12px;font-size:12.5px;color:var(--ink-3)}
+.scope{margin-top:12px;font-size:12px;color:var(--ink-3);display:flex;flex-wrap:wrap;gap:4px 18px}
 .scope b{color:var(--ink-2);font-weight:600}
-
-.weeks{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.wk{border-top:2px solid var(--line);padding-top:8px}
-.wk:last-child{border-top-color:var(--brand)}
-.wk .w{font-size:12px;color:var(--ink-3)}
+.weeks{display:grid;gap:18px;position:relative}
+.wk{position:relative;padding-top:16px}
+.wk::before{content:"";position:absolute;top:4px;left:0;right:-18px;height:1px;background:var(--line)}
+.wk:last-child::before{right:0}
+.wk i{position:absolute;top:0;left:0;width:9px;height:9px;border-radius:50%;background:var(--paper);border:1.5px solid var(--brand)}
+.wk:last-child i{background:var(--brand)}
+.wk .w{font-size:11px;color:var(--ink-3);letter-spacing:.04em}
 .wk b{display:block;font-weight:600;margin:1px 0 2px}
-.wk p{color:var(--ink-2);font-size:13px}
-.needs{margin-top:12px;font-size:12.5px;color:var(--ink-3)}
-
-.anchor{background:var(--sunk);border-radius:6px;padding:14px 16px;margin-bottom:14px}
-.ar{display:grid;grid-template-columns:118px 1fr;gap:14px;align-items:center}
-.ar + .ar{margin-top:8px}
-.ar .v{font-family:var(--serif);font-size:20px;line-height:1.1;font-variant-numeric:tabular-nums}
-.ar .v small{display:block;font-family:var(--sans);font-size:11.5px;color:var(--ink-3)}
-.bar{height:10px;border-radius:5px;display:flex;overflow:hidden}
-.bar span{display:block;height:100%}
-.b1{background:var(--bar);flex:94}.b2{background:var(--bar-2);flex:20}
-.b3{background:var(--brand);width:6.6%}
+.wk p{color:var(--ink-2);font-size:12.5px}
+.needs{margin-top:14px;font-size:12px;color:var(--ink-3)}
+.needs b{color:var(--ink-2);font-weight:600;margin-right:4px}
 .costs{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-.costs td{padding:7px 0;border-bottom:1px solid var(--line);color:var(--ink-2)}
-.costs td:last-child{text-align:right;color:var(--ink);font-weight:500}
-.costs tr.main td{color:var(--ink);font-weight:600;font-size:15px}
-.costs tr.opt td small{display:block;font-size:12px;color:var(--ink-3);margin-top:1px}
-.next{margin-top:12px;color:var(--ink-2)}
-.next b{color:var(--ink);font-weight:600}
-
-footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:12px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3)}
-
+.costs td{padding:9px 0;border-bottom:1px solid var(--line);color:var(--ink-2);vertical-align:top}
+.costs td:last-child{text-align:right;color:var(--ink);font-weight:500;padding-left:16px;white-space:nowrap}
+.costs small{font-size:10.5px;color:var(--ink-3);font-weight:500}
+.costs tr.main td{color:var(--ink);font-weight:600;font-size:16px;padding-top:0}
+.costs tr.main td:last-child{font-family:var(--serif);font-weight:400;font-size:22px}
+.costs tr.opt td{background:var(--soft)}
+.costs tr.opt td:first-child{padding-left:12px;border-left:2px solid var(--brand)}
+.costs tr.opt td:last-child{padding-right:12px}
+.costs tr.opt small.d{display:block;font-size:11.5px;margin-top:2px;font-weight:400;white-space:normal}
+.next{margin-top:16px;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:baseline}
+.next .k{color:var(--brand)}
+.next p{color:var(--ink)}
+.next p::first-letter{text-transform:uppercase}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px;font-size:11px;color:var(--ink-3);letter-spacing:.02em}
 @media (max-width:700px){
-  .doc{padding:30px 22px 28px}
-  h1{font-size:28px}
+  .doc{padding:30px 22px 26px}
+  h1{font-size:30px}
   .top{flex-direction:column}.meta{text-align:left}
+  .summary{grid-template-columns:1fr}
+  .cell,.cell + .cell{padding:12px 0;border-left:0;border-top:1px solid var(--line)}
+  .cell:first-child{border-top:0}
   .row{grid-template-columns:1fr;gap:10px}
-  .facts,.weeks{grid-template-columns:1fr}
-  .ar{grid-template-columns:1fr;gap:4px}
+  .facts,.weeks{grid-template-columns:1fr !important}
+  .wk::before{display:none}
+  .next{grid-template-columns:1fr;gap:4px}
 }
 @media print{
-  :root{--brand:#1D4ED8;--ink:#14213D;--ink-2:#4B5568;--ink-3:#8590A2;--line:#E3E7ED;--sunk:#F6F8FB;--bar:#14213D;--bar-2:#AEB8C8;--paper:#fff;--page:#fff}
   @page{size:A4;margin:0}
-  body{padding:0;background:#fff}
-  .doc{max-width:none;width:210mm;height:296mm;overflow:hidden;padding:8mm 13mm 5mm}
-  body{font-size:11.5px;line-height:1.4}
-  h1{font-size:23px;margin:10px 0 4px}
-  .lead{font-size:12.5px}
-  .row{padding:6px 0;gap:18px;grid-template-columns:110px 1fr}
-  .row:first-of-type{margin-top:14px}
-  .fact .n{font-size:22px}
+  body{padding:0;background:#fff;font-size:11px;line-height:1.38}
+  .doc{max-width:none;width:210mm;height:296mm;overflow:hidden;padding:10mm 14mm 6mm;box-shadow:none}
+  .top{padding-bottom:9px}
+  .agency{font-size:12.5px}.meta{font-size:10.5px;line-height:1.45}
+  .eyebrow,.for,.label,.cell .k,.next .k{font-size:9.5px}
+  .hero{padding:11px 0 9px}
+  h1{font-size:25px;margin:4px 0 6px}
+  .lead{font-size:11.5px}
+  .cell{padding:7px 12px 8px 0}.cell + .cell{padding-left:12px}
+  .cell .v{font-size:20px;margin-top:2px}
+  .cell .s{font-size:10px}
+  .row{padding:7px 0;gap:18px;grid-template-columns:104px 1fr}
+  .label .no{font-size:13px;margin-bottom:1px}
+  .fact .n{font-size:20px}
+  .fact .u{font-size:10px;margin:3px 0 3px}
   .facts{gap:16px}
-  .calc,.scope,.needs{margin-top:6px;font-size:11.5px}
-  .build{gap:5px}
-  .wk p{font-size:12px}
-  .anchor{padding:8px 12px;margin-bottom:6px}
-  .costs td{padding:4px 0}
-  .costs tr.main td{font-size:14px}
-  .next{margin-top:8px}
-  footer{margin-top:6px;padding-top:6px}
+  .calc{margin-top:6px;padding-top:5px;font-size:10px}
+  .build li{padding:3px 0;grid-template-columns:24px 1fr}
+  .build .k{font-size:12.5px}
+  .scope,.needs{margin-top:5px;font-size:10px}
+  .wk{padding-top:12px}
+  .wk .w{font-size:9.5px}
+  .wk p{font-size:10.5px}
+  .costs td{padding:3px 0}
+  .costs tr.main td{font-size:13px}.costs tr.main td:last-child{font-size:16px}
+  .costs tr.opt small.d{font-size:10px}
+  .next{margin-top:7px}
+  footer{margin-top:7px;font-size:10px}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
 </style>
@@ -110,19 +127,24 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin
 <body>
 <article class="doc">
   <div class="top">
-    <div class="agency"><div class="logo">R</div>Ridgeline AI</div>
-    <div class="meta"><b>Proposal for Coastline Plumbing</b><br>Prepared for Dave Morales by Sam Carter<br>11 November 2026</div>
+    <div class="agency"><span class="mark">R</span><span>Ridgeline AI</span></div>
+    <div class="meta"><span class="eyebrow">Proposal</span><br>Prepared for Dave Morales by Sam Carter<br>11 November 2026</div>
   </div>
-  <h1>Missed call and job intake system</h1>
-  <p class="lead">Coastline misses after hours calls and re-types every job into Jobber by hand. We will install an AI receptionist that answers those calls, books suitable jobs and creates them in Jobber, with a short summary for you each morning.</p>
+  <header class="hero">
+    <div class="for">For Coastline Plumbing</div>
+    <h1>Missed call and job intake system</h1>
+    <p class="lead">Coastline misses after hours calls and re-types every job into Jobber by hand. We will install an AI receptionist that answers those calls, books suitable jobs and creates them in Jobber, with a short summary for you each morning.</p>
+  </header>
+  <!-- FILL: summary has 3 cells (current cost, investment with percent of one year, live in = last timeline stage). Drop the current cost cell and the percent if there is no agreed cost. -->
+  <div class="summary"><div class="cell"><div class="k">Current cost</div><div class="v">$114,000</div><div class="s">a year, agreed on our call</div></div><div class="cell"><div class="k">Investment</div><div class="v">$7,500</div><div class="s">once, for the full build <span class="pct">6.6% of one year</span></div></div><div class="cell"><div class="k">Live in</div><div class="v">Week 3</div><div class="s">Train and go live</div></div></div>
   <!-- FILL: one div.fact per problem (1 or 2). calc paragraph only if the owner gave the figures. -->
-  <div class="row"><div class="label">The problem<span>and its impact</span></div><div><div class="facts"><div class="fact"><div class="n">28</div><div class="u">new customer calls missed a month</div><p>Calls after 5pm go to voicemail. Most of those customers ring the next plumber.</p></div><div class="fact"><div class="n">12 hours</div><div class="u">a week re-typing call notes</div><p>Every enquiry is copied into Jobber by hand, so quotes go out a day late.</p></div></div><p class="calc">28 calls x 20% that become jobs x $1,400 average job = about $94,000 a year in potential work. Office time: 12 hours x $32 an hour = about $20,000 a year, time freed up rather than cash saved. Figures from our call on 6 November.</p></div></div>
-  <!-- FILL: one li per build part (2 to 4), numbered 1 to 4. -->
-  <div class="row"><div class="label">Proposed build</div><div><ol class="build"><li><span class="k">1</span><p><b>After hours receptionist.</b> Answers missed and after hours calls on your number, takes the details and books suitable jobs.</p></li><li><span class="k">2</span><p><b>Job intake.</b> Every booking becomes a Jobber job with the caller&#x27;s details, so nobody re-types notes.</p></li><li><span class="k">3</span><p><b>Morning summary.</b> One message at 7am with new jobs, urgent calls and anything that needs a person.</p></li></ol><p class="scope"><b>Connects to</b> your phone line, Google Calendar and Jobber. <b>People still decide</b> quotes and emergency call outs. <b>Not included</b> website, ads or quoting.</p></div></div>
+  <section class="row"><div class="label"><span class="no">01</span>The problem</div><div><div class="facts"><div class="fact"><div class="n">28</div><div class="u">new customer calls missed a month</div><p>Calls after 5pm go to voicemail. Most of those customers ring the next plumber.</p></div><div class="fact"><div class="n">12 hours</div><div class="u">a week re-typing call notes</div><p>Every enquiry is copied into Jobber by hand, so quotes go out a day late.</p></div></div><p class="calc">28 calls x 20% that become jobs x $1,400 average job = about $94,000 a year in potential work. Office time: 12 hours x $32 an hour = about $20,000 a year, time freed up rather than cash saved. Figures from our call on 6 November.</p></div></section>
+  <!-- FILL: one li per build part (2 to 4), numbered 01 to 04. -->
+  <section class="row"><div class="label"><span class="no">02</span>What we build</div><div><ol class="build"><li><span class="k">01</span><p><b>After hours receptionist</b>Answers missed and after hours calls on your number, takes the details and books suitable jobs.</p></li><li><span class="k">02</span><p><b>Job intake</b>Every booking becomes a Jobber job with the caller&#x27;s details, so nobody re-types notes.</p></li><li><span class="k">03</span><p><b>Morning summary</b>One message at 7am with new jobs, urgent calls and anything that needs a person.</p></li></ol><p class="scope"><span><b>Connects to</b> your phone line, Google Calendar and Jobber</span><span><b>People decide</b> quotes and emergency call outs</span><span><b>Not included</b> website, ads or quoting</span></p></div></section>
   <!-- FILL: one div.wk per stage (2 to 4); set repeat(N,1fr) to the number of stages. -->
-  <div class="row"><div class="label">Timeline</div><div><div class="weeks" style="grid-template-columns:repeat(3,1fr)"><div class="wk"><div class="w">Week 1</div><b>Agree and connect</b><p>Call script, booking rules and access.</p></div><div class="wk"><div class="w">Week 2</div><b>Build and test</b><p>Tested on sample calls, not live customers.</p></div><div class="wk"><div class="w">Week 3</div><b>Train and go live</b><p>Your team tries it, then we switch it on.</p></div></div><p class="needs">Needed from you: phone forwarding access, a Jobber login and 10 example calls.</p></div></div>
-  <!-- FILL: anchor bar width = build price / yearly problem cost x 100, min 1.5. Drop the anchor if no agreed cost. tr.opt only if there is a phase 1. -->
-  <div class="row"><div class="label">Costs<span>and next step</span></div><div><div class="anchor" role="img" aria-label="The problem costs about $114,000 a year. The build costs $7,500."><div class="ar"><div class="v">$114,000<small>a year, the current cost</small></div><div class="bar"><span class="b1" style="flex:1"></span></div></div><div class="ar"><div class="v">$7,500<small>once, the build</small></div><div class="bar"><span class="b3" style="width:6.6%"></span></div></div></div><table class="costs"><tr class="main"><td>Full build</td><td>$7,500 USD</td></tr><tr class="opt"><td>Or start with: After hours receptionist only<small>Part 1 on its own, live in two weeks. Job intake and the summary can follow later.</small></td><td>$4,500 USD</td></tr><tr><td>Payment</td><td>50% to start, 50% at go live</td></tr><tr><td>Running costs: calls, number and hosting</td><td>About $290 a month</td></tr><tr><td>Support</td><td>First 30 days included</td></tr></table><p class="next"><b>To proceed:</b> sign the one page agreement, pay the $3,750 deposit and we book the kickoff call for next week.</p></div></div>
+  <section class="row"><div class="label"><span class="no">03</span>Timeline</div><div><div class="weeks" style="grid-template-columns:repeat(3,1fr)"><div class="wk"><i></i><div class="w">Week 1</div><b>Agree and connect</b><p>Call script, booking rules and access.</p></div><div class="wk"><i></i><div class="w">Week 2</div><b>Build and test</b><p>Tested on sample calls, not live customers.</p></div><div class="wk"><i></i><div class="w">Week 3</div><b>Train and go live</b><p>Your team tries it, then we switch it on.</p></div></div><p class="needs"><b>Needed from you</b> phone forwarding access, a Jobber login and 10 example calls.</p></div></section>
+  <!-- FILL: tr.opt only if there is a phase 1. -->
+  <section class="row"><div class="label"><span class="no">04</span>Investment</div><div><table class="costs"><tr class="main"><td>Full build</td><td>$7,500 <small>USD</small></td></tr><tr class="opt"><td>Or start with: After hours receptionist only<small class="d">Part 1 on its own, live in two weeks. Job intake and the summary can follow later.</small></td><td>$4,500 <small>USD</small></td></tr><tr><td>Payment</td><td>50% to start, 50% at go live</td></tr><tr><td>Running costs: calls, number and hosting</td><td>About $290 a month</td></tr><tr><td>Support</td><td>First 30 days included</td></tr></table><div class="next"><div class="k">Next step</div><p>sign the one page agreement, pay the $3,750 deposit and we book the kickoff call for next week.</p></div></div></section>
   <footer><span>Ridgeline AI, Austin TX</span><span>sam@ridgeline.ai, (512) 555 0148</span></footer>
 </article>
 </body>

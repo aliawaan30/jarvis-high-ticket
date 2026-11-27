@@ -5,7 +5,7 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-27.7
+Version: 2026-11-27.8
 
 Student prompt: **"Write the proposal for [business]."**
 
@@ -71,8 +71,8 @@ No proof section, no guarantee box, no demo link, no accept button. The proposal
 
 Do not run the render script on Base44. Build the page from the template.
 
-1. Read `assets/proposal-template.html` as text. Your page is that exact text with only the words, numbers, brand colour, bar width and repeated blocks changed. Never write the page from memory and never start from an earlier proposal artifact.
-2. Replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. Set the anchor bar width to build price divided by the yearly problem cost, times 100, at least 1.5. Remove the anchor block if there is no agreed cost, and the phase 1 row if there is no phase 1.
+1. Read `assets/proposal-template.html` as text. Your page is that exact text with only the words, numbers, brand colour, percent and repeated blocks changed. Never write the page from memory and never start from an earlier proposal artifact.
+2. Replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. In the summary strip, the percent is build price divided by the yearly problem cost, times 100, one decimal. Remove the current cost cell and the percent if there is no agreed cost, and the phase 1 row if there is no phase 1.
 3. Never change the CSS, the layout or the class names. Never add sections or cards.
 4. Check your HTML before you create anything. It must contain the template's whole `<style>` block unchanged and these classes: `doc`, `top`, `row`, `label`, `facts`, `build`, `weeks`, `costs`. Also: every limit in Step 4, no em or en dashes, no brackets or placeholders left (except the problem and cost lines of a quick mode page built before call one), every number matches HQ, the client's currency. If any check fails, start again from step 1.
 5. Save to HQ before the page: the Proposals row (deal_id, version, build_price, currency, monthly_running_cost, timeline, status "draft", file link set to the artifact name "Proposal: [business] v[n]") and the Deal's proposal_link. Read them back.
