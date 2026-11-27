@@ -3,7 +3,7 @@ name: jarvis-workflow-demo
 description: Build a short clickable demo of one job moving through the proposed system, for call two of a custom build. Use when the member asks for a demo, a mock up, a prototype or "something to show" a prospect, or when the call to close playbook offers one after the proposal. Builds an interactive artifact in the member's Artifacts library from the call brief and solution design, with sample data only, ready for Present mode. Not for demo websites (use the Websites pack) and not for the real build (Module 7).
 ---
 
-Version: 2026-11-27.4
+Version: 2026-11-27.5
 
 # Workflow demo
 
@@ -50,7 +50,7 @@ Build one interactive artifact. Rules:
 ## Step 3: save and hand over
 
 1. Save in your Data area, table DealExtra (linked by the Deal id): demo_link (the artifact's name or link), demo_type "mock up", demo_date.
-2. Your reply after building always includes: where it is (Artifacts, Demos folder), the plan in 3 lines, and the full talk track below filled with this client's words. A reply that only says the artifact is ready is not finished.
+2. Creating the artifact ends your turn. So write your reply text first, in the same turn, before you create it: where it will be (Artifacts, Demos folder), the plan in 3 lines, and the full talk track below filled with this client's words. Then create the artifact as the very last step. Then save to DealExtra in your next turn if you could not before.
 3. On call two the member opens it with Present. Never put the demo inside the proposal. Share a public link only if the member asks, after call two, and only after checking it holds no private details.
 
 ### Talk track (private, for the member)

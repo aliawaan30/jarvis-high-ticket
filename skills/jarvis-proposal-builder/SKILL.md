@@ -5,7 +5,7 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-27.4
+Version: 2026-11-27.5
 
 Student prompt: **"Write the proposal for [business]."**
 
@@ -34,6 +34,7 @@ You need all of these. Never invent any of them:
 4. What gets built: two to four parts, each tied to a problem.
 5. Timeline stages and what the client must provide.
 6. Price, currency, payment terms, monthly running costs, support.
+7. The member's agency name, and the email, phone and city the client should see. The member's personal name is not an agency name. If no agency name is saved, this is always on the list.
 
 Ask for everything missing in **one** message, as a short numbered list. Then wait.
 
@@ -74,8 +75,9 @@ Do not run the render script on Base44. Build the page from the template.
 2. Make a copy and replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. Set the anchor bar width to build price divided by the yearly problem cost, times 100, at least 1.5. Remove the anchor block if there is no agreed cost, and the phase 1 row if there is no phase 1.
 3. Never change the CSS, the layout or the class names. Never add sections.
 4. Check before you show it: every limit in Step 4, no em or en dashes, no brackets or placeholders left, every number matches HQ, the currency is the client's.
-5. Create an interactive artifact named "Proposal: [business] v[n]" with that exact HTML, in an Artifacts folder named "Proposals". Updating it later uses Update with agent on the same item, saved as a new version number in HQ.
-6. Show the student the artifact and ask: "Anything to change before you send it?"
+5. Write your reply text first: the price, what changed since the last version (if any) and "Anything to change before you send it?". Creating the artifact ends your turn, so it is always the last thing you do.
+6. Create an interactive artifact named "Proposal: [business] v[n]" with the full HTML, in an Artifacts folder named "Proposals". Every version gets the full HTML written out again from the template. Never pass a summary, a reference to an earlier artifact or a placeholder as the content.
+7. If you can, read the artifact back and check the title and costs are visible. If it shows anything else, rebuild it at once.
 
 The member presents it on call two with Present mode, and sends it with a public link (read only, no sign in). For a PDF, they download the HTML and print it to PDF: the design prints on one A4 page.
 
