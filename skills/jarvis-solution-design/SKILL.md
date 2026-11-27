@@ -3,11 +3,11 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-27.4
+Version: 2026-11-27.6
 
 # Jarvis Solution Design
 
-Draft 1, 2 November 2026, written from the technical lead's delivery experience. Module 6 (Sales), between Call One and the proposal. It replaces the long "prescribe the solution" prompt in that lesson.
+Module 6 (Sales), between call one and the proposal.
 
 ## Why this skill exists
 
@@ -106,7 +106,6 @@ After writing, read the rows back and confirm they saved before you tell the mem
 ---
 
 ## Appendix: solution design template
-(Formerly the appendix "solution design template" below.)
 
 ### Solution design: [client], [project]
 Version [n], [date]. Status: draft for call two. Not a quote, not a signed scope.
@@ -165,11 +164,10 @@ No client price, no margin, no negotiation notes.
 ---
 
 ## Appendix: build patterns
-(Formerly the appendix "build patterns" below.)
 
 ### Build patterns
 
-Most small and medium business pains fit one of these. Pick the pattern, then adapt it to the client's tools and volumes. Sizes refer to the bands in estimating.md. Running cost lines are categories to price, not prices.
+Most small and medium business pains fit one of these. Pick the pattern, then adapt it to the client's tools and volumes. Sizes refer to the bands in the estimating appendix. Running cost lines are categories to price, not prices.
 
 Contents: 1 Enquiry catcher. 2 Missed call recovery and AI receptionist. 3 Quote follow up. 4 Invoice and payment chasing. 5 Booking, reminders and no shows. 6 One job record (custom CRM). 7 Document intake. 8 Weekly numbers. 9 Reviews. 10 Knowledge assistant. 11 Client onboarding. 12 Reactivation.
 
@@ -234,7 +232,7 @@ Integrations: email, storage, the target system.
 Human step: a person confirms any field the model is unsure of, and always money, IDs and legal details.
 Size: medium.
 Running costs: AI usage per document, storage.
-Watch outs: handwriting and poor scans, health or identity data (see the data rules in platform-facts.md).
+Watch outs: handwriting and poor scans, health or identity data (see the data rules in the platform facts appendix).
 
 ## 8. Weekly numbers
 Fits when: the owner cannot see enquiries, quotes, jobs and cash in one place.
@@ -269,7 +267,6 @@ Watch outs: consent and opt outs for email and SMS. Old lists bounce and harm th
 ---
 
 ## Appendix: estimating
-(Formerly the appendix "estimating" below.)
 
 ### Estimating
 
@@ -310,7 +307,6 @@ Published 2026 agency guides put small business single workflows at roughly $1,5
 ---
 
 ## Appendix: platform facts
-(Formerly the appendix "platform facts" below.)
 
 ### Platform facts and feasibility checks
 
@@ -325,6 +321,11 @@ For each tool the design touches, answer five questions:
 5. Is there a test or sandbox account, or would we test on live data?
 
 Then give one status: verified (we ran it), plausible (documented, not run), unknown (not checked or not documented), not supported (checked, it cannot).
+
+## Base44 (checked 27 Nov 2026 from the Base44 docs and changelog, and a live test)
+The agent builds interactive artifacts with Present mode and a read only public link, and downloads them as HTML. Proposals and demos use these.
+The meeting notetaker joins Google Meet or Zoom calls from a connected Google or Outlook calendar and saves notes and action items. Whether a full transcript is kept is not confirmed.
+The agent sends edits to an existing app's editor with the member's approval and credits. It cannot create a new app. Publishing from chat is listed in the changelog (21 Nov) but not yet tested.
 
 ## Base44 (checked 31 Oct to 1 Nov 2026)
 Supported connectors seen: Gmail, Google Calendar, Outlook, QuickBooks. Gmail may connect with full access even when the card says read only, so check the actual access.

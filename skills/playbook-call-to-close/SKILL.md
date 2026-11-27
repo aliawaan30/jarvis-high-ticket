@@ -3,7 +3,7 @@ name: playbook-call-to-close
 description: Run after any sales call, call one or call two, or when the member says "here's my call", pastes or uploads a call, asks about a recent call, wants to prepare for call two, or says a deal is a yes. Also helps them set up call recording. Turns call one into a brief, a review, a solution design, a proposal and a demo; prepares call two; after call two logs the outcome, drafts the agreement and moves the deal. Updates the deal in HQ.
 ---
 
-Version: 2026-11-27.5
+Version: 2026-11-27.6
 
 # Playbook: call to close
 

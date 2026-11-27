@@ -3,7 +3,7 @@ name: jarvis-workflow-demo
 description: Build a short clickable demo of one job moving through the proposed system, for call two of a custom build. Use when the member asks for a demo, a mock up, a prototype or "something to show" a prospect, or when the call to close playbook offers one after the proposal. Builds an interactive artifact in the member's Artifacts library from the call brief and solution design, with sample data only, ready for Present mode. Not for demo websites (use the Websites pack) and not for the real build (Module 7).
 ---
 
-Version: 2026-11-27.5
+Version: 2026-11-27.6
 
 # Workflow demo
 
@@ -45,13 +45,14 @@ Build one interactive artifact. Rules:
 5. Copy: plain words from the brief. Each step has one heading and one sentence. No AI jargon, no claims of results.
 6. Brand: the member's main colour and logo from the Funnel record, small. If there is none, use a plain neutral style. The prospect's name in the title.
 7. It must read well in Present mode on a laptop screen share and on a phone at 390 px.
-8. Open it, click every step and the exception, and fix anything that does not work. Then ask the member to open it in Present mode once and tell you it works.
+8. Check the code yourself before you create it: every step reachable with Next and Back, the exception needs its one click, nothing is cut off at 390 px. In your reply, ask the member to click through it once in Present mode and tell you if anything is off.
 
 ## Step 3: save and hand over
 
-1. Save in your Data area, table DealExtra (linked by the Deal id): demo_link (the artifact's name or link), demo_type "mock up", demo_date.
-2. Creating the artifact ends your turn. So write your reply text first, in the same turn, before you create it: where it will be (Artifacts, Demos folder), the plan in 3 lines, and the full talk track below filled with this client's words. Then create the artifact as the very last step. Then save to DealExtra in your next turn if you could not before.
-3. On call two the member opens it with Present. Never put the demo inside the proposal. Share a public link only if the member asks, after call two, and only after checking it holds no private details.
+1. Before you create the artifact, save in your Data area, table DealExtra (linked by the Deal id): demo_link (the artifact name "Demo: [business]"), demo_type "mock up", demo_date.
+2. Then write your reply text: where it will be (Artifacts, Demos folder), the plan in 3 lines, and the full talk track below filled with this client's words.
+3. Create the artifact last. Creating an interactive artifact usually ends your turn, so anything after it is lost.
+4. On call two the member opens it with Present. Never put the demo inside the proposal. Share a public link only if the member asks, after call two, and only after checking it holds no private details.
 
 ### Talk track (private, for the member)
 

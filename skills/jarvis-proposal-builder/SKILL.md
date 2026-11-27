@@ -5,7 +5,7 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-27.5
+Version: 2026-11-27.6
 
 Student prompt: **"Write the proposal for [business]."**
 
@@ -74,26 +74,26 @@ Do not run the render script on Base44. Build the page from the template.
 1. Open `assets/proposal-template.html`. It is the finished design filled with an example. The `FILL` comments say what repeats.
 2. Make a copy and replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. Set the anchor bar width to build price divided by the yearly problem cost, times 100, at least 1.5. Remove the anchor block if there is no agreed cost, and the phase 1 row if there is no phase 1.
 3. Never change the CSS, the layout or the class names. Never add sections.
-4. Check before you show it: every limit in Step 4, no em or en dashes, no brackets or placeholders left, every number matches HQ, the currency is the client's.
-5. Write your reply text first: the price, what changed since the last version (if any) and "Anything to change before you send it?". Creating the artifact ends your turn, so it is always the last thing you do.
-6. Create an interactive artifact named "Proposal: [business] v[n]" with the full HTML, in an Artifacts folder named "Proposals". Every version gets the full HTML written out again from the template. Never pass a summary, a reference to an earlier artifact or a placeholder as the content.
-7. If you can, read the artifact back and check the title and costs are visible. If it shows anything else, rebuild it at once.
+4. Check before you show it: every limit in Step 4, no em or en dashes, no brackets or placeholders left (except the problem and cost lines of a quick mode page built before call one), every number matches HQ, the currency is the client's.
+5. Save to HQ now, before the page: the Proposals row (deal_id, version, build_price, currency, monthly_running_cost, timeline, status "draft", file link set to the artifact name "Proposal: [business] v[n]") and the Deal's proposal_link. Read them back.
+6. Write your reply text: the price, what changed since the last version (if any), the call two presenter notes from Step 7 for this client, and "Anything to change before you send it?".
+7. Create the interactive artifact named "Proposal: [business] v[n]" with the full HTML, in an Artifacts folder named "Proposals". Creating an interactive artifact usually ends your turn, so it is always the last thing you do. Every version gets the full HTML written out again from the template. Never pass a summary, a reference to an earlier artifact or a placeholder as the content.
+8. If the member says the page looks wrong or empty, rebuild it at once from the template.
 
 The member presents it on call two with Present mode, and sends it with a public link (read only, no sign in). For a PDF, they download the HTML and print it to PDF: the design prints on one A4 page.
 
 `assets/render_proposal.py` stays for local checks by the course team. It enforces the same limits.
 
-## Step 6: save and follow up
+## Step 6: follow up
 
-1. Save to the Proposals table (your Data area): deal_id, version, build_price, currency, monthly_running_cost, timeline, status "draft", and the file link.
-2. Put the link on the Deal's proposal_link in the app.
-3. Only when the student says they have sent it: set the status to "sent", sent_date, move the deal to "proposal sent", and add two due items: in 2 days "Follow up [business] on the proposal", in 5 days "Last nudge: [business] proposal". Proposals not acted on within about 5 days rarely close.
-4. Speed: send it the same day as call two if they did not sign on the call, never later than 24 hours. Send the public link to every decision maker in the brief, not only the contact. Proposals seen by more than one person close far more often.
-5. If they change anything later, save it as a new version. Keep the old one.
+1. Saving happens in Step 5, before the page.
+2. Only when the student says they have sent it: set the status to "sent", sent_date, move the deal to "proposal sent", and add two due items: in 2 days "Follow up [business] on the proposal", in 5 days "Last nudge: [business] proposal". Proposals not acted on within about 5 days rarely close.
+3. Speed: send it the same day as call two if they did not sign on the call, never later than 24 hours. Send the public link to every decision maker in the brief, not only the contact. Proposals seen by more than one person close far more often.
+4. If they change anything later, save it as a new version. Keep the old one.
 
 ## Step 7: presenter notes
 
-Give the student the call two notes from `references/presenter-notes.md`, filled with this client's words and numbers. These are private. They never go in the proposal. For a custom build with no demo yet, offer jarvis-workflow-demo.
+Included in the Step 5 reply, before the page is created. Give the student the call two notes from `references/presenter-notes.md`, filled with this client's words and numbers. These are private. They never go in the proposal. For a custom build with no demo yet, offer jarvis-workflow-demo.
 
 ## Rules
 
