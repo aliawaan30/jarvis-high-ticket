@@ -3,7 +3,7 @@ name: playbook-call-to-close
 description: Run after any sales call, call one or call two, or when the member says "here's my call", pastes or uploads a call, asks about a recent call, wants to prepare for call two, or says a deal is a yes. Also helps them set up call recording. Turns call one into a brief, a review, a solution design, a proposal and a demo; prepares call two; after call two logs the outcome, drafts the agreement and moves the deal. Updates the deal in HQ.
 ---
 
-Version: 2026-11-27.3
+Version: 2026-11-27.4
 
 # Playbook: call to close
 
@@ -19,13 +19,13 @@ When this skill starts on its own (meeting notes arrived, a recording landed), d
 2. Call one brief. The business in one paragraph. The problem as a sequence of events, in their words. What they use now and what it costs. Who does the work and what they cost. The number they agreed and how. Every person who decides or signs, by name and role, and whether they were on the call. Buying signals and objections, quoted. Questions the member should have asked. Save to Calls, link it on the Deal.
 3. Review the call against the checklist below. Yes or no per item, with the timestamp and their exact words. Add the call numbers below. Then the single biggest change for next time and one thing done well. Be direct. Save to Calls (review_score as "x of 8", one_change).
 4. Solution design. Run jarvis-solution-design. Save the link on the Deal.
-5. Proposal. If the price check says go, run jarvis-proposal-builder with the brief and the design. If it says shrink or not ready, stop and tell the member what to fix before call two.
+5. Proposal. Offer jarvis-proposal-builder with the brief and the design. If the price check raised a concern, say it in one line as advice. The member decides; never block the proposal.
 6. Demo. For a custom build, offer jarvis-workflow-demo. For a fixed offer, skip it.
 7. Deal update. Stage call done, call two date, next action, problem cost and confirmed flag.
 8. Report in one short message like the "After a call" example in the brain: the number, the verdict, what is ready, what to send the client today, the objection to prepare for, and one thing to do better.
 
 If a decision maker was missing, the call two invite must include them. Say so in the report.
-If no number was agreed out loud, say so first. The member needs a short follow up call or message to agree it before any proposal.
+If no number was agreed out loud, say so in one line and suggest a quick follow up to confirm it. The member can still go ahead; the proposal then leaves the cost graphic out.
 
 ## Before call two
 

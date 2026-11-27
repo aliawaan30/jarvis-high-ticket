@@ -1243,7 +1243,7 @@ Use the call to close playbook. Here's my call with [business].
 ```
 Paste the transcript or drop the recording in. Jarvis writes the call one brief (the business, the problem in their words, what it costs, the number they agreed and how, signals, objections and the questions you missed), reviews the call, and saves both to the deal. First time? Say "set up my call recording first" and it walks you through it.
 
-If the brief has an agreed number in it, you ran the call properly. If it does not, Jarvis says so first, and you get it agreed before any proposal.
+If the brief has an agreed number in it, you ran the call properly. If it does not, Jarvis flags it. A quick follow up to confirm the number makes the proposal far stronger.
 
 ### m6.3 Prescribe the Solution
 
@@ -1304,7 +1304,7 @@ Jarvis already has your call one brief. It gives you the solution, the build rou
 Use the solution design skill to design the solution for [business].
 
 ```
-Check it says go before you write the proposal. If it says shrink, cut the part it names. If it flags an assumption, clear it with the client before call two.
+Read the price check. It is advice, not a gate. If it says tight, consider cutting the part it names or raising the price. If it flags an assumption, clear it with the client before call two.
 
 Send the quote request to your technical partner the same day. Call two is already booked, so do not sit on it.
 

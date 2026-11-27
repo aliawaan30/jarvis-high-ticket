@@ -1,6 +1,6 @@
 {
   "version": "2026-11-08-course-guide",
-  "snapshot_sha256": "b2cd5fbba5da8343f90e80bf551343d5d480e33ff2149c9ab38997ea6ff11904",
+  "snapshot_sha256": "3dedfe5a2ed0d31e81e06150269b4fbfcb830d9426b8b627b7d733358e854296",
   "modules": [
     {
       "slug": "m1",
@@ -230,14 +230,14 @@
           "title": "Call One: Find the Pain",
           "file": "lessons/m6-call-one-find-the-pain.json",
           "has_body": true,
-          "sha256": "dc241cafd945b6a2ce39d9d800407dcb6396a5ea3233bf9e82309fdd40fb575d"
+          "sha256": "06734940466272d54b0eaee48a9b8442ea69005daf7fa235fb68e9301ada817b"
         },
         {
           "id": "m6-prescribe-the-solution",
           "title": "Prescribe the Solution",
           "file": "lessons/m6-prescribe-the-solution.json",
           "has_body": true,
-          "sha256": "b3bb505e2d99e82153f2e52e9306aa544ed1e23e342edb560f172451e0d662a3"
+          "sha256": "743787a05837d2942570470ef69003d56459ac718f770ffd4533d6ae596157ef"
         },
         {
           "id": "m6-the-proposal-and-demo-generator",

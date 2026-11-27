@@ -45,7 +45,7 @@ Use the call to close playbook. Here's my call with [business].
 ```
 
 > see: A call brief with the problem, the yearly cost the owner agreed to and every decision maker, plus a review scored on 8 points with your call numbers and one thing to change.
-> fix: No number agreed on the call? Jarvis tells you. Get it agreed in a short follow up before any proposal.
+> fix: No number agreed on the call? Jarvis flags it. A quick follow up to confirm it makes the proposal stronger.
 
 ## Design the solution {10 min}
 
@@ -57,7 +57,7 @@ What to build, who builds it, what it costs to run, and a price check before you
 Use the solution design skill to design the solution for [business].
 ```
 
-> see: Two to four parts, each tied to a problem, with build cost, running cost and a go, shrink or too small verdict.
+> see: Two to four parts, each tied to a problem, with build cost, running cost and a short price check.
 > fix: Not sure it can be built? Send the quote request Jarvis wrote to a developer before you quote.
 
 ## Write the proposal {10 min}

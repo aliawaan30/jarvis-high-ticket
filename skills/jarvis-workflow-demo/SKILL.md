@@ -3,7 +3,7 @@ name: jarvis-workflow-demo
 description: Build a short clickable demo of one job moving through the proposed system, for call two of a custom build. Use when the member asks for a demo, a mock up, a prototype or "something to show" a prospect, or when the call to close playbook offers one after the proposal. Builds an interactive artifact in the member's Artifacts library from the call brief and solution design, with sample data only, ready for Present mode. Not for demo websites (use the Websites pack) and not for the real build (Module 7).
 ---
 
-Version: 2026-11-27.3
+Version: 2026-11-27.4
 
 # Workflow demo
 
@@ -21,9 +21,9 @@ On call two the owner has to picture their own person using the system. One job 
 2. Read first: the Deal, its call brief in Calls, section 3 of the solution design (one job, before and after) and the member's brand (colours, font, logo) from the Funnel record. Ask only for what is missing.
 3. You build an interactive artifact in your own Artifacts library. No app is created or changed. Never touch the Agency HQ app, the Funnel app or a client's app for a demo.
 
-## Step 1: plan the demo (show the member, then build)
+## Step 1: plan the demo
 
-Your first reply is the plan only, 6 lines or fewer, ending with "Say go and I'll build it." Do not create or open any artifact in that turn. Build only after the member says go (or a clear yes):
+Plan it quickly, then build straight away. Show the plan in your hand over so the member can ask for changes:
 
 1. The job: one real job type from the brief, for example "a quote request from a new customer".
 2. Steps: 3 to 5, in the order the job moves. Each step is something the business does, not something the software does.

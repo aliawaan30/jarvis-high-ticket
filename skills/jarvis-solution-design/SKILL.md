@@ -3,7 +3,7 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-27.3
+Version: 2026-11-27.4
 
 # Jarvis Solution Design
 
@@ -44,7 +44,7 @@ Missing items do not stop the work. Each one becomes a question in section 9 and
 
 Work through these steps in order. Read the references when the step says so.
 
-1. **Readiness check.** Is there an agreed number, a clear owner of the problem and a list of tools? If the number is missing or was never agreed by the client, say so first. The design can still be drafted, but the price check is marked "not ready".
+1. **Readiness check.** Is there an agreed number, a clear owner of the problem and a list of tools? If the number is missing or was never agreed by the client, say so first. The design and price check still go ahead, with the number marked as unconfirmed.
 2. **Map the job.** Write how one job moves today: trigger, steps, who does each step, which tool, where it stalls. Then the same job after the build. This is the spine of everything else.
 3. **Match each pain to a pattern.** Read [the appendix "build patterns" below](appendix "build patterns" below). Most pains fit a known pattern. Name the pattern, then adapt it to this client. Only design something new when nothing fits, and say so.
 4. **Start small.** Choose the smallest system that removes the biggest pain. Put the part with the largest confirmed dollar figure live first. If the biggest figure rests on a guess (an uncounted volume, an assumed conversion), lead with a part whose number is solid and measure the guess before pricing that part. Anything that does not map to a pain is cut or moved to the follow on list.
@@ -52,7 +52,7 @@ Work through these steps in order. Read the references when the step says so.
 6. **Check every integration.** Read [the appendix "platform facts" below](appendix "platform facts" below). For each tool, record what the build reads and writes, and give it one status: verified, plausible but untested, unknown, or not supported. A tool having an API does not mean this client's plan or account exposes what is needed.
 7. **Choose the build route for each part.** Ladder, cheapest first: configure a tool they already pay for; connect existing tools with a workflow; build on Base44 with Jarvis; custom developer build. Base44 is the default build platform when it fits, because members already pay for it and it keeps hosting, login and data in one place. Say why when it does not fit.
 8. **Estimate.** Read [the appendix "estimating" below](appendix "estimating" below). Give effort bands per part and list running costs as separate monthly lines. Every figure is labelled estimate, quote or confirmed.
-9. **Price check.** Show 10 percent and 5 percent of the agreed annual problem cost next to the estimated build cost and the market band in the estimating appendix. Give one verdict: go, shrink the scope, or the problem is too small for a custom build. Also name a phase 1: the part with the biggest confirmed number on its own, with its own build cost and verdict. Never set the final price. That is the member's call.
+9. **Price check.** Show 10 percent and 5 percent of the agreed annual problem cost next to the estimated build cost and the market band in the estimating appendix. Give one short verdict as advice (looks good, tight or small). It never blocks the proposal. Also name a phase 1: the part with the biggest confirmed number on its own, with its own build cost and verdict. Never set the final price. That is the member's call.
 10. **Find the riskiest assumption.** The one unknown that would most change the design or the cost. Give the smallest test that settles it before call two, for example "log in to their Jobber sandbox and confirm a webhook fires on new quote".
 11. **Write the outputs** in the shape in [the appendix "solution design template" below](appendix "solution design template" below).
 
@@ -148,7 +148,7 @@ Monthly running costs: one line each, labelled.
 
 ## 7. Price check
 Problem cost [x]. 10 percent [x]. 5 percent [x]. Build cost [range]. Market band [range].
-Verdict: go, shrink, too small or not ready, with one sentence on why.
+Verdict (advice only): looks good, tight or small, with one sentence on why.
 Phase 1: [part], build cost [range], suggested price [x], verdict.
 
 ## 8. Risks
@@ -297,12 +297,12 @@ Show:
 1. The agreed annual problem cost and its source.
 2. 10 percent and 5 percent of it, the course's working range.
 3. The estimated build cost range.
-4. A verdict:
-   Go: 5 percent covers the high end of the build cost at least 1.5 times. This is the default floor. The member can change it. When the member builds with Jarvis, the build cost is their time and Base44 credits, so say that and do not block the proposal on a developer rate.
-   Shrink: the gap is too small. Name the part to cut or phase.
-   Too small: the problem is too small for a custom build. Suggest configuring an existing tool or a lower priced offer.
-If no developer rate exists, show the break even instead: the highest hourly rate at which the low and high hour estimates still pass the floor. It tells the member quickly whether the deal can work.
-If the client never agreed the problem cost, write "not ready" instead of a verdict.
+4. A short verdict, as advice only. It never blocks the proposal; the member decides.
+   Looks good: the price comfortably covers the build.
+   Tight: the margin is thin. Suggest the part to cut or phase, or a higher price.
+   Small: the problem may be too small for a custom build. Suggest configuring an existing tool or a lower priced offer.
+When the member builds with Jarvis, the build cost is their time and Base44 credits, so say that instead of using a developer rate.
+If the client never agreed the problem cost, say so and suggest confirming it. Still give the figures.
 
 ## Market band (sanity check, not a price)
 Published 2026 agency guides put small business single workflows at roughly $1,500 to $5,000 to set up plus $500 to $1,500 a month, CRM level builds at roughly $5,000 to $25,000, and custom AI systems at roughly $10,000 to $50,000. If the 5 to 10 percent figure is far above the band, check the problem number was really agreed. If it is far below, the problem may be too small for custom work. Recheck these bands every quarter.

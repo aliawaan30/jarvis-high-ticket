@@ -5,7 +5,7 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-27.3
+Version: 2026-11-27.4
 
 Student prompt: **"Write the proposal for [business]."**
 
