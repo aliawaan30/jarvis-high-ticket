@@ -1,6 +1,6 @@
 {
   "version": "2026-11-08-course-guide",
-  "snapshot_sha256": "3dedfe5a2ed0d31e81e06150269b4fbfcb830d9426b8b627b7d733358e854296",
+  "snapshot_sha256": "6f2fdfbcb3f908e7aa6119dd8bd944a8346888f80cf96039a2cd473e2e6ee26a",
   "modules": [
     {
       "slug": "m1",
@@ -244,14 +244,14 @@
           "title": "The Short Proposal and Separate Demo",
           "file": "lessons/m6-the-proposal-and-demo-generator.json",
           "has_body": true,
-          "sha256": "288503c992ccf68daf76544d1ad98d116e71e25f082b7539ab1d393c6f7cea42"
+          "sha256": "a3ab938a1fa85766fead8ff3c59eed713d6f11b5b070c6f10fd21ac6e2a41ba0"
         },
         {
           "id": "m6-call-two-present-and-close",
           "title": "Call Two: Present and Close",
           "file": "lessons/m6-call-two-present-and-close.json",
           "has_body": true,
-          "sha256": "df7afdbf8ab4a24a8e083bc47c9bd416bb8107a70537cc5d32707d157b2e3b48"
+          "sha256": "1ef64d999319f195ab7e969af76c9f2fcaa7e2d98b04afa2cca5155f98c5b9d4"
         },
         {
           "id": "m6-objections",

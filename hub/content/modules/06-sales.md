@@ -70,7 +70,7 @@ One page, one premium design, built in your Artifacts. Jarvis suggests a full bu
 Use the proposal builder skill to write the proposal for [business].
 ```
 
-> see: A one page proposal you can present or send by link, and short notes for call two.
+> see: A one page proposal in your Artifacts. Open it, check it, and ask Jarvis in chat for any change.
 > fix: Price feels wrong? Tell Jarvis your number. It checks it still covers the build.
 
 ## Build the demo {15 min} optional
@@ -81,7 +81,7 @@ For custom builds. One job and one exception, clickable, on sample data. Jarvis 
 Use the workflow demo skill to build the demo for [business].
 ```
 
-> see: The demo in Artifacts, a 3 line plan and your talk track.
+> see: The demo in your Artifacts. Click through it once in Present mode. Your talk track comes in the next step.
 > fix: Selling a fixed offer like a receptionist? Skip this. Need a demo website instead? Use the Websites pack.
 
 ## Get ready for call two {5 min}
@@ -90,7 +90,7 @@ Use the workflow demo skill to build the demo for [business].
 Use the call to close playbook. Call two with [business] is tomorrow. Get me ready.
 ```
 
-> see: Your presenter notes with their words and numbers, the three objections to expect with answers, and your last three changes to work on.
+> see: Your presenter notes, the demo talk track, the three objections to expect with answers, and your last three changes to work on.
 > fix: Rehearse the anchor and the silence out loud once before the call.
 
 ## After call two {10 min}

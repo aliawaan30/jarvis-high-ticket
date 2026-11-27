@@ -1333,7 +1333,7 @@ No marketing headlines, agency history or embedded demo. Missing numbers stay mi
 Use the proposal builder skill to write the proposal for [business].
 
 ```
-Jarvis builds it as an artifact in your Artifacts library, from one fixed design. You present it on call two in Present mode, and send it with a read only link that opens without a sign in. It prints on one page if a client wants a PDF.
+Jarvis builds it as an artifact in your Artifacts library, from one fixed design. You present it on call two in Present mode, and send it with a read only link that opens without a sign in. It prints on one page if a client wants a PDF. Jarvis just builds it, so open it from Artifacts and read it. Want a change? Say so in chat and Jarvis makes a new version. The first time, Jarvis asks for your agency name and the email and city clients should see.
 
 Read it as the owner. Check every number, deliverable, date and payment term against what was actually agreed. If the scope or price still needs approval, keep it as an internal draft.
 
@@ -1342,7 +1342,7 @@ Not signed on the call? Send the link the same day, to every decision maker, not
 ## Show one useful workflow separately
 For a custom build, a short demonstration can make the solution easier to understand. Open it in Present mode, then return to the proposal. The proposal never links to it.
 
-Jarvis builds it as an interactive artifact: one job, three to five steps, one realistic exception handed to their person, all on sample data with a banner that says so. No app to set up. A clickable mock up is not proof the integrations work, so say it is a mock up.
+Jarvis builds it as an interactive artifact: one job, three to five steps, one realistic exception handed to their person, all on sample data with a banner that says so. No app to set up. A clickable mock up is not proof the integrations work, so say it is a mock up. Click through it once in Present mode before the call. Your talk track for it comes when you ask Jarvis to get you ready for call two.
 
 ```
 Use the workflow demo skill to build the demo for [business].
@@ -1360,7 +1360,7 @@ Can the buyer explain the problem, the change and what they are buying after a q
 
 Call two is where the money is, and it is the easier call if call one did its job. You are not persuading anyone. You are presenting a fix for a problem they already told you costs them real money, at a fraction of that money.
 
-The day before, tell Jarvis call two is coming. It fills your presenter notes with their words and numbers, and picks the three objections this client is most likely to raise. Closing a specific offer on one call, the same four moves apply, straight after the number.
+The day before, tell Jarvis call two is coming. It fills your presenter notes and the demo talk track with their words and numbers, and picks the three objections this client is most likely to raise. Closing a specific offer on one call, the same four moves apply, straight after the number.
 
 ## How to present the proposal
 

@@ -5,7 +5,7 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-27.6
+Version: 2026-11-27.7
 
 Student prompt: **"Write the proposal for [business]."**
 
@@ -34,7 +34,7 @@ You need all of these. Never invent any of them:
 4. What gets built: two to four parts, each tied to a problem.
 5. Timeline stages and what the client must provide.
 6. Price, currency, payment terms, monthly running costs, support.
-7. The member's agency name, and the email, phone and city the client should see. The member's personal name is not an agency name. If no agency name is saved, this is always on the list.
+7. The agency name, email and city the client should see, from memory (agency_name, agency_email, agency_city). If agency_name is missing, your whole reply is this one question and nothing is built in this turn: "What's your agency name, and the email and city your clients should see?" Save the answer, then build. The member's personal name is not an agency name unless they say they trade under it.
 
 Ask for everything missing in **one** message, as a short numbered list. Then wait.
 
@@ -71,14 +71,13 @@ No proof section, no guarantee box, no demo link, no accept button. The proposal
 
 Do not run the render script on Base44. Build the page from the template.
 
-1. Open `assets/proposal-template.html`. It is the finished design filled with an example. The `FILL` comments say what repeats.
-2. Make a copy and replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. Set the anchor bar width to build price divided by the yearly problem cost, times 100, at least 1.5. Remove the anchor block if there is no agreed cost, and the phase 1 row if there is no phase 1.
-3. Never change the CSS, the layout or the class names. Never add sections.
-4. Check before you show it: every limit in Step 4, no em or en dashes, no brackets or placeholders left (except the problem and cost lines of a quick mode page built before call one), every number matches HQ, the currency is the client's.
-5. Save to HQ now, before the page: the Proposals row (deal_id, version, build_price, currency, monthly_running_cost, timeline, status "draft", file link set to the artifact name "Proposal: [business] v[n]") and the Deal's proposal_link. Read them back.
-6. Write your reply text: the price, what changed since the last version (if any), the call two presenter notes from Step 7 for this client, and "Anything to change before you send it?".
-7. Create the interactive artifact named "Proposal: [business] v[n]" with the full HTML, in an Artifacts folder named "Proposals". Creating an interactive artifact usually ends your turn, so it is always the last thing you do. Every version gets the full HTML written out again from the template. Never pass a summary, a reference to an earlier artifact or a placeholder as the content.
-8. If the member says the page looks wrong or empty, rebuild it at once from the template.
+1. Read `assets/proposal-template.html` as text. Your page is that exact text with only the words, numbers, brand colour, bar width and repeated blocks changed. Never write the page from memory and never start from an earlier proposal artifact.
+2. Replace only the text: agency, client, date, title, overview, problems, calculation, build parts, scope lines, timeline, needs, costs, next step. Repeat or remove the marked blocks to match the counts. Set the brand colour in `--brand`. Set the anchor bar width to build price divided by the yearly problem cost, times 100, at least 1.5. Remove the anchor block if there is no agreed cost, and the phase 1 row if there is no phase 1.
+3. Never change the CSS, the layout or the class names. Never add sections or cards.
+4. Check your HTML before you create anything. It must contain the template's whole `<style>` block unchanged and these classes: `doc`, `top`, `row`, `label`, `facts`, `build`, `weeks`, `costs`. Also: every limit in Step 4, no em or en dashes, no brackets or placeholders left (except the problem and cost lines of a quick mode page built before call one), every number matches HQ, the client's currency. If any check fails, start again from step 1.
+5. Save to HQ before the page: the Proposals row (deal_id, version, build_price, currency, monthly_running_cost, timeline, status "draft", file link set to the artifact name "Proposal: [business] v[n]") and the Deal's proposal_link. Read them back.
+6. Create the interactive artifact "Proposal: [business] v[n]" with that HTML, in an Artifacts folder named "Proposals". This is the last thing you do in the turn. Presenter notes and "anything to change" come later, in the call to close playbook's "Before call two" step.
+7. If the member says the page looks wrong, empty or different from the usual design, rebuild it at once from step 1.
 
 The member presents it on call two with Present mode, and sends it with a public link (read only, no sign in). For a PDF, they download the HTML and print it to PDF: the design prints on one A4 page.
 
@@ -93,7 +92,7 @@ The member presents it on call two with Present mode, and sends it with a public
 
 ## Step 7: presenter notes
 
-Included in the Step 5 reply, before the page is created. Give the student the call two notes from `references/presenter-notes.md`, filled with this client's words and numbers. These are private. They never go in the proposal. For a custom build with no demo yet, offer jarvis-workflow-demo.
+Given in the call to close playbook's "Before call two" step, not when the page is built. The notes from `references/presenter-notes.md`, filled with this client's words and numbers. These are private. They never go in the proposal. For a custom build with no demo yet, offer jarvis-workflow-demo.
 
 ## Rules
 
