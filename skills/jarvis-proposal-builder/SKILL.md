@@ -5,7 +5,7 @@ description: Write a one page client proposal after a sales call, in one fixed p
 
 # Proposal builder
 
-Version: 2026-11-27.2
+Version: 2026-11-27.3
 
 Student prompt: **"Write the proposal for [business]."**
 
@@ -24,7 +24,7 @@ Tell the student which mode you picked in one line.
 
 ## Step 2: gather the facts
 
-Read from Agency HQ: the call brief, the solution design (custom mode), the approved offer, the student's brand (logo, main colour) and business details (name, city, email, phone).
+Read from Agency HQ: the call brief, the solution design (custom mode), the approved offer, the student's brand (logo, main colour) and business details (agency name, city, email, phone). The header and footer show the agency name, not the student's own name, and the city the client should see. If the agency name or business contact is missing, ask once and save it. Never guess an email address.
 
 You need all of these. Never invent any of them:
 

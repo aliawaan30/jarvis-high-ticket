@@ -18,7 +18,7 @@ Open it in Present mode from your Artifacts. One job, one exception, about a min
 ## 4. Anchor, then the price, then silence
 "If I solved your [yearly cost] problem for 10 percent of that, would that be a smart investment?"
 Wait for the yes.
-"I'm not charging 10 percent." [Only if the price is 5 percent or less: "I'm not even charging 7.5 percent."] "It's [price] for the full build, and it'll be live in [timeline]."
+"I'm not charging 10 percent." [Only if the price is under 7.5 percent of the yearly cost: "I'm not even charging 7.5 percent."] "It's [price] for the full build, and it'll be live in [timeline]."
 Stop talking. Let them speak first.
 The price you say is the full build. Do not mention phase 1 yet.
 

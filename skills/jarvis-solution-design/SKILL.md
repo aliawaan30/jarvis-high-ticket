@@ -3,7 +3,7 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-27.2
+Version: 2026-11-27.3
 
 # Jarvis Solution Design
 
@@ -298,7 +298,7 @@ Show:
 2. 10 percent and 5 percent of it, the course's working range.
 3. The estimated build cost range.
 4. A verdict:
-   Go: 5 percent is at least twice the high end of the build cost. This is the default floor. The member or Blake can change it.
+   Go: 5 percent covers the high end of the build cost at least 1.5 times. This is the default floor. The member can change it. When the member builds with Jarvis, the build cost is their time and Base44 credits, so say that and do not block the proposal on a developer rate.
    Shrink: the gap is too small. Name the part to cut or phase.
    Too small: the problem is too small for a custom build. Suggest configuring an existing tool or a lower priced offer.
 If no developer rate exists, show the break even instead: the highest hourly rate at which the low and high hour estimates still pass the floor. It tells the member quickly whether the deal can work.
