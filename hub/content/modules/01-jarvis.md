@@ -111,7 +111,7 @@ Create an empty app named Agency HQ. Only a single blank placeholder page. Do no
 
 ## Install your HUD {30 min}
 
-This puts the full HUD into your new app. The builder copies it in five batches, so it takes 15 to 30 minutes. Base44 shows a few safety screens on the way. They're normal.
+This puts the full HUD into your new app. The builder copies it in three batches, about 10 to 15 minutes. Base44 shows a few safety screens on the way. They're normal.
 
 [[pack:hud]]
 
@@ -130,12 +130,11 @@ This puts the full HUD into your new app. The builder copies it in five batches,
 7. When it finishes, screenshot its report and send it to Jarvis.
 
 ```prompt Send to the Agency HQ builder, with the file attached
-Install the attached Agency HQ v4.0.1 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
-Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it) and base44/workflows.
-Batch 2: src/agency-hq/server and src/routes/api/hq/$name.js.
-Batch 3: src/agency-hq/lib, api, hooks, components/ui, and the files directly in src/agency-hq.
-Batch 4: the rest of src/agency-hq/components, and src/agency-hq/pages.
-Batch 5: src/routes/index.jsx (replaces the placeholder page) and src/routes/$.jsx, then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+Install the attached Agency HQ v4.1.0 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
+Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it), base44/workflows, src/agency-hq/server and src/routes/api/hq/$name.js.
+Batch 2: everything else in src/agency-hq (lib, api, hooks, components, pages and the files at its top).
+Batch 3: every file in src/routes from the package (index.jsx replaces the placeholder page; $.jsx, login.jsx, register.jsx, forgot-password.jsx, reset-password.jsx, mfa.jsx), then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+The package uses this app's own components/ui, lib/utils, lib/AuthContext and components/auth files: keep them as they are.
 Do not change any other file of this app and never rewrite or simplify package code. After each batch, say which batch is done and continue with the next one without waiting for me.
 At the end, run the build and fix only genuine build errors, register the workflow to POST /api/hq/afterCall every 5 minutes, and report every table, the build result, the workflow status, and the status code of an empty POST to /api/hq/connections, /api/hq/sendCheck, /api/hq/retellWebhook and /api/hq/jarvisVoice (none may be 404). Do not publish.
 ```

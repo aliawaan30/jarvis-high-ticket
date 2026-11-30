@@ -5,7 +5,7 @@ description: HQ, the business record, kept in the member's Agency HQ app (the Ja
 
 # HQ: the business record
 
-Version: 2026-12-01.1 (matches Agency HQ app v4.0.1, Base44 new app format)
+Version: 2026-12-01.1 (matches Agency HQ app v4.1.0, Base44 new app format)
 
 HQ is the member's whole business in one place. Every skill reads from it and writes back to it. Chat memory holds who the member is. HQ holds the business.
 
@@ -22,8 +22,8 @@ HQ is the member's whole business in one place. Every skill reads from it and wr
 
 Explain each step in plain words before they do it, one step per message, as jarvis-2-brain says. What they will meet, and what to tell them:
 1. **No blank-app button.** Give them this to send in the Base44 build box: "Create an empty app named Agency HQ. Only a single blank placeholder page. Do not add features, entities or designs yet. I will install a package next."
-2. **The package file and the install message:** the member downloads the Agency HQ file (agency-hq-v4.0.1.zip) from Module 1 on the onboarding hub. It goes in the Agency HQ app's builder chat, never in your chat. Give them the exact message in "Install message for the builder" below, word for word, in its own block, to send with the file attached.
-   - The builder copies the package in five batches and can take 15 to 30 minutes. Tell them: "Leave it running. If it stops between batches, reply continue. Message me when it says it's done."
+2. **The package file and the install message:** the member downloads the Agency HQ file (agency-hq-v4.1.0.zip) from Module 1 on the onboarding hub. It goes in the Agency HQ app's builder chat, never in your chat. Give them the exact message in "Install message for the builder" below, word for word, in its own block, to send with the file attached.
+   - The builder copies the package in three batches and takes about 10 to 15 minutes. Tell them: "Leave it running. If it stops between batches, reply continue. Message me when it says it's done."
    - If the builder says the package does not fit this app, offers a "classic app", the command line tool, GitHub, or a port: tell them to reply "This package is built for this app's format. Install it as written, in batches." Never accept a port or a rewrite.
 3. **Approve cards:** "Base44 shows several Approve cards while it installs, for example installing packages, copying package files, adding screens and testing functions. They're normal. Press Approve on each one." Never say how many.
 4. **If the builder stops and asks to continue:** "It sometimes pauses halfway on a big install. Reply continue."
@@ -117,15 +117,14 @@ When an app table lacks a field a skill needs (for example a campaign's spend, c
 
 ## Install message for the builder
 
-Give this to the member word for word, to send in the Agency HQ builder chat with the Agency HQ package file (agency-hq-v4.0.1.zip) attached:
+Give this to the member word for word, to send in the Agency HQ builder chat with the Agency HQ package file (agency-hq-v4.1.0.zip) attached:
 
 ```text
-Install the attached Agency HQ v4.0.1 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
-Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it) and base44/workflows.
-Batch 2: src/agency-hq/server and src/routes/api/hq/$name.js.
-Batch 3: src/agency-hq/lib, api, hooks, components/ui, and the files directly in src/agency-hq.
-Batch 4: the rest of src/agency-hq/components, and src/agency-hq/pages.
-Batch 5: src/routes/index.jsx (replaces the placeholder page) and src/routes/$.jsx, then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+Install the attached Agency HQ v4.1.0 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
+Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it), base44/workflows, src/agency-hq/server and src/routes/api/hq/$name.js.
+Batch 2: everything else in src/agency-hq (lib, api, hooks, components, pages and the files at its top).
+Batch 3: every file in src/routes from the package (index.jsx replaces the placeholder page; $.jsx, login.jsx, register.jsx, forgot-password.jsx, reset-password.jsx, mfa.jsx), then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+The package uses this app's own components/ui, lib/utils, lib/AuthContext and components/auth files: keep them as they are.
 Do not change any other file of this app and never rewrite or simplify package code. After each batch, say which batch is done and continue with the next one without waiting for me.
 At the end, run the build and fix only genuine build errors, register the workflow to POST /api/hq/afterCall every 5 minutes, and report every table, the build result, the workflow status, and the status code of an empty POST to /api/hq/connections, /api/hq/sendCheck, /api/hq/retellWebhook and /api/hq/jarvisVoice (none may be 404). Do not publish.
 ```

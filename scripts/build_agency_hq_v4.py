@@ -1,12 +1,13 @@
-"""Build Agency HQ v4.0.1 for Base44's new app format (TanStack Start).
+"""Build Agency HQ v4.1.0 for Base44's new app format (TanStack Start).
 
 Input:  v3/agency-hq (unzipped v3.16.1 package)
-Output: v4/agency-hq (add-only package) and agency-hq-v4.0.1.zip
+Output: v4/agency-hq (add-only package) and agency-hq-v4.1.0.zip
 """
 import os, re, shutil, json, sys
 
 # Run from the repo root: python3 scripts/build_agency_hq_v4.py
-# Reads course/downloads/jarvis-2/agency-hq-v3.16.1.zip, writes course/downloads/jarvis-2/agency-hq-v4.0.1.zip.
+# Reads course/downloads/jarvis-2/agency-hq-v3.16.1.zip, writes course/downloads/jarvis-2/agency-hq-v4.1.0.zip.
+# Comment stripping needs esbuild on PATH (npm i -g esbuild); without it the zip is larger but equivalent.
 import tempfile, zipfile as _zf
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ROOT = tempfile.mkdtemp(prefix='hq4-')
@@ -367,6 +368,122 @@ export const Route = createFileRoute("/api/hq/$name")({
 print('built', OUT)
 print('functions', len(names), names)
 
+# ---------------------------------------------------------------- lean (v4.1)
+# Reuse what every new Base44 app already ships: its sign in (AuthContext, login pages,
+# query client), its shadcn UI components and cn(). Drop the old /classic page.
+AUTH = """// Agency HQ uses the app's own sign in: src/lib/AuthContext.jsx, mounted in __root.jsx.
+import { useAuth as useAppAuth } from '@/lib/AuthContext';
+
+export const AuthProvider = ({ children }) => children;
+
+export function useAuth() {
+  const a = useAppAuth();
+  return { ...a, authChecked: !a.isLoadingAuth, isLoadingPublicSettings: false, appPublicSettings: null, checkUserAuth: a.refresh };
+}
+"""
+wr(os.path.join(HQ, 'lib', 'AuthContext.jsx'), AUTH)
+
+APP = """import { useEffect } from 'react'
+import { BrowserRouter as Router, Route, Routes, Link } from 'react-router-dom'
+import { Toaster } from '@/components/ui/toaster'
+import './agency-hq.css'
+import HudUrlSync from './HudUrlSync'
+import ScrollToTop from './components/ScrollToTop'
+import UserNotRegisteredError from '@/agency-hq/components/UserNotRegisteredError'
+import { useAuth } from '@/agency-hq/lib/AuthContext'
+import Hud from '@/agency-hq/pages/hq/Hud'
+import Pipeline from '@/agency-hq/pages/hq/Pipeline'
+import Leads from '@/agency-hq/pages/hq/Leads'
+import LeadDetail from '@/agency-hq/pages/hq/LeadDetail'
+import Campaigns, { CampaignDetail } from '@/agency-hq/pages/hq/Campaigns'
+import Clients from '@/agency-hq/pages/hq/Clients'
+import Results from '@/agency-hq/pages/hq/Results'
+import Settings from '@/agency-hq/pages/Settings'
+
+if (typeof document !== 'undefined' && !document.getElementById('agency-hq-fonts')) {
+  [
+    'https://fonts.googleapis.com/css2?family=Geist:wght@100..900&family=Geist+Mono:wght@100..900&display=swap',
+    'https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap',
+  ].forEach((href, i) => {
+    const link = document.createElement('link')
+    link.id = i ? 'agency-hq-fonts-' + i : 'agency-hq-fonts'
+    link.rel = 'stylesheet'
+    link.href = href
+    document.head.appendChild(link)
+  })
+}
+
+const Spinner = () => (
+  <div className="fixed inset-0 flex items-center justify-center" style={{ background: '#051838' }}>
+    <div className="w-8 h-8 border-4 border-slate-700 border-t-sky-300 rounded-full animate-spin"></div>
+  </div>
+)
+
+function SignIn() {
+  const { navigateToLogin } = useAuth()
+  useEffect(() => { navigateToLogin() }, [])
+  return <Spinner />
+}
+
+function NotFound() {
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center gap-3" style={{ background: '#051838', color: '#EAF4FF' }}>
+      <p>Page not found.</p>
+      <Link to="/" style={{ color: '#52B5FF' }}>Back to your HUD</Link>
+    </div>
+  )
+}
+
+function AuthenticatedApp() {
+  const { isLoadingAuth, isAuthenticated, authError } = useAuth()
+  if (isLoadingAuth) return <Spinner />
+  if (authError?.type === 'user_not_registered') return <UserNotRegisteredError />
+  if (!isAuthenticated) return <SignIn />
+  return (
+    <Routes>
+      <Route path="/" element={<Hud />} />
+      <Route path="/pipeline" element={<Pipeline />} />
+      <Route path="/leads" element={<Leads />} />
+      <Route path="/leads/:id" element={<LeadDetail />} />
+      <Route path="/campaigns" element={<Campaigns />} />
+      <Route path="/campaigns/:id" element={<CampaignDetail />} />
+      <Route path="/clients" element={<Clients />} />
+      <Route path="/results" element={<Results />} />
+      <Route path="/settings" element={<Settings />} />
+      <Route path="*" element={<NotFound />} />
+    </Routes>
+  )
+}
+
+export default function App() {
+  return (
+    <Router>
+      <ScrollToTop />
+      <HudUrlSync />
+      <AuthenticatedApp />
+      <Toaster />
+    </Router>
+  )
+}
+"""
+wr(os.path.join(HQ, 'AgencyHQApp.jsx'), APP)
+
+# Point UI components and cn() at the app's own copies.
+for dirpath, dirs, files in os.walk(HQ):
+    if os.sep + 'server' in dirpath: continue
+    for f in files:
+        if not f.endswith(('.jsx', '.js')): continue
+        fp = os.path.join(dirpath, f); s = rd(fp)
+        s2 = s.replace("@/agency-hq/components/ui/", "@/components/ui/").replace("@/agency-hq/lib/utils", "@/lib/utils")
+        if s2 != s: wr(fp, s2)
+
+# The app's own sign in pages, at the paths its login redirect uses.
+for route, comp in (('login', 'LoginPage'), ('register', 'RegisterPage'), ('forgot-password', 'ForgotPasswordPage'),
+                    ('reset-password', 'ResetPasswordPage'), ('mfa', 'MfaPage')):
+    wr(os.path.join(O, 'src', 'routes', route + '.jsx'),
+       f'import {{ createFileRoute }} from "@tanstack/react-router";\nimport {{ {comp} }} from "@/components/auth/{comp}";\n\n'
+       f'export const Route = createFileRoute("/{route}")({{ ssr: false, component: {comp} }});\n')
+
 # ---------------------------------------------------------------- slim
 # Ship only files the app actually imports: the builder retypes every file, so
 # unused template leftovers (46 of 53 shadcn components, old widgets) cost students time.
@@ -375,17 +492,35 @@ _r = subprocess.run([sys.executable, os.path.join(os.path.dirname(os.path.abspat
 print(_r.stdout.splitlines()[0] if _r.stdout else _r.stderr)
 if _r.returncode: sys.exit('slim failed: ' + _r.stderr)
 
+# ---------------------------------------------------------------- strip comments
+# Fewer characters for the builder to retype. Needs esbuild (npx); skipped if missing.
+import shutil as _sh
+_esb = _sh.which('esbuild') or os.path.join(ROOT, 'node_modules', '.bin', 'esbuild')
+if not os.path.exists(_esb):
+    _esb = None
+if _esb:
+    n = 0
+    for dirpath, dirs, files in os.walk(O):
+        for f in files:
+            if f.endswith(('.jsx', '.js', '.ts')) and f != 'routeTree.gen.ts':
+                fp = os.path.join(dirpath, f)
+                r = subprocess.run([_esb, fp, '--loader:.js=jsx', '--loader:.jsx=jsx', '--jsx=preserve', '--legal-comments=none', '--log-level=error', '--outfile=' + fp + '.tmp'], capture_output=True, text=True)
+                if r.returncode: sys.exit('esbuild failed on ' + fp + ': ' + r.stderr)
+                os.replace(fp + '.tmp', fp); n += 1
+    print('comments stripped from', n, 'files')
+else:
+    print('esbuild not found: comments kept')
+
 # ---------------------------------------------------------------- docs
-PROMPT = """Install the attached Agency HQ v4.0.1 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
-Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it) and base44/workflows.
-Batch 2: src/agency-hq/server and src/routes/api/hq/$name.js.
-Batch 3: src/agency-hq/lib, api, hooks, components/ui, and the files directly in src/agency-hq.
-Batch 4: the rest of src/agency-hq/components, and src/agency-hq/pages.
-Batch 5: src/routes/index.jsx (replaces the placeholder page) and src/routes/$.jsx, then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+PROMPT = """Install the attached Agency HQ v4.1.0 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
+Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it), base44/workflows, src/agency-hq/server and src/routes/api/hq/$name.js.
+Batch 2: everything else in src/agency-hq (lib, api, hooks, components, pages and the files at its top).
+Batch 3: every file in src/routes from the package (index.jsx replaces the placeholder page; $.jsx, login.jsx, register.jsx, forgot-password.jsx, reset-password.jsx, mfa.jsx), then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+The package uses this app's own components/ui, lib/utils, lib/AuthContext and components/auth files: keep them as they are.
 Do not change any other file of this app and never rewrite or simplify package code. After each batch, say which batch is done and continue with the next one without waiting for me.
 At the end, run the build and fix only genuine build errors, register the workflow to POST /api/hq/afterCall every 5 minutes, and report every table, the build result, the workflow status, and the status code of an empty POST to /api/hq/connections, /api/hq/sendCheck, /api/hq/retellWebhook and /api/hq/jarvisVoice (none may be 404). Do not publish."""
 
-INSTALL = f"""# Agency HQ v4.0.1 (Jarvis HUD + CRM + cinematic voice): install
+INSTALL = f"""# Agency HQ v4.1.0 (Jarvis HUD + CRM + cinematic voice): install
 
 Agency HQ is the student's command centre: the Jarvis HUD home, the CRM (Pipeline, Leads, lead page, Campaigns, Clients, Results, Settings) and the cinematic voice mode (Talk to Jarvis). Jarvis 2.0 writes into it; the voice mode reads from it.
 
@@ -410,7 +545,7 @@ v4 is built for Base44's new app format (TanStack Start, the default for every a
 ## Install (new app)
 
 1. Create an empty app in the Base44 build box.
-2. In its builder chat, attach this zip and send the prompt below in the same message. The builder copies the package in five batches and may take 15 to 30 minutes. If it stops between batches, reply continue.
+2. In its builder chat, attach this zip and send the prompt below in the same message. The builder copies the package in three batches. If it stops between batches, reply continue.
 3. Check the builder's report: 19 tables, build passing, the workflow active, and none of the four test calls returning 404.
 4. Publish, then Publish again. Open the published app and sign in.
 5. Settings, Connections: paste the Jarvis access token, press Get it for Jarvis on the HUD key and send it to Jarvis, and (Retell add-on) paste the Retell key and press Set up my voice.
@@ -444,20 +579,20 @@ wr(os.path.join(OUT, 'retell-setup.md'), rs)
 wr(os.path.join(OUT, 'TALK-MODE-NOTES.md'), rd(os.path.join(SRC, 'TALK-MODE-NOTES.md')))
 notes = """# Release notes
 
-## v4.0.1 (30 Nov 2026)
+## v4.1.0 (30 Nov 2026)
 Built for Base44's new app format (TanStack Start). v3.16.1 could not be installed on any app created since 19 Oct 2026: the builder refused it, and new apps do not deploy base44/functions.
 1. Add only: the app lives in src/agency-hq with its own router, mounted by src/routes/index.jsx and src/routes/$.jsx, browser only. No core file of the app is replaced.
 2. The 20 backend functions run unchanged as server routes at /api/hq/<name> (src/routes/api/hq/$name.js and src/agency-hq/server). The pages call them through the same functions.invoke code as before.
 3. Jarvis and Retell call /api/hq/<name> with the x-hud-key header. The workflow runs as the app admin; afterCall accepts the admin or the HUD key.
 4. Profile.hud_url: the HUD saves its published address, and the after-call and call-me prompts tell Jarvis to call the HQ endpoints over HTTP instead of the backend-function tool.
 5. hud-* colours ship as plain CSS (agency-hq.css), so tailwind.config.js stays untouched. Geist fonts load at runtime.
-6. Previews folder removed from the zip (5 MB smaller).\n\n## v4.0.1 (1 Dec 2026)\nOnly the files the app imports: 54 unused files removed (46 shadcn components, OAuthConsent, old HudRing, StatTiles, ActivityLogView and TalkPanelV2, two hooks, utils). Five install batches instead of six. Space Grotesk and JetBrains Mono load from a runtime link tag instead of a CSS @import, so a blocked font host no longer stops the HUD loading.
+6. Previews folder removed from the zip (5 MB smaller).\n\n## v4.1.0 (1 Dec 2026)\nOnly the files the app imports: 54 unused files removed (46 shadcn components, OAuthConsent, old HudRing, StatTiles, ActivityLogView and TalkPanelV2, two hooks, utils). Five install batches instead of six. Space Grotesk and JetBrains Mono load from a runtime link tag instead of a CSS @import, so a blocked font host no longer stops the HUD loading.
 
 """
 wr(os.path.join(OUT, 'RELEASE-NOTES.md'), notes + rd(os.path.join(SRC, 'RELEASE-NOTES.md')).split('\n', 1)[1])
 
 import zipfile
-zp = os.path.join(REPO, 'course', 'downloads', 'jarvis-2', 'agency-hq-v4.0.1.zip')
+zp = os.path.join(REPO, 'course', 'downloads', 'jarvis-2', 'agency-hq-v4.1.0.zip')
 if os.path.exists(zp): os.remove(zp)
 with zipfile.ZipFile(zp, 'w', zipfile.ZIP_DEFLATED) as z:
     for dirpath, dirs, files in os.walk(OUT):

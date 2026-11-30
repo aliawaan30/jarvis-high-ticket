@@ -28,7 +28,7 @@ Gate receipt: save the result on the email's Touch as gate result ("ok", the dat
 
 ## Make sure the send gate works (at install, and again at mission 9)
 1. sendCheck is part of the Agency HQ package. Never write or edit it yourself.
-2. If a call to sendCheck returns 404, the endpoint is missing: give the member this exact message for the Agency HQ builder chat, "Copy src/agency-hq/server and src/routes/api/hq/$name.js from the Agency HQ v4.0.1 package exactly as written, rebuild, then send an empty POST to /api/hq/sendCheck and give me the status code", and check again. If it returns 401, the HUD_KEY you sent does not match the app's secret: check it with the member.
+2. If a call to sendCheck returns 404, the endpoint is missing: give the member this exact message for the Agency HQ builder chat, "Copy src/agency-hq/server and src/routes/api/hq/$name.js from the Agency HQ v4.1.0 package exactly as written, rebuild, then send an empty POST to /api/hq/sendCheck and give me the status code", and check again. If it returns 401, the HUD_KEY you sent does not match the app's secret: check it with the member.
 3. The HQ endpoints need the member's Base44 Builder plan or higher. If their plan does not include them, tell them in one line which plan does, and hold all sending until it is sorted.
 4. Test it: one good test email must return ok true, one with "{{first_name}}" in it and a guessed address must return ok false with reasons. Mission 9 is only done when both behave.
 
