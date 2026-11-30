@@ -52,4 +52,4 @@ Open http://localhost:8080. With no Supabase settings the hub runs in preview mo
 2. **No passwords.** Sign in is a 6 digit code (or the link) sent to their email.
 3. **Content behind login.** The lesson text, prompts and file details are bundled into the /api/site function and only returned to a signed in member. The public site is an empty shell. Zips come from private storage through 5 minute signed links.
 4. **Keys.** The service role key lives only in Netlify environment variables. The browser only ever sees the anon key, and every table has row level security.
-5. **Recommended Supabase settings:** Authentication, Providers, Email: keep the email code expiry at one hour, the same as Onboarding 2.0. Keep the default rate limits. Add custom SMTP before launch.
+5. **Recommended Supabase settings:** Authentication, Providers, Email: keep the email code expiry at one hour, the same as Onboarding 2.0. Set Email OTP Length to 6 (new projects default to 8, and the sign in box takes 6). Newer projects also need the table grants at the end of schema.sql. Keep the default rate limits. Add custom SMTP before launch.

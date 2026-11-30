@@ -321,3 +321,6 @@ h1, h2, h3 { font-family: var(--display); }
 
 .main { min-width: 0; }
 .lesson-body { overflow-wrap: anywhere; }
+
+/* centre the page on wide screens */
+.main { margin: 0 auto; }
