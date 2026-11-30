@@ -3,7 +3,7 @@ name: Jarvis 2.0 Onboarding
 programme: 0 to $20k a month with your AI agency
 booking_url: https://REPLACE-WITH-ONBOARDING-CALENDAR-LINK
 discord_url: https://REPLACE-WITH-DISCORD-INVITE
-support_url: https://REPLACE-WITH-TECH-SUPPORT-CALENDAR
+support_url: https://calendar.app.google/RHpoArDb7TbuYYdH9
 support_label: Talk to tech support
 video_url:
 support_note: Post in your private Discord channel. Blake, Ali and the team are in there.
