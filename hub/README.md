@@ -26,7 +26,7 @@ Students still update their own Jarvis: they send "Update my Jarvis 2.0 skills" 
 
 ## One time setup
 
-1. **Supabase:** create a new project. SQL Editor: run supabase/schema.sql. Authentication, Email Templates, Magic Link: add `Your code: {{ .Token }}`. Authentication, URL Configuration: set Site URL to the Netlify URL.
+1. **Supabase:** create a new project. SQL Editor: run supabase/schema.sql. Authentication, Emails: set both Magic link or OTP and Confirm sign up to show `{{ .Token }}` (same design as Onboarding 2.0). Custom SMTP: Resend (smtp.resend.com, port 465, user resend, password = a Resend API key). Authentication, URL Configuration: set Site URL to the Netlify URL.
 2. **Netlify:** Add new site, Import from GitHub, pick jarvis-high-ticket. Base directory: `hub`. Build settings come from hub/netlify.toml.
 3. **Netlify environment variables:** SUPABASE_URL, SUPABASE_ANON_KEY, SUPABASE_SERVICE_ROLE_KEY (mark secret), DISCORD_WEBHOOK_URL (optional, from Discord channel settings, Integrations, Webhooks).
 4. Deploy. The first production build uploads every pack.
@@ -52,4 +52,4 @@ Open http://localhost:8080. With no Supabase settings the hub runs in preview mo
 2. **No passwords.** Sign in is a 6 digit code (or the link) sent to their email.
 3. **Content behind login.** The lesson text, prompts and file details are bundled into the /api/site function and only returned to a signed in member. The public site is an empty shell. Zips come from private storage through 5 minute signed links.
 4. **Keys.** The service role key lives only in Netlify environment variables. The browser only ever sees the anon key, and every table has row level security.
-5. **Recommended Supabase settings:** Authentication, Providers, Email: set the email OTP expiry to 600 seconds (10 minutes). Keep the default rate limits. Add custom SMTP before launch.
+5. **Recommended Supabase settings:** Authentication, Providers, Email: keep the email code expiry at one hour, the same as Onboarding 2.0. Keep the default rate limits. Add custom SMTP before launch.

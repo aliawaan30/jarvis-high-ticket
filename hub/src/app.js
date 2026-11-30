@@ -375,7 +375,7 @@
       e.target.hidden = true; $('#f2').hidden = false; err('');
       $('.login-segs').innerHTML = '<i class="on"></i><i class="on"></i>';
       $('.login h1').textContent = 'Check your email';
-      $('.login-lede').textContent = `We sent a 6 digit code to ${email}. It can take a minute. Check spam too. You can also click the link in the email.`;
+      $('.login-lede').textContent = `We sent a 6 digit code to ${email}. It can take a minute, so check spam too. The code works for one hour.`;
       $('#cd').focus(); cooldown = 60; tick();
     };
     $('#cd').oninput = (e) => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6); if (e.target.value.length === 6) $('#f2').requestSubmit(); };
