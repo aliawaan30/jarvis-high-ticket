@@ -1,0 +1,35 @@
+{
+ "new-footage-test": [
+  "chime",
+  "click",
+  "click-soft",
+  "impact-bass-1",
+  "impact-bass-2",
+  "key-press",
+  "notification",
+  "ping",
+  "pop",
+  "riser",
+  "sparkle",
+  "whoosh",
+  "whoosh-cinematic",
+  "whoosh-short"
+ ],
+ "undercut-scope-gap": [
+  "click-soft",
+  "pop",
+  "whoosh-short"
+ ],
+ "img1407-newstyle": [
+  "chime",
+  "click",
+  "impact-bass-1",
+  "impact-bass-2",
+  "ping",
+  "pop",
+  "riser",
+  "sparkle",
+  "whoosh-cinematic",
+  "whoosh-short"
+ ]
+}

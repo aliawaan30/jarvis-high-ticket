@@ -1,0 +1,147 @@
+{
+ "draft": "draft_26.mp4",
+ "duration": 77.566,
+ "passed": true,
+ "checks": [
+  {
+   "check": "canvas",
+   "status": "PASS",
+   "detail": "1080x1920 30.00fps h264 yuv420p (want 1080x1920 30fps h264 yuv420p)"
+  },
+  {
+   "check": "a/v length",
+   "status": "PASS",
+   "detail": "video and audio differ by 0.033s"
+  },
+  {
+   "check": "loudness",
+   "status": "PASS",
+   "detail": "-14.0 LUFS (want -15.5 to -12.5)"
+  },
+  {
+   "check": "true peak",
+   "status": "PASS",
+   "detail": "-1.2 dBTP (want <= -1.0)"
+  },
+  {
+   "check": "black frames",
+   "status": "PASS",
+   "detail": "none"
+  },
+  {
+   "check": "frozen picture",
+   "status": "PASS",
+   "detail": "nothing static for 0.6s+"
+  },
+  {
+   "check": "duplicate frames",
+   "status": "PASS",
+   "detail": "0.0% exact repeats (judder shows at ~25%; fail above 8%)"
+  },
+  {
+   "check": "caption safe zone",
+   "status": "PASS",
+   "detail": "130 units inside x 65\u20131015, y 270\u20131400"
+  },
+  {
+   "check": "faces",
+   "status": "PASS",
+   "detail": "face found in 66/66 sampled frames, none clipped or covered"
+  },
+  {
+   "check": "hook on frame one",
+   "status": "WARN",
+   "detail": "first on-screen text at 0.00s; no hook graphic at 0s"
+  },
+  {
+   "check": "pacing",
+   "status": "PASS",
+   "detail": "a cut or graphic at least every 6.0s"
+  },
+  {
+   "check": "no presentation graphics",
+   "status": "PASS",
+   "detail": "0 graphics, all of kind ['shot']"
+  },
+  {
+   "check": "instagram safe box",
+   "status": "PASS",
+   "detail": "130 boxes inside x 65-929, y 270-1400 (clear of the top bar, the buttons and the caption rows)"
+  },
+  {
+   "check": "head never sits still",
+   "status": "PASS",
+   "detail": "longest stretch with no punch-in, cut-away or pop-in 6.7s from 47.3s (max 7.5s, reference Dep3rtCOKhV)"
+  },
+  {
+   "check": "caption size locked",
+   "status": "PASS",
+   "detail": "every caption 90px"
+  },
+  {
+   "check": "breath at joins",
+   "status": "PASS",
+   "detail": "every join keeps >= 0.12s of air"
+  },
+  {
+   "check": "pace",
+   "status": "PASS",
+   "detail": "215 wpm, a cut every 3.5s (refs 234-274 wpm, a cut every 3.5-14s)"
+  },
+  {
+   "check": "emphasis budget",
+   "status": "PASS",
+   "detail": "3 push-ins (max 3), 0.0s black and white (max 0s)"
+  },
+  {
+   "check": "sound effects",
+   "status": "PASS",
+   "detail": "18 cues, busiest 10s has 4 (cap 4)"
+  },
+  {
+   "check": "music bed",
+   "status": "PASS",
+   "detail": "present"
+  },
+  {
+   "check": "music not reused",
+   "status": "PASS",
+   "detail": "this job's track is used by no other job"
+  },
+  {
+   "check": "sfx rotated",
+   "status": "PASS",
+   "detail": "'key-press' is 22% of cues (max 35%); 8 different sounds"
+  },
+  {
+   "check": "captions pop word by word",
+   "status": "PASS",
+   "detail": "94/94 multi-word captions land one word at a time (spring 0.7->1.1->1 over 0.2s)"
+  },
+  {
+   "check": "caption length",
+   "status": "PASS",
+   "detail": "longest caption 3 words (style max 3, +1 for a joined little word)"
+  },
+  {
+   "check": "one keyword a caption",
+   "status": "PASS",
+   "detail": "16/130 captions carry a green word (12%; over 40% and nothing stands out)"
+  },
+  {
+   "check": "sfx on visible events",
+   "status": "PASS",
+   "detail": "all 18 cues sit on a cut, punch-in, pop-in or keyword (4.2 per 18s; ~8 reads as designed)"
+  },
+  {
+   "check": "joins read as sentences",
+   "status": "PASS",
+   "detail": "94% of the captioned words heard in order by a second transcriber (want >= 90%)"
+  },
+  {
+   "check": "no clipped words at cuts",
+   "status": "WARN",
+   "detail": "not heard on the re-listen: 47.12s 'them' (b06a)"
+  }
+ ]
+}

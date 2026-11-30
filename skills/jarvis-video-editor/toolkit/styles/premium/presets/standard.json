@@ -1,0 +1,33 @@
+{
+ "_what": "Most of the benchmark: a cut every 5 to 10s, 1 to 3 word pop captions, a few punch-ins, real screenshots, light sound. Benchmark: nicholas.puru (80x), zeeeljain (27x), jasoncooperson, Apex Prime real estate ad. The default for business owners and service providers.",
+ "pacing": {
+  "max_event_gap_s": 9.0,
+  "max_head_run_s": 12.0,
+  "punch_every_s": [
+   4.0,
+   8.0
+  ],
+  "max_punches": 3
+ },
+ "motion": {
+  "max_pushes": 3,
+  "push_every_s": 8.0,
+  "push_min_score": 2,
+  "transitions": {
+   "hook": "whip"
+  }
+ },
+ "audio": {
+  "sfx": "light",
+  "max_sfx_per_10s": 2
+ },
+ "auto_visuals": {
+  "kinds": [
+   "numbers"
+  ],
+  "every_s": 8.0,
+  "gap_s": 0.8,
+  "dur_s": 1.3,
+  "lead_s": 0.08
+ }
+}

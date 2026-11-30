@@ -1,0 +1,413 @@
+{
+ "name": "premium",
+ "status": "v2 (2026-11-11): word-pop captions (Avenir Next Heavy 90, each word springs in on its spoken start, one green keyword a phrase), slow drift on every shot, at most 3 big punch-ins, sounds tied to visible events. v1 (2026-11-10). Blake: 'a simple yet premium editing skill… sound effects, transitions and pop ups in a natural way, not these presentation-style banners that lower the taste'. Built from clean-reel's caption/face/audio machinery with every presentation graphic removed. Pace measured from his reference reel Dep3rtCOKhV (J-289, 31 Oct): a visual change every ~3.4s, longest head run 7.5s, 159 wpm, 1-2 word white captions centre-chest. Here the changes come from cuts and punch-ins, not cards.",
+ "formats": [
+  "short-form"
+ ],
+ "canvas": {
+  "w": 1080,
+  "h": 1920,
+  "fps": 30
+ },
+ "safe": {
+  "top": 270,
+  "bottom": 520,
+  "side": 65
+ },
+ "ig_safe": {
+  "_why": "Instagram Reels UI on a 1080x1920 frame: top bar ~14%, username/caption/audio rows ~27% at the bottom, like/comment/share column ~14% on the right. Captions and pop-ins must sit inside this box.",
+  "x0": 65,
+  "x1": 929,
+  "y0": 270,
+  "y1": 1400
+ },
+ "colours": {
+  "bg": "#0e0e13",
+  "ink": "#FFFFFF",
+  "accent": "#32d09f",
+  "hero": "#32d09f",
+  "shadow": "#000000"
+ },
+ "captions": {
+  "enabled": true,
+  "font_path": "/System/Library/Fonts/Avenir Next.ttc",
+  "font_index": 8,
+  "uppercase": false,
+  "fixed_size": true,
+  "size": 90,
+  "min_size": 90,
+  "max_words": 3,
+  "max_chars": 14,
+  "gap_break_s": 0.4,
+  "y_center": 1250,
+  "y_max": 1330,
+  "side_margin": 151,
+  "stroke_px": 6,
+  "shadow_alpha": 230,
+  "word_gap_frac": 0.31,
+  "pop_s": 0,
+  "linger_s": 0.2,
+  "lead_s": 0.033,
+  "clear_gap_s": 0.4,
+  "hold_s": 0.2,
+  "whole_chunk": false,
+  "hero_only_numbers": true,
+  "shadow_blur": 11,
+  "pop": {
+   "from": 0.7,
+   "peak": 1.1,
+   "s": 0.2
+  },
+  "hero_max": 1,
+  "_why": "Blake 10 Nov on the Ty reel: 'super super mid'. Research the same day: every rated short-form repo builds captions word by word; ours were one small static line. Bigger, heavier, each word lands as he says it.",
+  "merge_orphans": true,
+  "_stroke_why": "6px dark stroke: at 3-4px white and green words vanished on Nicole's white shirt (11 Nov frames)"
+ },
+ "layouts": {
+  "cycle": [
+   "fill"
+  ],
+  "tight_zoom": 1.12,
+  "focus": [
+   0.5,
+   0.4
+  ],
+  "face_at": 0.38,
+  "face_at_under_card": 0.3,
+  "chin_clearance": 40,
+  "blurfill_sigma": 28,
+  "blurfill_dim": -0.18,
+  "max_lift_zoom": 1.0,
+  "lift_punch": 1.0
+ },
+ "pacing": {
+  "cut_gap_s": 0.35,
+  "pre_pad_s": 0.06,
+  "post_pad_s": 0.12,
+  "min_join_gap_s": 0.12,
+  "wpm_range": [
+   150,
+   260
+  ],
+  "max_event_gap_s": 6.0,
+  "hook_deadline_s": 0.3,
+  "max_head_run_s": 7.5,
+  "punch_every_s": [
+   2.5,
+   5.0
+  ],
+  "max_punch_share": 0.5,
+  "_why": "reference Dep3rtCOKhV: 17.6 scene switches/min (avg 3.4s), longest talking-head run 7.5s. A punch-in or a cut every 3-6s gives that pace with nothing stuck on the screen.",
+  "max_static_s": 0.6,
+  "max_punches": 3,
+  "max_bw_s": 0
+ },
+ "graphics": {
+  "allowedKinds": [
+   "shot",
+   "bignum",
+   "versus",
+   "calls"
+  ],
+  "pil_kinds": [
+   "shot",
+   "bignum",
+   "versus",
+   "calls"
+  ],
+  "banned_kinds": [
+   "hook",
+   "lower-third",
+   "lower3",
+   "label",
+   "stat",
+   "checklist",
+   "cta",
+   "scene-stack",
+   "big",
+   "note",
+   "pop",
+   "step",
+   "follow",
+   "counter",
+   "type",
+   "banner",
+   "pill",
+   "title"
+  ],
+  "_why_banned": "Blake 2026-11-10: banners up top for steps, pills, stat cards and presentation cards make it obvious Claude edited it and lower the taste. Text that restates what he is saying is out. qa_gate fails any of these kinds.",
+  "tail_margin_s": 0.1,
+  "hides_captions": [
+   "bignum",
+   "versus"
+  ],
+  "takeovers": [
+   "versus",
+   "calls"
+  ],
+  "shot": {
+   "_what": "a real screenshot or screen recording he mentions, popping in over the upper frame (y 300-1120, clear of the captions) for 1.5-3.5s; it may cover his face briefly, captions keep running",
+   "box_w": 760,
+   "y_top": 300,
+   "radius": 28,
+   "in_s": 0.16,
+   "out_s": 0.12,
+   "min_s": 1.5,
+   "max_s": 3.5,
+   "max_h": 820
+  },
+  "_not_built": "broll cutaways (another clip over his continuing voice) are not built yet; use a real screenshot (shot) or a punch-in instead.",
+  "blur_under": {
+   "kinds": [
+    "versus",
+    "calls"
+   ],
+   "sigma": 18
+  },
+  "bignum": {
+   "_what": "one big green number above his head as he says it, 0.9-1.6s, optional small white tag; no box",
+   "size": 210,
+   "max_w": 800,
+   "cx": 520,
+   "cy": 410,
+   "pop_s": 0.2,
+   "count_s": 0.5,
+   "tag_size": 60,
+   "tag_at": 0.18,
+   "out_s": 0.12,
+   "min_s": 0.8,
+   "max_s": 1.8
+  },
+  "versus": {
+   "_what": "small number vs big number over the dimmed, blurred speaker: A white, line draws, B green counts up; 2-3.5s; captions keep running underneath",
+   "cx": 520,
+   "y_top": 380,
+   "a_size": 150,
+   "b_size": 210,
+   "label_size": 60,
+   "count_s": 0.3,
+   "scrim": 0.62,
+   "in_s": 0.14,
+   "out_s": 0.14,
+   "min_s": 1.8,
+   "max_s": 3.6
+  },
+  "calls": {
+   "_what": "missed calls stacking while a red badge counts to n, over the dimmed, blurred speaker; 1.5-2.6s; a drawing of the line, never presented as proof",
+   "x0": 173,
+   "x1": 867,
+   "y_top": 570,
+   "row_h": 170,
+   "rows": 3,
+   "every_s": 0.045,
+   "badge_size": 110,
+   "scrim": 0.62,
+   "in_s": 0.14,
+   "out_s": 0.14,
+   "min_s": 1.5,
+   "max_s": 2.6,
+   "cx": 520
+  },
+  "max_visuals_per_min": 7,
+  "_visual_rules": "Each visual shows the line being said, uses only his numbers, is up briefly, sits inside ig_safe, and lands with a sound. Text-only cards, banners, pills and step headers stay banned.",
+  "_hides_why": "the visual shows the same words in the same second; two copies of '$5,000' on screen read as clutter (draft 27 round 1)",
+  "hooktitle": {
+   "_what": "the hook in big kinetic words at the top for the first 2 to 3s (benchmark taste only)",
+   "size": 92,
+   "max_w": 800,
+   "max_lines": 2,
+   "cx": 497,
+   "cy": 400,
+   "word_every_s": 0.09,
+   "out_s": 0.2,
+   "min_s": 1.8,
+   "max_s": 3.2
+  },
+  "cta": {
+   "_what": "end card for the last 2 to 3s: the ask in big words over the dimmed speaker, arrow to the button (benchmark taste only)",
+   "size": 100,
+   "max_w": 800,
+   "max_lines": 3,
+   "cx": 497,
+   "cy": 760,
+   "word_every_s": 0.07,
+   "sub_size": 50,
+   "arrow_y": 1180,
+   "scrim": 0.62,
+   "in_s": 0.15,
+   "out_s": 0.01,
+   "min_s": 1.8,
+   "max_s": 3.5
+  },
+  "steps": {
+   "_what": "animated list: items tick in as they are said, over the dimmed speaker (benchmark taste only)",
+   "x0": 100,
+   "x1": 900,
+   "cx": 497,
+   "y_top": 480,
+   "row_gap": 170,
+   "max_items": 4,
+   "title_size": 84,
+   "item_size": 74,
+   "num_size": 58,
+   "scrim": 0.62,
+   "in_s": 0.15,
+   "out_s": 0.15,
+   "min_s": 2.0,
+   "max_s": 5.0
+  }
+ },
+ "audio": {
+  "speech_lufs": -14,
+  "true_peak_db": -1.5,
+  "final_lufs_range": [
+   -15.5,
+   -12.5
+  ],
+  "music_db": -24,
+  "music_fade_out_s": 2.0,
+  "sfx_db": {
+   "default": -18,
+   "whoosh-short": -26,
+   "whoosh": -28,
+   "click-soft": -26,
+   "pop": -25,
+   "impact-bass-1": -20,
+   "typing": -21,
+   "key-press": -24,
+   "ping": -27,
+   "click": -25,
+   "sparkle": -22,
+   "notification": -27,
+   "chime": -22,
+   "error": -24,
+   "riser-build": -21,
+   "impact-bass-2": -16,
+   "whoosh-cinematic": -22
+  },
+  "sfx_for_kind": {
+   "shot": "whoosh-short",
+   "bignum": "pop",
+   "versus": "whoosh-short",
+   "calls": "notification",
+   "hooktitle": "impact-bass-1",
+   "cta": "sparkle",
+   "steps": "pop"
+  },
+  "sfx_for_beat": {},
+  "max_sfx_per_10s": 4,
+  "music_under_speech_db": 14,
+  "voice": {
+   "denoise": true,
+   "atten_lim_db": 12,
+   "chain": "highpass=f=80,equalizer=f=3000:t=q:w=1.2:g=2.5,acompressor=threshold=-22dB:ratio=3:attack=5:release=120:makeup=3"
+  },
+  "sfx_pools": {
+   "shot": [
+    "whoosh-short",
+    "pop",
+    "whoosh"
+   ],
+   "bignum": [
+    "pop",
+    "ping"
+   ],
+   "versus": [
+    "whoosh-short",
+    "whoosh"
+   ]
+  },
+  "rules": {
+   "music": "one licensed track per job, never reused across jobs — qa_gate 'music not reused' fails a repeat (hash match against every projects/*/edit.json)",
+   "sfx": "rotate per edit: no single sound over 35% of cues, and the edit's set of sounds must differ from every other job's (assets/sfx/palettes.json) — qa_gate 'sfx rotated' Every cue sits on something visible (sound_plan.py: the hook turn, a big punch-in, a punch cut, a keyword landing); qa_gate 'sfx on visible events' fails a cue on nothing.",
+   "feel": "sound is felt, not noticed: whoosh/pop 6-8 dB quieter than clean-reel, at most 4 cues in any 10s, a soft cue on about every second punch-in, never every one."
+  },
+  "sfx_min_gap_s": 1.2,
+  "sfx_event_pools": {
+   "push": [
+    "whoosh-short",
+    "whoosh"
+   ],
+   "cut": [
+    "click-soft",
+    "click",
+    "key-press"
+   ],
+   "key": [
+    "pop",
+    "ping",
+    "click-soft",
+    "key-press"
+   ]
+  },
+  "music": "required",
+  "sfx": "full"
+ },
+ "export": {
+  "video_bitrate": "14M",
+  "audio_bitrate": "320k",
+  "cap": {
+   "crf": 21,
+   "max": "5M",
+   "bufsize": "10M",
+   "_why": "the peak bitrate is set per video so any length lands under target_mb (Base44 chat takes about 25 MB)",
+   "target_mb": 22
+  }
+ },
+ "grade": {
+  "look": null,
+  "hdr": "apple"
+ },
+ "reference": {
+  "reel": "https://www.instagram.com/reel/Dep3rtCOKhV/",
+  "file": "styles/premium/reference/Dep3rtCOKhV.mp4",
+  "measured": "J-289 (31 Oct): inner edit 41s; 12 scene switches = 17.6/min, avg 3.4s; longest head run 7.5s; 159 wpm; captions 1-2 words small white sans centre-chest; 47% of it is type cards (we don't copy those: Blake 10 Nov wants no presentation cards).",
+  "not_measurable": "filmed off a monitor with a phone, so zoom size, grade and SFX can't be measured; the punch size 1.12 and SFX levels are our defaults, not copied numbers."
+ },
+ "learned": [
+  {
+   "date": "2026-11-10",
+   "note": "Blake: 'not over adding animations… keeping it simple but looking nice, making sure the captions are in the right spot… sound effects, transitions and pop ups in a natural way, not these presentation style banners'. Punch-in zooms 'are perfect for these reels and actually improve the look'.",
+   "change": "New style. No banners, step headers, pills, stat cards or text that restates speech (gate fails them). Visual pace from hard punch-ins (1.0 to 1.12) on key lines and real screenshots when mentioned. Captions 1-3 words, sentence case, no bounce, under the chin and inside Instagram's UI-safe box. Subtle SFX, music bed under the voice.",
+   "scope": "every short-form video in this style"
+  },
+  {
+   "date": "2026-11-10",
+   "note": "Blake: 'you can still use animations and stuff, just tried to steer you away from the ones that make it feel like Claude edited it'.",
+   "change": "Animation allowed when it reads as editor/camera craft: eased push-ins and drift, animated pop-ins, quick zoom/whip section transitions, hero-word hits inside captions. Still banned: banners, step headers, pills, stat/CTA/note cards, full-screen text cards, text restating speech.",
+   "scope": "every short-form video in this style"
+  },
+  {
+   "date": "2026-11-11",
+   "note": "Blake on the Ty reel draft 1: 'super super mid, not really what im looking for at all'. Research: captions that don't move are the tell.",
+   "change": "Captions rebuilt: Avenir Next Heavy 90px, 1-3 words, each word springs 70->110->100% on its spoken start, one green keyword per phrase. Slow drift on every shot, max 3 big punch-ins landing on a number or hero word, punch-in splits only at clause ends, every sound cue tied to something visible (sound_plan.py; qa_gate 'sfx on visible events').",
+   "scope": "every short-form video in this style"
+  },
+  {
+   "date": "2026-11-11",
+   "note": "Blake on IMG_1407 draft 26 vs 15: 'definitely 26 looks much better, actually looks good. i would definitely include some more visuals to make it even more engaging'. Inspo: a Meta Ad Library advertiser, 'super simple, but has a few animations in stuff which ensures it's not boring overall'.",
+   "change": "Premium v3: three animated visuals drawn by pil_graphics.py, from the ScaleInfo ads he sent (skill references/reference-scaleinfo-ads.md): bignum (a big green number above his head), versus (small number -> big number over the blurred, dimmed speaker) and calls (missed calls stacking to a count). Each shows the line being said with his own numbers, is up 1-3.5s, sits inside ig_safe, lands with a sound; bignum and versus hide the captions that would repeat them. Gate: 'visuals brief and few' (max 7 a minute, face covered at most 25%), IG-safe and face checks. IMG_1407 draft 31: five visuals; a sixth ($100K) was cut because it covered his brow after the punch-in.",
+   "scope": "every short-form video in this style"
+  }
+ ],
+ "motion": {
+  "_why": "nothing on screen is frozen (slow eased drift on every shot) and the 3 strongest lines get a snap punch-in that lands on the word. Hard fill/tight cuts stay the rhythm.",
+  "settle": 0,
+  "settle_s": 0.5,
+  "settle_on_return": 0,
+  "drift_per_s": 0.007,
+  "drift_max": 0.045,
+  "push": 0.09,
+  "push_number": 0.11,
+  "push_in_s": 0.2,
+  "push_out_s": 0.45,
+  "push_hold_min_s": 0.7,
+  "push_hold_max_s": 1.6,
+  "push_every_s": 6.0,
+  "max_pushes": 3,
+  "push_min_score": 3,
+  "bw_push": 0,
+  "auto_push": true,
+  "max_lift": 1.3
+ }
+}

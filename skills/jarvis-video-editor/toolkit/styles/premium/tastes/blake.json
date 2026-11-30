@@ -1,0 +1,7 @@
+{
+ "_what": "Blake Stephens' house taste, the rules in style.json as they are: no hook title or banners, a cut or punch-in every 2.5 to 5s, no shot held over 7.5s, a song and dense sound effects on every video. Presets do not apply.",
+ "audio": {
+  "music": "required",
+  "sfx": "full"
+ }
+}

@@ -5,7 +5,7 @@ description: Plan and set up the student's first Meta ad campaign, then check it
 
 # Meta campaign setup (basic version)
 
-Version: 2026-11-13.1
+Version: 2026-11-26.3
 
 Student prompts:
 1. **"Set up my Meta ads."**
@@ -17,7 +17,8 @@ Jarvis never logs in to Meta and never publishes anything. The student clicks. J
 
 1. Agency HQ must exist and its app ID must be saved. If not, stop and say: "I need Agency HQ set up first. Install the Agency HQ skill and say 'set up my CRM'."
 2. The landing page must be live and the student must have tested it on their phone, start to finish. If not, stop and say: "Let's finish and test your landing page first. Ads only go on once it works."
-3. Save everything as jarvis-hq says. The Campaign row is in the Agency HQ app; spend, budget, targets, ad names and decisions go in CampaignExtra in your Data area, linked by the Campaign's id. Never add fields to the app.
+3. There must be ready ads in HQ: AdCreative rows with status ready or edited (videos from the video editor skill, statics from the static ad creator). If there are none, say which step is next: "Let's write your scripts first" or "Send me your recordings and say 'edit my ad'".
+4. Save everything as jarvis-hq says. The Campaign row is in the Agency HQ app; spend, budget, targets, ad names and decisions go in CampaignExtra in your Data area, linked by the Campaign's id. Never add fields to the app.
 
 ## Step 1: work out the numbers
 
@@ -48,7 +49,7 @@ Show the plan and wait for approval:
 
 1. **Campaign name:** [Niche] Leads [Month Year]. Example: Plumbers Leads Nov 2026.
 2. **Ad set name:** [Country] Broad.
-3. **Ads:** the number from Step 1, each a genuinely different angle. Use the finished videos from the ad editing skill and the statics. Name each ad [Angle] [Hook number] [Video or Static]. Example: Missed calls Hook1 Video.
+3. **Ads:** the number from Step 1, picked from the AdCreative rows in HQ, each a genuinely different angle. Meta's delivery system rewards real variety: ads that differ in angle, format or opening picture reach different people, while near copies compete for the same ones. Three hooks on one body count as one idea, so never fill the slots with hooks of a single script. With 3 or more ads, use two hooks of the strongest angle and one ad from each other angle; add a static if there's room. Use each row's name as the ad name (example: Missed calls Hook1 Video).
 4. **Daily budget** from Step 1.
 5. **Landing page link** with tracking added to each ad: `?utm_source=meta&utm_campaign=[campaign name]&utm_content=[ad name]`, spaces replaced with hyphens.
 
@@ -87,8 +88,8 @@ Explain in one line: "Your ad's words do the targeting now. Narrowing the audien
 
 **Block 5: the ads, one per angle.**
 1. Create the ad and name it from the plan. Identity: their Facebook page and Instagram.
-2. Upload the video (vertical) or static.
-3. Primary text: the first two lines of the script or the static's text. Headline: the angle in 6 words or fewer.
+2. Upload the media. Video: the vertical 9:16 file, then under placements customise Feed with the 4:5 feed file (feed_file_link on the same row; the video editor makes both). Static: the 4:5 image, plus the 9:16 version for Stories and Reels.
+3. Primary text and headline: copy them from that ad's AdCreative row (primary_text, headline). Paste them in Jarvis's message for each ad so the student can copy them. Reels shows only about the first 40 characters of primary text, so the opening words carry the ad; the headline stays under 40 characters.
 4. Website URL: the landing page with that ad's tracking link.
 5. Button: Apply now or Learn more.
 6. Open the creative enhancements and **switch off text improvements**. Meta must not rewrite their words.
@@ -99,7 +100,7 @@ Explain in one line: "Your ad's words do the targeting now. Narrowing the audien
 2. Publish. Ads go into review, usually within a day.
 3. Say: "Now leave it alone for 24 hours. Send me a screenshot tomorrow and say 'check my ads'."
 
-Save the campaign: in the app's Campaign table the name, status "live" and approved_date; in CampaignExtra the date live, daily budget, spending limit, each ad's name and angle, and the target numbers.
+Save the campaign: in the app's Campaign table the name, status "live" and approved_date; in CampaignExtra the date live, daily budget, spending limit and the target numbers. On each AdCreative row used: status live and campaign_id.
 
 ## Step 4: the checks
 
@@ -118,13 +119,15 @@ Also read Agency HQ for applications and booked calls from each ad (the "came fr
 3. **Kill:** no application after spending 2 x the target cost per application, no application by day 14, or cost per application above 2 x target. Turn it off and write one line on why.
 4. **Keep running:** anything else. Check again next week.
 
-**Hard stop (check every time):** add up total spend. If it has reached the student's 2 week loss limit and Agency HQ shows no booked call, tell them to pause the campaign now. Then review the offer, the landing page and the application with them before any more money goes in. Never suggest continuing past the loss limit without a booked call.
+**Hard stop (check every time):** add up total spend. If it has reached the student's 2 week loss limit and Agency HQ shows no booked call, tell them to pause the campaign now. Then find the bottleneck with them before any more money goes in, in this order, stopping at the first one that fails: the offer (is the outcome clear and worth a call?), the ads (did people click: link CTR?), the landing page and application (did clickers apply?), booking (did applicants book?), the call (did booked calls show and close?). Fix only that one thing. Never suggest continuing past the loss limit without a booked call.
 
 Tell the student which ads to scale, fix or kill, in plain words, with the numbers.
 
 ## Step 5: log every decision
 
-Save each check to CampaignExtra: date, each ad's spend, applications, booked calls, cost per application, decision and reason. After 4 weeks, give a short review: which angles won, which died and why, and whether the target numbers should change.
+Save each check to CampaignExtra: date, each ad's spend, applications, booked calls, cost per application, decision and reason. On each AdCreative row write result_note (the decision and its numbers), and set status killed or winner. A winner is an ad marked Scale.
+
+When an ad is a winner, offer the next step in one line: "Want 3 new hooks on this one? The ad scripting skill writes them, you film only the hooks, and the video editor joins them to the same body." After 4 weeks, give a short review: which angles won, which died and why, and whether the target numbers should change.
 
 ## Rules
 

@@ -1,0 +1,51 @@
+[
+ {
+  "in": 139.4,
+  "out": 151.75,
+  "role": "hook",
+  "why": "Hook: same receptionist, 10x the price. The payoff line, pulled to the front; drops the 'Meaning,' that leaned on the line before it."
+ },
+ {
+  "in": 9.4,
+  "out": 17.95,
+  "why": "Sets up the small-problem case: a business only missing $1,000 of deals."
+ },
+ {
+  "in": 18.6,
+  "out": 25.05,
+  "clause_end": true,
+  "why": "The price you'd ask. Stops at '$500 a month' before the rambling 'in terms of to actually keep the system running\u2026'."
+ },
+ {
+  "in": 30.1,
+  "out": 36.45,
+  "why": "Why that fails: a $1,000 problem with $5,000 upfront. The 4 restarts of 'not actually solving the problem' (36-52s) are cut."
+ },
+ {
+  "in": 52.45,
+  "out": 65.2,
+  "why": "Turn: the construction company, 30 missed calls, $100K average deal."
+ },
+ {
+  "in": 65.4,
+  "out": 67.6,
+  "clause_end": true,
+  "why": "The maths, part 1: 30 more people speak to them. Stops before 'come in directly with the\u2026' (the last word is not clear on the recording, two transcribers disagree)."
+ },
+ {
+  "in": 69.15,
+  "out": 81.4,
+  "why": "The maths, part 2: close two or three at 100 grand, $300,000 missed."
+ },
+ {
+  "in": 87.2,
+  "out": 96.8,
+  "why": "Payoff: $5,000 to solve a $200K a month problem. 'It's a fucking no-brainer.' Skips 81-87s, which the close says better."
+ },
+ {
+  "in": 128.4,
+  "out": 137.9,
+  "role": "close",
+  "why": "Close: bigger problems for bigger businesses, charge more."
+ }
+]
