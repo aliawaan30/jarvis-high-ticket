@@ -25,9 +25,9 @@
       "id": "hud",
       "module": 1,
       "title": "Agency HQ app (your HUD)",
-      "prebuilt": "course/downloads/jarvis-2/agency-hq-v3.16.1.zip",
-      "version": "3.16.1",
-      "note": "Phone layout, Connections screen, Set up my voice."
+      "prebuilt": "course/downloads/jarvis-2/agency-hq-v4.0.1.zip",
+      "version": "4.0.1",
+      "note": "Built for the new Base44 app format. Installs in batches."
     },
     {
       "id": "offer",

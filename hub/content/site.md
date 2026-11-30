@@ -31,7 +31,7 @@ Have these ready. It takes 2 minutes to check.
 
 1. A computer with Chrome or Safari. Setup does not work well on a phone.
 
-2. Your Base44 account, signed in. Your plan must include backend functions (Builder plan or higher), because your HUD uses them.
+2. Your Base44 account, signed in. Your plan must be Builder or higher, because your HUD runs its own server code.
 
 3. Your Jarvis from the free course. No Jarvis yet? Pick "I'm new to Jarvis" above and we'll show you how.
 

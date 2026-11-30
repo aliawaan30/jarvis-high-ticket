@@ -3,7 +3,7 @@ name: jarvis-landing-page
 description: Build a compact offer-led landing page, progressive application and qualified booking page from the saved offer. Use for a student B2B service funnel, with a VSL or a no-video offer-testing mode.
 ---
 
-Version: 2026-11-18.2
+Version: 2026-12-01.1
 
 # Jarvis Landing Page
 
@@ -17,7 +17,14 @@ Reference-inspected instruction draft. Revised 5 November 2026 from Blake's page
 
 ## Start from the saved offer
 
-Student prompt: **“Run the landing page skill for my offer. Domain: [x]. Calendar: [link]. Video: [link or none yet].”**
+Student prompt: **“Use the landing page skill to build my landing page from my approved offer. Show me the colour palettes first, and use my booking page for calls.”**
+
+A domain is optional. The page works on its Base44 address; a custom domain can be added later. Never hold the build for a domain.
+
+**The booking page (Google or Microsoft, never Calendly).** If the member has no booking page yet, walk them through one, one step per message:
+1. Google Calendar (Gmail or Google Workspace): open Google Calendar on a computer, click Create, then Appointment schedule. Title "[Business] call", 30 minutes, their working hours, video conferencing Google Meet. Save, then Share and copy the booking page link.
+2. Microsoft 365: open Microsoft Bookings, create a booking page with one 30 minute service and their hours, publish it and copy the link.
+3. They send you the link. Save it on the Funnel record and use it on the booking page.
 
 Read the member's saved buyer/problem/solution brief, six-line offer, approved claims, identity and current funnel. Do not ask them to paste these again. Resolve only missing inputs that affect this build: intended offer if ambiguous, identity/domain, calendar, video mode and meaningful fit criteria. Draft without a missing calendar; ask for it and report the connection gap outside the prospect page.
 

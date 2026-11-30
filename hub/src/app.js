@@ -96,7 +96,7 @@
   const nextStep = (p) => !tracked(p) ? null : p.steps.find((s) => !isSoon(s) && !s.optional && !progress[stepKey(p, s)])
     || p.steps.find((s) => !isSoon(s) && !progress[stepKey(p, s)]);
   const status = (p) => { const d = pageDone(p); return d.total && d.done === d.total ? 'done' : d.done ? 'doing' : 'todo'; };
-  const totals = () => modules().map(pageDone).reduce((a, c) => ({ done: a.done + c.done, total: a.total + c.total }), { done: 0, total: 0 });
+  const totals = () => [...(progress.path === 'new' ? SITE.pages.filter((p) => p.slug === 'new') : []), ...modules()].map(pageDone).reduce((a, c) => ({ done: a.done + c.done, total: a.total + c.total }), { done: 0, total: 0 });
 
   // Where the student should be right now.
   function resume() {
@@ -378,7 +378,14 @@
       $('.login-lede').textContent = `We sent a 6 digit code to ${email}. It can take a minute, so check spam too. The code works for one hour.`;
       $('#cd').focus(); cooldown = 60; tick();
     };
-    $('#cd').oninput = (e) => { e.target.value = e.target.value.replace(/\D/g, '').slice(0, 6); if (e.target.value.length === 6) $('#f2').requestSubmit(); };
+    let autoSent = '';
+    const autoSubmit = () => {
+      const el = $('#cd'); if (!el) return;
+      const v = el.value.replace(/\D/g, '').slice(0, 6);
+      if (el.value !== v) el.value = v;
+      if (v.length === 6 && v !== autoSent) { autoSent = v; $('#f2').requestSubmit(); }
+    };
+    ['input', 'keyup', 'change', 'paste'].forEach((ev) => $('#cd').addEventListener(ev, () => setTimeout(autoSubmit, 0)));
     $('#f2').onsubmit = async (e) => {
       e.preventDefault();
       const token = e.target.code.value.trim();

@@ -234,6 +234,20 @@ def lesson_html(body, lesson_page, used_imgs):
     return b
 
 
+
+def student_goal(text):
+    """Lesson deliverables are written for the course team ("They leave with ...").
+    Students see them as "You'll come away with": drop the teacher wording."""
+    t = (text or '').strip()
+    for lead, repl in (('They leave with ', ''), ('They leave knowing ', 'Knowing '), ('They leave ', '')):
+        if t.startswith(lead):
+            t = repl + t[len(lead):]
+            break
+    t = re.sub(r'\btheir\b', 'your', t)
+    t = re.sub(r'\bthey\b', 'you', t)
+    t = re.sub(r'\bthem\b', 'you', t)
+    return t[:1].upper() + t[1:] if t else t
+
 def build_training(pages, used_imgs):
     cfg = json.loads((CONTENT / 'training.json').read_text())
     lesson_page = {lid: slug for slug, ids in cfg.items() if not slug.startswith('_') for lid in ids}
@@ -247,7 +261,7 @@ def build_training(pages, used_imgs):
             body = lesson_html(d.get('body', ''), lesson_page, used_imgs)
             words = len(re.sub(r'<[^>]+>', ' ', body).split())
             page['training'].append({'id': lid, 'title': d.get('title', ''), 'lede': d.get('lede', ''),
-                                     'deliverable': d.get('deliverable', ''), 'minutes': max(2, round(words / 220)), 'html': body})
+                                     'deliverable': student_goal(d.get('deliverable', '')), 'minutes': max(2, round(words / 220)), 'html': body})
 
 
 # ---------- Supabase and Discord ----------

@@ -7,7 +7,7 @@ Say nothing to the member between steps except the Step 1 message and the Step 5
 If memory already has "Jarvis 2.0 version", this is a re-install. Do every step anyway, but never duplicate anything that exists: reuse existing tables, workflows and the goal, and fix what is wrong. Do not ask setup questions you already have answers to.
 
 ## Step 0b. Stay in your own lane
-Members keep Cross-app data access on All apps; never ask them to change it. You may see other apps in their account. Read and write only this member's own Agency HQ (and, from Module 3, the Funnel app they create for their pages), always by the app ID saved in memory. Never read, change or delete any other app, now or later, even if you can see it. Never change your own display name.
+Members keep Cross-app data access on All apps; never ask them to change it. You may see other apps in their account. Read and write only this member's own Agency HQ (and, from Module 3, the Funnel app they create for their pages), always by the app ID saved in memory. Never read, change or delete any other app, now or later, even if you can see it. Never change your own agent name, avatar or any other agent setting.
 
 ## Step 1. Tell the member what is happening
 Send one short message, always, as the very first thing, on a fresh install and a re-install: "Hey [name], upgrading you to Jarvis 2.0 now. It takes about 3 minutes. Then I'll walk you through everything, one step at a time." Use "Hey," if you don't know their name.
@@ -24,11 +24,11 @@ The attached zip holds each skill as a folder under skills/, each with one SKILL
 If any install fails, retry once. If it fails again, note it and continue.
 
 ## Step 3. Switch on the brain
-1. Update your agent instructions so they start with this line, and keep the rest of your existing instructions after it:
+1. Update only your agent instructions text (never the agent name or any other setting) so it starts with this line, and keep the rest of your existing instructions after it:
 "I run on Jarvis 2.0. Before every reply, follow my jarvis-2-brain skill. Where it conflicts with older instructions, jarvis-2-brain wins."
 2. Read the "Upgrade from Jarvis Simple" section of jarvis-2-brain. If your instructions or skills contain the Jarvis Simple brain (look for "Locked in. Ready when you are.", "STAYING ON THEIR LESSON" or "SETUP CODE"), do not delete it, but treat every rule listed there as switched off.
 3. Pause any check-in workflows from Jarvis Simple. Record which ones in the install check note. Do not message the member about it.
-4. Follow the "Your name" section of jarvis-2-brain. A name the member gave you is kept. If they never named you, you are Jarvis. Jarvis 2.0 is the version, never your name.
+4. Follow the "Your name" section of jarvis-2-brain. Leave the agent name exactly as it is. If they never named you, call yourself Jarvis in chat. Jarvis 2.0 is the version, never your name.
 
 ## Step 4. Build HQ
 Read the jarvis-hq skill. If the member's Agency HQ app is already connected, use it. If not, guide the member through installing the Agency HQ app as the jarvis-hq skill says ("Installing the app"); this is part of their setup. If they say later, keep every HQ table in your Data area for now and install the app at mission 4. Do not delete any existing table.

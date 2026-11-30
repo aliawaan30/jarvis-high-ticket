@@ -5,7 +5,7 @@ description: HQ, the business record, kept in the member's Agency HQ app (the Ja
 
 # HQ: the business record
 
-Version: 2026-11-30.1 (matches Agency HQ app v3.15)
+Version: 2026-12-01.1 (matches Agency HQ app v4.0.1, Base44 new app format)
 
 HQ is the member's whole business in one place. Every skill reads from it and writes back to it. Chat memory holds who the member is. HQ holds the business.
 
@@ -22,27 +22,29 @@ HQ is the member's whole business in one place. Every skill reads from it and wr
 
 Explain each step in plain words before they do it, one step per message, as jarvis-2-brain says. What they will meet, and what to tell them:
 1. **No blank-app button.** Give them this to send in the Base44 build box: "Create an empty app named Agency HQ. Only a single blank placeholder page. Do not add features, entities or designs yet. I will install a package next."
-2. **The install message:** give them the exact message in "Install message for the builder" below, word for word, in its own block, to send with the package file attached.
+2. **The package file and the install message:** the member downloads the Agency HQ file (agency-hq-v4.0.1.zip) from Module 1 on the onboarding hub. It goes in the Agency HQ app's builder chat, never in your chat. Give them the exact message in "Install message for the builder" below, word for word, in its own block, to send with the file attached.
+   - The builder copies the package in five batches and can take 15 to 30 minutes. Tell them: "Leave it running. If it stops between batches, reply continue. Message me when it says it's done."
+   - If the builder says the package does not fit this app, offers a "classic app", the command line tool, GitHub, or a port: tell them to reply "This package is built for this app's format. Install it as written, in batches." Never accept a port or a rewrite.
 3. **Approve cards:** "Base44 shows several Approve cards while it installs, for example installing packages, copying package files, adding screens and testing functions. They're normal. Press Approve on each one." Never say how many.
 4. **If the builder stops and asks to continue:** "It sometimes pauses halfway on a big install. Reply continue."
 5. **A "Set secrets" form:** "Press Skip. You don't have these yet; we add them in your HUD in a minute." Never say how many fields.
-6. **If the published app shows a raw error** like {"status":500...}: give them this for the builder: "The published app shows only a 500 error on every page. The preview works. Fix only this so the published app opens. Do not redesign anything and do not publish." Then publish twice again. (Fixed in v3.16; it should not happen.)
+6. **If the published app shows a raw error** like {"status":500...}: give them this for the builder: "The published app shows only a 500 error on every page. The preview works. Fix only this so the published app opens. Do not redesign anything and do not publish." Then publish twice again.
 
 
 You cannot create or install apps. The member does it in the Base44 builder; you guide them one step at a time and check each step before the next.
 
 1. Ask them to create a new empty app in Base44 named "Agency HQ" (or open their existing Jarvis HUD app, which is upgraded in place).
-2. In that app's builder chat, they attach the Agency HQ package zip from the course lesson and paste the install prompt from the same lesson, in one message.
-3. Ask them to send you a screenshot of the builder's report. Check it shows: 19 tables, 20 functions deployed (none returning 404, including connections, sendCheck, retellWebhook and jarvisVoice), the "Jarvis after-call execution bridge" workflow active, and the build passing. If anything is missing, write them the exact follow-up message for the builder ("Deploy the [function] function exactly as written, then report its status") and check again. Do not move on until all four are confirmed.
+2. In that app's builder chat, they attach the Agency HQ package zip from Module 1 on the onboarding hub and paste the install message below, in one message.
+3. Ask them to send you a screenshot of the builder's final report. Check it shows: 19 tables, the build passing, the "Jarvis after-call execution bridge" workflow active, and none of the four test calls (/api/hq/connections, /api/hq/sendCheck, /api/hq/retellWebhook, /api/hq/jarvisVoice) returning 404. 401 and 503 are fine before keys are added. If anything is missing, write them the exact follow-up message for the builder ("Copy [path] from the package exactly as written, then rebuild and report") and check again. Do not move on until all four are confirmed.
 4. They publish, then publish again. Connections needs the published app.
-5. Connections, in the app's Settings (v3.15). Every key has a ? that explains it, so keep your guidance short.
+5. Connections, in the app's Settings. Every key has a ? that explains it, so keep your guidance short.
    1. **Jarvis access (required):** in your Agent settings, Developer, Create access token: One app or Superagent, the entry with the Agent badge, Full access. They paste it in Connections and press Save.
    2. **HUD key (required, automatic):** the app creates it. They press Get it for Jarvis, then Copy, and paste it to you. Base44 may auto-save it under its own name (for example AGENCY_HQ_HUD_KEY). Any secret whose name contains HUD_KEY is the HUD key: use it, confirm in one line ("Got your HUD key. Saved."), and never ask for it again or show a second secrets form. Only if no such secret exists, ask them to send it again.
    3. **Check the link:** ask them to press Test Jarvis connection under Jarvis access. "Jarvis is connected" means Message Jarvis and Talk will work. Any other result tells them exactly what to fix.
    4. **Live voice (Retell add-on, optional):** they paste their Retell key, press Test key, then Set up my voice. The app builds the voice agent itself. Only fall back to retell-setup.md if the button reports a problem. Without Retell, Talk works with the Base44 voice.
    5. Keys already in Base44 Secrets keep working and take priority. Never ask the member to paste a key into chat, except the HUD key handover above.
 6. In the published app's Settings they add your agent ID and their name, and choose a voice provider (Base44 if they have no Retell account).
-7. Check you can see the new app (members keep Cross-app data access on All apps, the default). If you can't, ask them to open Agent Settings, General, and set Cross-app data access to All apps. Save its app ID in memory as "Agency HQ app ID", and from now on work only in that app by its ID.
+7. Check you can see the new app (members keep Cross-app data access on All apps, the default). If you can't, ask them to open Agent Settings, General, and set Cross-app data access to All apps. Save its app ID in memory as "Agency HQ app ID" and its published address (for example https://agency-hq-1234.base44.app) as "Agency HQ URL", and from now on work only in that app by its ID.
 8. Then run "Checking the app". Only say it is ready when the check passes.
 
 ## Checking the app
@@ -51,6 +53,12 @@ Run this after install, after any update, and whenever a write fails.
 1. Read each table you use: Account, Touch, Deal, Campaign, Client, Mission, WeekNumbers, AgencySettings, Profile, Task. Each must exist and accept a read. Vault is locked to the app itself; you cannot and should not read it.
 2. Write one test Task with title "HQ check", read it back, then mark it done.
 3. If a read or write fails: check cross-app access first, then "Update data", then the app ID in memory. Fix what you can, and walk the member through what only they can do. If a table or function is missing, give them the exact message for the app builder. Never fix the app yourself.
+
+## The HQ endpoints
+
+Agency HQ v4 has no backend functions. Its endpoints are server routes at the published address plus /api/hq/<name>: getContext, upsertTask, remember, logSession, logActivity, upsertLead, callMeRetell, sendCheck and the rest. Call them with an HTTP POST, a JSON body, the header x-hud-key set to the HUD key (the secret whose name contains HUD_KEY) and Content-Type application/json. Never use the backend-function tool for Agency HQ. 404 means the route is missing: give the member the builder message from step 3 of "Installing the app".
+
+An older member on Agency HQ v3 (an app created before November 2026 with base44/functions) keeps working at /functions/<name>. Use whichever the app answers on, and save it in memory as "Agency HQ endpoint base".
 
 ## Moving in
 
@@ -109,16 +117,15 @@ When an app table lacks a field a skill needs (for example a campaign's spend, c
 
 ## Install message for the builder
 
-Give this to the member word for word, to send in the Agency HQ builder chat with the Agency HQ package file attached:
+Give this to the member word for word, to send in the Agency HQ builder chat with the Agency HQ package file (agency-hq-v4.0.1.zip) attached:
 
 ```text
-Install the attached Agency HQ v3.16.1 package into this app as the exact source of truth. Unzip it and copy every file under source/ into this project at the same paths, replacing what is there.
-
-Copy in this order: everything under base44/ first, then src/api/, src/lib/, src/hooks/, src/utils/, then src/components/, then src/pages/, then src/index.css, and last src/App.jsx, src/main.jsx and index.html. Restart or reload the dev server after copying.
-
-Make sure every entity in base44/entities/ exists exactly as defined (19 tables). Deploy every backend function in base44/functions/ exactly as written (20 functions), including connections, sendCheck, retellWebhook, which Retell calls from outside without a login because it checks Retell's signature itself, and jarvisVoice. Register the workflow in base44/workflows/ and confirm it is active. Make sure package.json lists three 0.171.0 and retell-client-js-sdk 3.0.3 exactly, and install them.
-
-Never rename or move a file and never change an import path to work around an error. Keep the app's login requirement on. Do not redesign, simplify or recreate any page, component, style, entity, function, shared module or workflow. Run the build and fix only genuine build errors.
-
-Report: every table, every deployed function (send each an empty POST and give the status code; none may be 404), the workflow status, and the build result. Do not publish.
+Install the attached Agency HQ v4.0.1 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
+Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it) and base44/workflows.
+Batch 2: src/agency-hq/server and src/routes/api/hq/$name.js.
+Batch 3: src/agency-hq/lib, api, hooks, components/ui, and the files directly in src/agency-hq.
+Batch 4: the rest of src/agency-hq/components, and src/agency-hq/pages.
+Batch 5: src/routes/index.jsx (replaces the placeholder page) and src/routes/$.jsx, then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+Do not change any other file of this app and never rewrite or simplify package code. After each batch, say which batch is done and continue with the next one without waiting for me.
+At the end, run the build and fix only genuine build errors, register the workflow to POST /api/hq/afterCall every 5 minutes, and report every table, the build result, the workflow status, and the status code of an empty POST to /api/hq/connections, /api/hq/sendCheck, /api/hq/retellWebhook and /api/hq/jarvisVoice (none may be 404). Do not publish.
 ```

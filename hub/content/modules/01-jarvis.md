@@ -14,14 +14,14 @@ This is the foundation. Do it in one sitting, ideally on your onboarding call. A
 
 ## Open your Jarvis {1 min}
 
-Jarvis is your Base44 Superagent. If you already have Jarvis from the free course, use that one. It keeps what it knows about you.
+Jarvis is your Base44 personal agent. If you already have Jarvis from the free course, use that one. It keeps what it knows about you.
 
-1. In Base44, open Superagents.
+1. In Base44, click Personal Agent in the left menu.
 
-2. Open your Jarvis. No Jarvis yet? Do the New to Jarvis page first (under Start here).
+2. Pick your Jarvis from the agent list at the top left. No Jarvis yet? Do the New to Jarvis page first (under Start here).
 
 > see: Your Jarvis chat is open.
-> fix: Can't find Superagents? It's in the main Base44 menu. Ask in your Discord channel and we'll point you to it.
+> fix: Can't find it? Personal Agent is in the left menu on the Base44 home page. Ask in your Discord channel if you're stuck.
 
 ## Upgrade to Jarvis 2.0 {5 min}
 
@@ -109,9 +109,9 @@ Create an empty app named Agency HQ. Only a single blank placeholder page. Do no
 > see: A new app named Agency HQ with one blank page.
 > fix: If the builder adds anything else, that's fine. The package replaces it.
 
-## Install your HUD {12 min}
+## Install your HUD {30 min}
 
-This puts the full HUD into your new app. Base44 shows a few safety screens on the way. They're normal.
+This puts the full HUD into your new app. The builder copies it in five batches, so it takes 15 to 30 minutes. Base44 shows a few safety screens on the way. They're normal.
 
 [[pack:hud]]
 
@@ -123,21 +123,24 @@ This puts the full HUD into your new app. Base44 shows a few safety screens on t
 
 4. Press Approve on each card Base44 shows (installing packages, copying files, adding screens, testing functions).
 
-5. If the builder pauses and asks to continue, reply continue.
+5. If the builder stops between batches or asks to continue, reply continue. If it says the package doesn't fit or offers a "classic app", reply: This package is built for this app's format. Install it as written, in batches.
 
 6. A "Set secrets" form appears: press Skip. You add these in your HUD in a minute.
 
 7. When it finishes, screenshot its report and send it to Jarvis.
 
 ```prompt Send to the Agency HQ builder, with the file attached
-Install the attached Agency HQ v3.16.1 package into this app as the exact source of truth. Unzip it and copy every file under source/ into this project at the same paths, replacing what is there.
-Copy in this order: everything under base44/ first, then src/api/, src/lib/, src/hooks/, src/utils/, then src/components/, then src/pages/, then src/index.css, and last src/App.jsx, src/main.jsx and index.html. Restart or reload the dev server after copying.
-Make sure every entity in base44/entities/ exists exactly as defined (19 tables). Deploy every backend function in base44/functions/ exactly as written (20 functions), including connections, sendCheck, retellWebhook, which Retell calls from outside without a login because it checks Retell's signature itself, and jarvisVoice. Register the workflow in base44/workflows/ and confirm it is active. Make sure package.json lists three 0.171.0 and retell-client-js-sdk 3.0.3 exactly, and install them.
-Never rename or move a file and never change an import path to work around an error. Keep the app's login requirement on. Do not redesign, simplify or recreate any page, component, style, entity, function, shared module or workflow. Run the build and fix only genuine build errors.
-Report: every table, every deployed function (send each an empty POST and give the status code; none may be 404), the workflow status, and the build result. Do not publish.
+Install the attached Agency HQ v4.0.1 package into this app. It is built for this app's format (TanStack Start) and only adds files. It is large, so do it in batches over as many turns as you need, folder by folder, and copy each file's content exactly as it is in the zip.
+Batch 1: base44/entities (19 tables; if User.jsonc matches your User table, leave it) and base44/workflows.
+Batch 2: src/agency-hq/server and src/routes/api/hq/$name.js.
+Batch 3: src/agency-hq/lib, api, hooks, components/ui, and the files directly in src/agency-hq.
+Batch 4: the rest of src/agency-hq/components, and src/agency-hq/pages.
+Batch 5: src/routes/index.jsx (replaces the placeholder page) and src/routes/$.jsx, then add react-router-dom ^6.28.0 and retell-client-js-sdk 3.0.3 to package.json and install them.
+Do not change any other file of this app and never rewrite or simplify package code. After each batch, say which batch is done and continue with the next one without waiting for me.
+At the end, run the build and fix only genuine build errors, register the workflow to POST /api/hq/afterCall every 5 minutes, and report every table, the build result, the workflow status, and the status code of an empty POST to /api/hq/connections, /api/hq/sendCheck, /api/hq/retellWebhook and /api/hq/jarvisVoice (none may be 404). Do not publish.
 ```
 
-> see: The report shows 19 tables and 20 functions, and Jarvis says it looks right.
+> see: The report shows 19 tables, the build passing, the workflow active and no 404 on the four test calls, and Jarvis says it looks right.
 > fix: If something is missing, Jarvis gives you the exact message to send the builder.
 
 ## Publish your HUD {2 min}

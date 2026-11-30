@@ -35,14 +35,16 @@ Jarvis guides you through creating a Funnel app, connecting your calendar and ch
 
 2. Jarvis asks you to create a second app for your pages. It stays separate from your HUD.
 
-3. Connect your Google or Microsoft calendar when Jarvis asks, and create a booking page for a 30 minute call.
+3. When Jarvis asks, make a booking page for a 30 minute call: an Appointment schedule in Google Calendar, or Microsoft Bookings. Jarvis walks you through it. You don't need your own domain yet.
+
+4. Jarvis hands the pages to the Base44 builder. When the builder says it's finished, tell Jarvis "The builder is done" so it can check everything.
 
 ```prompt Send to Jarvis
 Use the landing page skill to build my landing page from my approved offer. Show me the colour palettes first, and use my booking page for calls.
 ```
 
 > see: A live page with your offer, a short application and a booking step.
-> fix: Stuck on the calendar? Tell Jarvis which calendar you use. It walks you through it.
+> fix: Stuck on the booking page? Tell Jarvis which calendar you use, Google or Microsoft. It walks you through it.
 
 ## Test it on your phone {5 min}
 

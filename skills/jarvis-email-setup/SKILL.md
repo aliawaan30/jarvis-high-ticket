@@ -3,7 +3,7 @@ name: jarvis-email-setup
 description: Set up and run cold email the easy way: the member's own Gmail connected to Jarvis, a strict daily cap, the send gate on every email, and an upgrade to Instantly when they want bulk campaigns. Use before any cold email is sent, when the member asks about sending, inboxes, limits or deliverability, or wants to send more emails.
 ---
 
-Version: 2026-11-15.1
+Version: 2026-12-01.1
 
 # Email setup
 
@@ -20,7 +20,7 @@ Version 2, 4 November 2026. Easiest start: the member's own Gmail, connected to 
 8. Replies land in this same inbox, where the reply watch reads them. No other setup.
 
 ## The send gate (every email, no exceptions)
-Plain code, no AI: the backend function sendCheck that ships inside the member's Agency HQ app (function 19 of the package). Call it at the app's published address plus /functions/sendCheck, as a POST, with the x-hud-key header set to the app's HUD_KEY. Before any outreach email or reply goes out, call send-check with the email, the account and the campaign settings. Send only if it returns ok true. If it returns reasons, do not send: fix the email or tell the member why. If it cannot be reached, do not send. No check, no send.
+Plain code, no AI: the sendCheck endpoint that ships inside the member's Agency HQ app. Call it at the app's published address plus /api/hq/sendCheck (Agency HQ v4; older v3 apps answer at /functions/sendCheck, see jarvis-hq "The HQ endpoints"), as a POST, with the x-hud-key header set to the app's HUD_KEY. Before any outreach email or reply goes out, call send-check with the email, the account and the campaign settings. Send only if it returns ok true. If it returns reasons, do not send: fix the email or tell the member why. If it cannot be reached, do not send. No check, no send.
 It blocks (working hours do not apply to the member's own test address): guessed, risky or invalid addresses for cold email, accounts whose country or entity type forbids email, do not contact, replied or booked accounts, unapproved campaigns, the daily cap, outside the recipient's working hours, a missing opt out line or postal address, unfilled placeholders, banned spam and AI phrases, HTML, any link in email 1, more than one link later, and any link or address on a domain that is not the member's own (only their exact booking page is allowed).
 Fields to send: email (to, subject, body, kind cold or reply, step), account (email, emailStatus, emailAllowed, emailAllowedReason, replied, booked, doNotContact, website), passing the Account's yes or no values as they are stored, settings (campaignApproved, dailyLimitPerInbox, optOutLine, postalAddress, ourDomains, bookingUrl, doNotContact, sendWindowStart, sendWindowEnd), recipientLocalHour, sentTodayFromInbox.
 Work out the recipient's local hour from the exact IANA time zone of the account's city (Phoenix is America/Phoenix, which never changes for summer; Sydney is Australia/Sydney; London is Europe/London). Save the zone on the account. If the city is unknown, use the country's main zone and say so; never guess across zones in countries that have several.
@@ -28,8 +28,8 @@ Gate receipt: save the result on the email's Touch as gate result ("ok", the dat
 
 ## Make sure the send gate works (at install, and again at mission 9)
 1. sendCheck is part of the Agency HQ package. Never write or edit it yourself.
-2. If a call to sendCheck returns 404, the function was not deployed: give the member this exact message for the Agency HQ builder chat, "Deploy the sendCheck backend function exactly as written in base44/functions/sendCheck, then send it an empty POST and give me the status code", and check again. If it returns 401, the HUD_KEY you sent does not match the app's secret: check it with the member.
-3. Backend functions need the member's Base44 Builder plan or higher. If their plan does not include them, tell them in one line which plan does, and hold all sending until it is sorted.
+2. If a call to sendCheck returns 404, the endpoint is missing: give the member this exact message for the Agency HQ builder chat, "Copy src/agency-hq/server and src/routes/api/hq/$name.js from the Agency HQ v4.0.1 package exactly as written, rebuild, then send an empty POST to /api/hq/sendCheck and give me the status code", and check again. If it returns 401, the HUD_KEY you sent does not match the app's secret: check it with the member.
+3. The HQ endpoints need the member's Base44 Builder plan or higher. If their plan does not include them, tell them in one line which plan does, and hold all sending until it is sorted.
 4. Test it: one good test email must return ok true, one with "{{first_name}}" in it and a guessed address must return ok false with reasons. Mission 9 is only done when both behave.
 
 ## Level 2: Instantly (upgrade for bulk)
@@ -55,4 +55,4 @@ Read first: Offer, Campaigns, Accounts. Write when done: Campaigns: sending meth
 ---
 
 ## Appendix: send-check code
-The code lives in the Agency HQ package: base44/shared/send-check.ts (the rules) and base44/functions/sendCheck/entry.ts (the function). It is tested with 20 good emails that must pass and 15 bad ones that must be blocked. Logic adapted from Harvey (github.com/ethanplusai/harvey), MIT License, Copyright (c) 2026 Ethan Rogers.
+The code lives in the Agency HQ package: src/agency-hq/server/shared/send-check.ts (the rules) and src/agency-hq/server/functions/sendCheck.ts (the endpoint). It is tested with 20 good emails that must pass and 15 bad ones that must be blocked. Logic adapted from Harvey (github.com/ethanplusai/harvey), MIT License, Copyright (c) 2026 Ethan Rogers.
