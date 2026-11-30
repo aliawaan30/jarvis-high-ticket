@@ -3,11 +3,11 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-15.1
+Version: 2026-11-27.7
 
 # Jarvis Solution Design
 
-Draft 1, 2 November 2026, written from the technical lead's delivery experience. Module 6 (Sales), between Call One and the proposal. It replaces the long "prescribe the solution" prompt in that lesson.
+Module 6 (Sales), between call one and the proposal.
 
 ## Why this skill exists
 
@@ -44,7 +44,7 @@ Missing items do not stop the work. Each one becomes a question in section 9 and
 
 Work through these steps in order. Read the references when the step says so.
 
-1. **Readiness check.** Is there an agreed number, a clear owner of the problem and a list of tools? If the number is missing or was never agreed by the client, say so first. The design can still be drafted, but the price check is marked "not ready".
+1. **Readiness check.** Is there an agreed number, a clear owner of the problem and a list of tools? If the number is missing or was never agreed by the client, say so first. The design and price check still go ahead, with the number marked as unconfirmed.
 2. **Map the job.** Write how one job moves today: trigger, steps, who does each step, which tool, where it stalls. Then the same job after the build. This is the spine of everything else.
 3. **Match each pain to a pattern.** Read [the appendix "build patterns" below](appendix "build patterns" below). Most pains fit a known pattern. Name the pattern, then adapt it to this client. Only design something new when nothing fits, and say so.
 4. **Start small.** Choose the smallest system that removes the biggest pain. Put the part with the largest confirmed dollar figure live first. If the biggest figure rests on a guess (an uncounted volume, an assumed conversion), lead with a part whose number is solid and measure the guess before pricing that part. Anything that does not map to a pain is cut or moved to the follow on list.
@@ -52,7 +52,7 @@ Work through these steps in order. Read the references when the step says so.
 6. **Check every integration.** Read [the appendix "platform facts" below](appendix "platform facts" below). For each tool, record what the build reads and writes, and give it one status: verified, plausible but untested, unknown, or not supported. A tool having an API does not mean this client's plan or account exposes what is needed.
 7. **Choose the build route for each part.** Ladder, cheapest first: configure a tool they already pay for; connect existing tools with a workflow; build on Base44 with Jarvis; custom developer build. Base44 is the default build platform when it fits, because members already pay for it and it keeps hosting, login and data in one place. Say why when it does not fit.
 8. **Estimate.** Read [the appendix "estimating" below](appendix "estimating" below). Give effort bands per part and list running costs as separate monthly lines. Every figure is labelled estimate, quote or confirmed.
-9. **Price check.** Show 10 percent and 5 percent of the agreed annual problem cost next to the estimated build cost. Give one verdict: go, shrink the scope, or the problem is too small for a custom build. Never set the final price. That is the member's and Blake's call.
+9. **Price check.** Show 10 percent and 5 percent of the agreed annual problem cost next to the estimated build cost and the market band in the estimating appendix. Give one short verdict as advice (looks good, tight or small). It never blocks the proposal. Also name a phase 1: the part with the biggest confirmed number on its own, with its own build cost and verdict. Never set the final price. That is the member's call.
 10. **Find the riskiest assumption.** The one unknown that would most change the design or the cost. Give the smallest test that settles it before call two, for example "log in to their Jobber sandbox and confirm a webhook fires on new quote".
 11. **Write the outputs** in the shape in [the appendix "solution design template" below](appendix "solution design template" below).
 
@@ -91,8 +91,9 @@ In chat, lead with a short summary under 200 words: what to build, the verdict, 
 
 Offer these, do not run them unasked:
 1. Build the proposal from this design (jarvis-proposal-builder).
-2. Write the message to the client that clears the open questions.
-3. Send the quote request to a developer (Module 7, Find and Vet Developers).
+2. Build the call two demo of section 3 (jarvis-workflow-demo).
+3. Write the message to the client that clears the open questions.
+4. Send the quote request to a developer (Module 7, Find and Vet Developers).
 
 When a real developer quote comes back, update section 6 and 7 with the quote and rerun the price check. Mark the design with a new version and date.
 
@@ -105,7 +106,6 @@ After writing, read the rows back and confirm they saved before you tell the mem
 ---
 
 ## Appendix: solution design template
-(Formerly the appendix "solution design template" below.)
 
 ### Solution design: [client], [project]
 Version [n], [date]. Status: draft for call two. Not a quote, not a signed scope.
@@ -146,8 +146,9 @@ Build cost range: hours times rate, or hours only.
 Monthly running costs: one line each, labelled.
 
 ## 7. Price check
-Problem cost [x]. 10 percent [x]. 5 percent [x]. Build cost [range].
-Verdict: go, shrink, too small or not ready, with one sentence on why.
+Problem cost [x]. 10 percent [x]. 5 percent [x]. Build cost [range]. Market band [range].
+Verdict (advice only): looks good, tight or small, with one sentence on why.
+Phase 1: [part], build cost [range], suggested price [x], verdict.
 
 ## 8. Risks
 Riskiest assumption: [one line]. Test before call two: [smallest test].
@@ -163,11 +164,10 @@ No client price, no margin, no negotiation notes.
 ---
 
 ## Appendix: build patterns
-(Formerly the appendix "build patterns" below.)
 
 ### Build patterns
 
-Most small and medium business pains fit one of these. Pick the pattern, then adapt it to the client's tools and volumes. Sizes refer to the bands in estimating.md. Running cost lines are categories to price, not prices.
+Most small and medium business pains fit one of these. Pick the pattern, then adapt it to the client's tools and volumes. Sizes refer to the bands in the estimating appendix. Running cost lines are categories to price, not prices.
 
 Contents: 1 Enquiry catcher. 2 Missed call recovery and AI receptionist. 3 Quote follow up. 4 Invoice and payment chasing. 5 Booking, reminders and no shows. 6 One job record (custom CRM). 7 Document intake. 8 Weekly numbers. 9 Reviews. 10 Knowledge assistant. 11 Client onboarding. 12 Reactivation.
 
@@ -232,7 +232,7 @@ Integrations: email, storage, the target system.
 Human step: a person confirms any field the model is unsure of, and always money, IDs and legal details.
 Size: medium.
 Running costs: AI usage per document, storage.
-Watch outs: handwriting and poor scans, health or identity data (see the data rules in platform-facts.md).
+Watch outs: handwriting and poor scans, health or identity data (see the data rules in the platform facts appendix).
 
 ## 8. Weekly numbers
 Fits when: the owner cannot see enquiries, quotes, jobs and cash in one place.
@@ -267,7 +267,6 @@ Watch outs: consent and opt outs for email and SMS. Old lists bounce and harm th
 ---
 
 ## Appendix: estimating
-(Formerly the appendix "estimating" below.)
 
 ### Estimating
 
@@ -295,17 +294,19 @@ Show:
 1. The agreed annual problem cost and its source.
 2. 10 percent and 5 percent of it, the course's working range.
 3. The estimated build cost range.
-4. A verdict:
-   Go: 5 percent is at least twice the high end of the build cost. This is the default floor. The member or Blake can change it.
-   Shrink: the gap is too small. Name the part to cut or phase.
-   Too small: the problem is too small for a custom build. Suggest configuring an existing tool or a lower priced offer.
-If no developer rate exists, show the break even instead: the highest hourly rate at which the low and high hour estimates still pass the floor. It tells the member quickly whether the deal can work.
-If the client never agreed the problem cost, write "not ready" instead of a verdict.
+4. A short verdict, as advice only. It never blocks the proposal; the member decides.
+   Looks good: the price comfortably covers the build.
+   Tight: the margin is thin. Suggest the part to cut or phase, or a higher price.
+   Small: the problem may be too small for a custom build. Suggest configuring an existing tool or a lower priced offer.
+When the member builds with Jarvis, the build cost is their time and Base44 credits, so say that instead of using a developer rate.
+If the client never agreed the problem cost, say so and suggest confirming it. Still give the figures.
+
+## Market band (sanity check, not a price)
+Published 2026 agency guides put small business single workflows at roughly $1,500 to $5,000 to set up plus $500 to $1,500 a month, CRM level builds at roughly $5,000 to $25,000, and custom AI systems at roughly $10,000 to $50,000. If the 5 to 10 percent figure is far above the band, check the problem number was really agreed. If it is far below, the problem may be too small for custom work. Recheck these bands every quarter.
 
 ---
 
 ## Appendix: platform facts
-(Formerly the appendix "platform facts" below.)
 
 ### Platform facts and feasibility checks
 
@@ -320,6 +321,11 @@ For each tool the design touches, answer five questions:
 5. Is there a test or sandbox account, or would we test on live data?
 
 Then give one status: verified (we ran it), plausible (documented, not run), unknown (not checked or not documented), not supported (checked, it cannot).
+
+## Base44 (checked 27 Nov 2026 from the Base44 docs and changelog, and a live test)
+The agent builds interactive artifacts with Present mode and a read only public link, and downloads them as HTML. Proposals and demos use these.
+The meeting notetaker joins Google Meet or Zoom calls from a connected Google or Outlook calendar and saves notes and action items. Whether a full transcript is kept is not confirmed.
+The agent sends edits to an existing app's editor with the member's approval and credits. It cannot create a new app. Publishing from chat is listed in the changelog (21 Nov) but not yet tested.
 
 ## Base44 (checked 31 Oct to 1 Nov 2026)
 Supported connectors seen: Gmail, Google Calendar, Outlook, QuickBooks. Gmail may connect with full access even when the card says read only, so check the actual access.

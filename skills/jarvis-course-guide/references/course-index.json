@@ -1,6 +1,6 @@
 {
   "version": "2026-11-08-course-guide",
-  "snapshot_sha256": "2ccacf1de9d87d06d188288ad917479c439cda5a59730376eb486a3b28ad155b",
+  "snapshot_sha256": "4dd940ed4c56306c418b4dbc7e3a27c714b10e5d5cca67cec2716ee125057320",
   "modules": [
     {
       "slug": "m1",
@@ -18,29 +18,22 @@
           "id": "m1-install-jarvis-2-0",
           "title": "Install Jarvis 2.0",
           "file": "lessons/m1-install-jarvis-2-0.json",
-          "has_body": false,
-          "sha256": "c58ddd5b3f93505e6b0b4e178ee17438ffaf6b7d01aa28a4b323bf435e5fa36e"
+          "has_body": true,
+          "sha256": "dbb8966ec45ec1933b86289b9bae6778785c11fb26d0f592d316f4f69d2bd85c"
         },
         {
           "id": "m1-load-the-high-ticket-skill-pack",
-          "title": "Load the High Ticket Skill Pack",
+          "title": "How Jarvis 2.0 Works",
           "file": "lessons/m1-load-the-high-ticket-skill-pack.json",
           "has_body": true,
-          "sha256": "379ff996c99492ea47eb1dbc4f90f2089561e8f207ddebc91a61a3f3703f5c86"
+          "sha256": "2bff51176fd62bc24df4c918b19855c2f9ba7a1cad0780006396ef7e7af34d40"
         },
         {
           "id": "m1-connect-your-pipeline",
-          "title": "Connect Your Pipeline",
+          "title": "Your Jarvis HUD",
           "file": "lessons/m1-connect-your-pipeline.json",
-          "has_body": false,
-          "sha256": "bf6189749ce772320034ac4af5651f6d6e104e3b7139abfb2be48e0eeb11bc6f"
-        },
-        {
-          "id": "m1-prove-it-on-something-real",
-          "title": "Prove It on Something Real",
-          "file": "lessons/m1-prove-it-on-something-real.json",
-          "has_body": false,
-          "sha256": "b05126c67aa3fbf2d1e530e26a9c2bc3ca385dcd3bdaec0dab9a2f91390a7bf8"
+          "has_body": true,
+          "sha256": "5b6bb2766ac7575ff445939e60263daf61a7a37ef3791d8b01e0379d2b43303b"
         }
       ]
     },
@@ -54,7 +47,7 @@
           "title": "The Irresistible Offer",
           "file": "lessons/m2-the-irresistible-offer.json",
           "has_body": true,
-          "sha256": "4878a326dfc013edea7a2ed423d88c8f026bfb7b64d9f39f381a53b46525c1e7"
+          "sha256": "890b432f2f93eb2d952937e7e4183c1fdf1f1bb6c8a14187ab79b49bafba615e"
         },
         {
           "id": "m2-three-ways-to-find-an-offer-that-scales",
@@ -82,7 +75,7 @@
           "title": "Create Your Offer",
           "file": "lessons/m2-create-your-offer.json",
           "has_body": true,
-          "sha256": "6fcda57a7739636b0eecde4d1cc9f22c1b7d50907743036939849469d067fc8c"
+          "sha256": "afdeb59e08c4d221f449455cbd6c7b082ed2911090942f52521c14be742e5237"
         }
       ],
       "review_status": {
@@ -97,18 +90,11 @@
       "name": "Funnels",
       "lessons": [
         {
-          "id": "m5-your-crm",
-          "title": "Your CRM",
-          "file": "lessons/m5-your-crm.json",
-          "has_body": true,
-          "sha256": "fb4e5c21f07b3172d7dec362a1a0dac6077b1a17a746d27a5e62f7b9e1c0e791"
-        },
-        {
           "id": "m5-what-the-funnel-is-actually-for",
           "title": "Website vs Landing Page",
           "file": "lessons/m5-what-the-funnel-is-actually-for.json",
           "has_body": true,
-          "sha256": "75bb4d9a5c55074cab2cd09ef96669776fa68cf91e9f3d073250c5f58c1925ec"
+          "sha256": "6140c97cd7de4d1dc07fb00a8c64b56694da16a2f51662691d70d0a95bfb35e4"
         },
         {
           "id": "m5-build-the-page",
@@ -148,7 +134,7 @@
           "title": "The Whole System on One Page",
           "file": "lessons/m3-the-whole-system-on-one-page.json",
           "has_body": true,
-          "sha256": "7fe960fbc92187dc78a02439eca2e0f745db3278358dc4109ebd3d0366b064bd"
+          "sha256": "3dc6b1b2b8da19b243e22161ef2afccf700f2ac8c13602cf9c701e4e3a903684"
         },
         {
           "id": "m3-build-the-account-list",
@@ -216,7 +202,7 @@
           "title": "How Ads Actually Work",
           "file": "lessons/m4-how-ads-actually-work.json",
           "has_body": true,
-          "sha256": "5cf0d9c891393f8f24851f4e72fef10b66574e624f1812deda2c52e20f9767d8"
+          "sha256": "7c6bd7d6829cb7c6afdf1ad6630e00664b65b2fc638d0762e7f45917995a2a2a"
         },
         {
           "id": "m4-the-ad-skills",
@@ -237,49 +223,49 @@
           "title": "One Conversation, Two Calls",
           "file": "lessons/m6-one-conversation-two-calls.json",
           "has_body": true,
-          "sha256": "77ad468224107fb271b34638350c4117b54f3cda0c596549f0ccf9f9189faf12"
+          "sha256": "c3a0fdfb05b4bbc30a567b57abb159821b1f6b4ea0042fc49c7e4ff990e3d0cc"
         },
         {
           "id": "m6-call-one-find-the-pain",
           "title": "Call One: Find the Pain",
           "file": "lessons/m6-call-one-find-the-pain.json",
           "has_body": true,
-          "sha256": "c78319256528ca45fb026f192c0552e7ba770d071e56b9295c3fb8be122bf187"
+          "sha256": "0be0afe9c20a90da17f8d054f4f69da4f791b0185611cdbb2ba1dbe42c688ae9"
         },
         {
           "id": "m6-prescribe-the-solution",
           "title": "Prescribe the Solution",
           "file": "lessons/m6-prescribe-the-solution.json",
           "has_body": true,
-          "sha256": "e11f87e1c591c0d1c4aecf970efd4d748ab66746ad777039d222aa5214e6ca6c"
+          "sha256": "743787a05837d2942570470ef69003d56459ac718f770ffd4533d6ae596157ef"
         },
         {
           "id": "m6-the-proposal-and-demo-generator",
           "title": "The Short Proposal and Separate Demo",
           "file": "lessons/m6-the-proposal-and-demo-generator.json",
           "has_body": true,
-          "sha256": "694ec418d34c828b763487798b64546df40abe62f49f008a5303b04c5f6fbf57"
+          "sha256": "a3ab938a1fa85766fead8ff3c59eed713d6f11b5b070c6f10fd21ac6e2a41ba0"
         },
         {
           "id": "m6-call-two-present-and-close",
           "title": "Call Two: Present and Close",
           "file": "lessons/m6-call-two-present-and-close.json",
           "has_body": true,
-          "sha256": "0ad6fe2b3477020683c45823b5d53e647e388ea9e0b04efcc83d5bee38f3a076"
+          "sha256": "1ef64d999319f195ab7e969af76c9f2fcaa7e2d98b04afa2cca5155f98c5b9d4"
         },
         {
           "id": "m6-objections",
           "title": "Objections",
           "file": "lessons/m6-objections.json",
           "has_body": true,
-          "sha256": "2e259d4eac5d01d4714914620511f8454e2641b73f678d9ba21ad7ae0cc78971"
+          "sha256": "08b5caf1b1066c30c18e5acaaddcd82120e2d40c5e63d5209af4a3e26f5cbe2a"
         },
         {
           "id": "m6-get-your-calls-reviewed",
           "title": "Get Your Calls Reviewed",
           "file": "lessons/m6-get-your-calls-reviewed.json",
           "has_body": true,
-          "sha256": "61ef44eff4370ade6bcba5072172ca28a8f47b36ac1fb18cf9468eac843d228a"
+          "sha256": "787223cac3fee7426642c13890f5b1b87be36bc2c51041dc6d851eb6001c19ce"
         }
       ]
     },
@@ -293,7 +279,7 @@
           "title": "Two Ways To Deliver",
           "file": "lessons/m7-two-ways-to-deliver.json",
           "has_body": true,
-          "sha256": "d1292bb44424538ae31134ee1bc53cd740605c8145fc4333a957454afc0b0326"
+          "sha256": "8246dd7a5b3b5210b5aded517814fbafbbeb05b01b5f581c62967b6901826ea2"
         },
         {
           "id": "m7-arbitrage-find-and-vet-developers",

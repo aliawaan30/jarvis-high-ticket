@@ -55,8 +55,8 @@
       "module": 6,
       "title": "Module 6: Sales",
       "file": "jarvis-skills-module-6-sales.zip",
-      "skills": ["playbook-call-to-close", "jarvis-solution-design", "jarvis-proposal-builder"],
-      "note": "Call brief, solution design and the one page proposal."
+      "skills": ["playbook-call-to-close", "jarvis-solution-design", "jarvis-proposal-builder", "jarvis-workflow-demo"],
+      "note": "Proposal and demo as artifacts you can present, a phase 1 option, call numbers and a faster close."
     },
     {
       "id": "fulfilment",
