@@ -203,6 +203,18 @@
       ${s.sections.map((sec) => `<div class="section"><h2>${esc(sec.title)}</h2>${blocks(sec.blocks)}</div>`).join('')}`;
   }
 
+  // ---------- training (Blake's lessons) ----------
+  function training(p) {
+    const t = p.training || [];
+    if (!t.length) return '';
+    const mins = t.reduce((a, l) => a + l.minutes, 0);
+    return `<section class="training"><div class="block-title"><h2>Training</h2><span>${t.length} lesson${t.length > 1 ? 's' : ''}, about ${mins} minutes. Read them, then do the steps below.</span></div>
+      <div class="lessons">${t.map((l, i) => `<details class="lesson" id="lesson-${esc(l.id)}">
+        <summary><span class="lnum">${i + 1}</span><span class="lhead"><b>${esc(l.title)}</b><small>${esc(l.lede)}</small></span><em>${l.minutes} min</em><span class="chev"></span></summary>
+        <div class="lesson-body">${l.deliverable ? `<div class="lesson-goal"><b>You'll come away with</b>${esc(l.deliverable)}</div>` : ''}${l.html}</div>
+      </details>`).join('')}</div></section>`;
+  }
+
   // ---------- module page ----------
   function page(p) {
     const ordered = modules(), idx = ordered.indexOf(p);
@@ -237,6 +249,7 @@
       </section>
       <div class="facts">${facts}</div>
       ${p.intro.length ? `<div class="intro">${blocks(p.intro)}</div>` : ''}
+      ${training(p)}
       ${complete ? `<div class="complete"><b>${esc(eyebrow)} complete.</b> ${next ? `Next: ${esc(next.title)}.` : 'Nice work.'} ${next ? `<a class="btn primary" href="#/${next.slug}">Go to Module ${next.module}</a>` : ''}</div>` : ''}
       <div class="steps">${steps}</div>
       <div class="nextbar">${prev ? `<a class="btn" href="#/${prev.slug}">Module ${prev.module}</a>` : '<span></span>'}${next ? `<a class="btn primary" href="#/${next.slug}">Next: Module ${next.module}</a>` : ''}</div>`;

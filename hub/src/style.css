@@ -278,3 +278,46 @@ h1, h2, h3 { font-family: var(--display); }
 .help-card span { font-size: 13px; color: var(--ink-3); }
 .help-card .btn { justify-content: center; margin-top: 6px; }
 @media (max-width: 960px) { .help-card { display: none; } }
+
+/* training (Blake's lessons) */
+.training { margin: 0 0 30px; }
+.training .block-title { margin-top: 8px; }
+.lessons { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-md); overflow: hidden; }
+.lesson { border-top: 1px solid var(--line); }
+.lesson:first-child { border-top: 0; }
+.lesson summary { list-style: none; display: grid; grid-template-columns: 34px 1fr auto 18px; gap: 14px; align-items: center; padding: 16px 20px; cursor: pointer; }
+.lesson summary::-webkit-details-marker { display: none; }
+.lesson summary:hover { background: var(--surface-sunk); }
+.lnum { width: 30px; height: 30px; border-radius: 9px; display: grid; place-items: center; font: 700 13px var(--display); color: var(--accent2-deep); background: var(--accent2-tint); }
+.lhead b { display: block; font: 700 16.5px var(--display); letter-spacing: -.01em; }
+.lhead small { display: block; color: var(--ink-3); font-size: 13.5px; line-height: 1.45; margin-top: 2px; }
+.lesson summary em { font-style: normal; font-size: 12px; font-weight: 600; color: var(--ink-3); background: var(--ground-2); border: 1px solid var(--line); border-radius: 99px; padding: 2px 9px; white-space: nowrap; }
+.lesson[open] summary .chev { transform: rotate(-135deg); margin-bottom: -4px; }
+.lesson[open] summary { background: var(--surface-sunk); border-bottom: 1px solid var(--line); }
+.lesson-body { padding: 18px 26px 24px 68px; color: var(--ink-2); font-size: 16px; }
+.lesson-body h2 { font-size: 19px; font-weight: 800; letter-spacing: -.02em; margin: 26px 0 10px; color: var(--ink); }
+.lesson-body h3 { font-size: 16.5px; margin: 18px 0 8px; color: var(--ink); }
+.lesson-body p { margin: 0 0 12px; }
+.lesson-body ol, .lesson-body ul { padding-left: 20px; margin: 0 0 14px; }
+.lesson-body li { margin: 0 0 7px; }
+.lesson-body .section-purpose { font-size: 13px; font-weight: 600; color: var(--accent-deep); text-transform: uppercase; letter-spacing: .06em; margin: 22px 0 4px; }
+.lesson-body .learning-section:first-child .section-purpose { margin-top: 0; }
+.lesson-body .b-ex, .lesson-body .b-note { background: var(--surface-sunk); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 14px 16px; margin: 14px 0; }
+.lesson-body .b-note { background: var(--warn-tint); border-color: #f3dcc0; }
+.lesson-body .b-script { background: var(--accent2-tint); border-left: 3px solid var(--accent2); border-radius: 10px; padding: 12px 16px; margin: 12px 0; font-style: italic; color: var(--ink); }
+.lesson-body .tbl, .lesson-body table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; display: block; overflow-x: auto; }
+.lesson-body th, .lesson-body td { text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.lesson-body th { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); background: var(--surface-sunk); }
+.lesson-body figure { margin: 18px 0; }
+.lesson-body img { max-width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.lesson-body figcaption { color: var(--ink-3); font-size: 13px; margin-top: 8px; text-align: center; }
+.lesson-goal { display: grid; gap: 2px; background: var(--accent-tint); border: 1px solid var(--accent-tint-2); border-radius: var(--radius-sm); padding: 12px 14px; margin-bottom: 16px; font-size: 15px; }
+.lesson-goal b { font-size: 11.5px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent-deep); }
+@media (max-width: 960px) {
+  .lesson summary { grid-template-columns: 30px 1fr 16px; padding: 14px; }
+  .lesson summary em { display: none; }
+  .lesson-body { padding: 14px 16px 20px; }
+}
+
+.main { min-width: 0; }
+.lesson-body { overflow-wrap: anywhere; }

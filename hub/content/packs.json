@@ -97,16 +97,6 @@
       "note": "Call brief, solution design and the one page proposal."
     },
     {
-      "id": "fulfilment",
-      "module": 7,
-      "title": "Module 7: Fulfilment",
-      "file": "jarvis-skills-module-7-fulfilment.zip",
-      "skills": [
-        "jarvis-scoping-agent"
-      ],
-      "note": "One build plan a developer or Jarvis can build from."
-    },
-    {
       "id": "websites",
       "module": 0,
       "title": "Websites pack",

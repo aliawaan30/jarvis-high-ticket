@@ -3,7 +3,7 @@ name: jarvis-solution-design
 description: Turn a call one transcript or brief into the real technical build that solves the client's problem, before call two. Produces a plain prescribed solution for the proposal, a technical design, a build route (Jarvis or a developer), effort and running cost estimates, a price check against the agreed problem cost, the riskiest assumption to test, and a quote request for a developer. Use this whenever the member has finished a discovery or audit call and asks what to build, how to solve it, whether it can be built, what it will cost to build, or for a scoping request for their technical partner, even if they do not name this skill. Not for the post-sale build plan (use jarvis-scoping-agent after the client accepts).
 ---
 
-Version: 2026-11-27.7
+Version: 2026-11-30.1
 
 # Jarvis Solution Design
 
@@ -18,7 +18,7 @@ It sits in a chain:
 1. Call one brief (the Call One lesson prompt).
 2. **This skill: solution design.** What to build, how, by whom, at what cost.
 3. jarvis-proposal-builder reads sections 2, 3, 6 and 7 of this design.
-4. After the client accepts, jarvis-scoping-agent turns this design plus call two notes into the full build plan.
+4. After the client accepts, Jarvis turns this design plus call two notes into the full build plan (Module 7).
 
 ## Student entry
 

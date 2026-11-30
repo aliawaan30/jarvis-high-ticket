@@ -1,0 +1,10 @@
+{
+  "_readme": "Which of Blake's course lessons (course/studio/data/lessons) show as Training on each hub page. The build pulls them in on every push, so edit the lesson, not the hub.",
+  "jarvis": ["m1-your-unfair-advantage-set-up-first", "m1-load-the-high-ticket-skill-pack"],
+  "offer": ["m2-the-irresistible-offer", "m2-three-ways-to-find-an-offer-that-scales", "m2-choose-your-niche", "m2-write-the-offer", "m2-create-your-offer"],
+  "funnel": ["m5-what-the-funnel-is-actually-for", "m5-build-the-page", "m5-get-them-to-show-up-ready", "m5-the-follow-up-that-runs-without-you"],
+  "outreach": ["m3-the-whole-system-on-one-page", "m3-build-the-account-list", "m3-enrich-it", "m3-cold-calling", "m3-linkedin", "m3-dm-outreach", "m3-email-and-sms", "m3-package-it-all-together"],
+  "ads": ["m4-how-ads-actually-work", "m4-the-ad-skills"],
+  "sales": ["m6-one-conversation-two-calls", "m6-call-one-find-the-pain", "m6-prescribe-the-solution", "m6-the-proposal-and-demo-generator", "m6-call-two-present-and-close", "m6-objections", "m6-get-your-calls-reviewed"],
+  "fulfilment": ["m7-two-ways-to-deliver", "m7-arbitrage-find-and-vet-developers", "m7-arbitrage-scope-hand-off-keep-the-margin", "m7-self-fulfilment-build-it-with-jarvis", "m7-self-fulfilment-test-it-like-the-client-will", "m7-onboard-hand-over-get-paid", "m7-support-retainer-and-raising-the-price"]
+}

@@ -279,28 +279,28 @@
           "title": "Two Ways To Deliver",
           "file": "lessons/m7-two-ways-to-deliver.json",
           "has_body": true,
-          "sha256": "8246dd7a5b3b5210b5aded517814fbafbbeb05b01b5f581c62967b6901826ea2"
+          "sha256": "bb8e3e212acad68ea651e46c788c7956a1c804d917c0ce0f4b7195de86911c0f"
         },
         {
           "id": "m7-arbitrage-find-and-vet-developers",
           "title": "Arbitrage: Find and Vet Developers",
           "file": "lessons/m7-arbitrage-find-and-vet-developers.json",
           "has_body": true,
-          "sha256": "01c8057ee13849290cb794fbe7fe503322263db9667c023836b52026b1354c10"
+          "sha256": "55e87a66879028d5c904f2e92d6093199308c3fcb30af6aeb65f53246f7a5301"
         },
         {
           "id": "m7-arbitrage-scope-hand-off-keep-the-margin",
           "title": "Arbitrage: Scope, Hand Off, Keep the Margin",
           "file": "lessons/m7-arbitrage-scope-hand-off-keep-the-margin.json",
           "has_body": true,
-          "sha256": "a6cb3e582d66264c268484f171749447c5b8c003ebdda2ec3f6fa78f265443d5"
+          "sha256": "9b36209acf23de1a8322b48a1a414697497446c79154f9a759ee23beec9c428f"
         },
         {
           "id": "m7-self-fulfilment-build-it-with-jarvis",
           "title": "Self Fulfilment: Build It With Jarvis",
           "file": "lessons/m7-self-fulfilment-build-it-with-jarvis.json",
           "has_body": true,
-          "sha256": "82e0221658fe689aa6ae397a773140a7b03ad2ccd79f823fce3e47cf8d0228d8"
+          "sha256": "6955521c6fd37293cce167b051df0862a8ef79ac24058cb275b9934a31fd4816"
         },
         {
           "id": "m7-self-fulfilment-test-it-like-the-client-will",

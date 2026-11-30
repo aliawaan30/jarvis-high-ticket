@@ -201,6 +201,55 @@ def parse_site():
     return {**meta, 'sections': sections}
 
 
+# ---------- training (Blake's lessons) ----------
+
+LESSONS = ROOT / 'course' / 'studio' / 'data' / 'lessons'
+LESSON_IMG = ROOT / 'course' / 'studio' / 'data' / 'img'
+
+
+def lesson_html(body, lesson_page, used_imgs):
+    b = re.sub(r'<!--.*?-->', '', body, flags=re.S)
+    b = re.sub(r'<section class="learning-section" data-learning-section="install".*?</section>', '', b, flags=re.S)
+
+    def prompt(m):
+        inner = m.group(1)
+        parts = [html.unescape(re.sub(r'<[^>]+>', '', x)).strip() for x in re.split(r'</p>|<br\s*/?>', inner)]
+        text = '\n'.join(x for x in parts if x)
+        if text.startswith('Install Module'):
+            return ''
+        return ('<div class="prompt"><div class="prompt-head"><span>Prompt from the lesson</span>'
+                '<button data-copy>Copy</button></div><pre>' + html.escape(text, quote=False) + '</pre></div>')
+    b = re.sub(r'<div class="b-prompt">(.*?)</div>', prompt, b, flags=re.S)
+
+    def img(m):
+        name = m.group(1)
+        if (LESSON_IMG / name).exists():
+            used_imgs.add(name)
+            return 'src="training/' + name + '"'
+        return 'src=""'
+    b = re.sub(r'src="/data/img/([^"]+)"', img, b)
+    b = re.sub(r'href="#([\w-]+)"', lambda m: 'href="#/' + lesson_page.get(m.group(1), 'welcome') + '"', b)
+    b = re.sub(r'<a href="(?!https?://|#)[^"]*"[^>]*>(.*?)</a>', r'\1', b, flags=re.S)
+    b = re.sub(r'<a href="(https?://[^"]+)"(?![^>]*target)', r'<a href="\1" target="_blank" rel="noopener"', b)
+    return b
+
+
+def build_training(pages, used_imgs):
+    cfg = json.loads((CONTENT / 'training.json').read_text())
+    lesson_page = {lid: slug for slug, ids in cfg.items() if not slug.startswith('_') for lid in ids}
+    for page in pages:
+        page['training'] = []
+        for lid in cfg.get(page['slug'], []):
+            f = LESSONS / f'{lid}.json'
+            if not f.exists():
+                fail(f'training lesson {lid} not found')
+            d = json.loads(f.read_text())
+            body = lesson_html(d.get('body', ''), lesson_page, used_imgs)
+            words = len(re.sub(r'<[^>]+>', ' ', body).split())
+            page['training'].append({'id': lid, 'title': d.get('title', ''), 'lede': d.get('lede', ''),
+                                     'deliverable': d.get('deliverable', ''), 'minutes': max(2, round(words / 220)), 'html': body})
+
+
 # ---------- Supabase and Discord ----------
 
 def api(method, url, key, body=None, headers=None, raw=None):
@@ -267,9 +316,14 @@ def main():
     packs = [build_pack(p) for p in manifest['packs']]
     ids = {p['id'] for p in packs}
     pages = [parse_page(f, ids) for f in sorted((CONTENT / 'modules').glob('*.md'))]
+    used_imgs = set()
+    build_training(pages, used_imgs)
 
     shutil.copytree(HUB / 'src', DIST, dirs_exist_ok=True)
     (DIST / 'data').mkdir(exist_ok=True)
+    (DIST / 'training').mkdir(exist_ok=True)
+    for name in used_imgs:
+        shutil.copy2(LESSON_IMG / name, DIST / 'training' / name)
     site = {'site': parse_site(), 'packs': packs, 'pages': pages,
             'built': os.environ.get('COMMIT_REF', 'local')[:8]}
     site_json = json.dumps(site, ensure_ascii=False, indent=1)
@@ -303,6 +357,10 @@ def main():
         for img in (DIST / 'media').glob('*'):
             uri = 'data:image/png;base64,' + base64.b64encode(img.read_bytes()).decode()
             data = data.replace(f'"media/{img.name}"', f'"{uri}"')
+        for img in (DIST / 'training').glob('*'):
+            mime = 'image/svg+xml' if img.suffix == '.svg' else 'image/png'
+            uri = f'data:{mime};base64,' + base64.b64encode(img.read_bytes()).decode()
+            data = data.replace(f'src=\\"training/{img.name}\\"', f'src=\\"{uri}\\"')
         h = (DIST / 'index.html').read_text()
         h = h.replace('<link rel="stylesheet" href="style.css">', '<style>' + (DIST / 'style.css').read_text() + '</style>')
         h = h.replace('<script src="config.js"></script>', '<script>window.HUB_CONFIG={};window.__SITE=' + data.replace('</', '<\\/') + ';</script>')
