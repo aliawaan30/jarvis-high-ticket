@@ -96,3 +96,12 @@ select m.email, m.name,
   (select count(*) from public.tickets t where t.email = m.email and t.status <> 'done') as open_tickets
 from public.members m;
 revoke all on public.team_progress from anon, authenticated;
+
+-- Newer Supabase projects do not grant table access to the API roles by default. Grant only what the hub needs.
+grant usage on schema public to anon, authenticated, service_role;
+grant select, insert, update, delete on public.members, public.progress, public.tickets, public.pack_versions to service_role;
+grant usage, select on all sequences in schema public to service_role, authenticated;
+grant select on public.members to authenticated;
+grant select, insert, update, delete on public.progress to authenticated;
+grant select, insert on public.tickets to authenticated;
+grant execute on function public.is_member() to authenticated;

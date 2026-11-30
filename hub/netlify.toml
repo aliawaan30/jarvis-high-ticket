@@ -6,6 +6,9 @@
 
 [build.environment]
   PYTHON_VERSION = "3.11"
+  # The project URL and anon key are public by design (the browser needs them; row level security protects the data).
+  # The service role key stays secret and is never written to the site.
+  SECRETS_SCAN_OMIT_KEYS = "SUPABASE_URL,SUPABASE_ANON_KEY"
 
 [functions]
   node_bundler = "esbuild"
