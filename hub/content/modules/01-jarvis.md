@@ -109,9 +109,9 @@ Create an empty app named Agency HQ. Only a single blank placeholder page. Do no
 > see: A new app named Agency HQ with one blank page.
 > fix: If the builder adds anything else, that's fine. The package replaces it.
 
-## Install your HUD {30 min}
+## Install your HUD {20 min}
 
-This puts the full HUD into your new app. The builder copies it in three batches, about 10 to 15 minutes. Base44 shows a few safety screens on the way. They're normal.
+This puts the full HUD into your new app. The builder copies it in three batches. Leave it running until it reports back. Base44 shows a few safety screens on the way. They're normal.
 
 [[pack:hud]]
 
