@@ -5,7 +5,7 @@ description: Plan and set up the student's first Meta ad campaign, then check it
 
 # Meta campaign setup (basic version)
 
-Version: 2026-11-13.1
+Version: 2026-11-27.1
 
 Student prompts:
 1. **"Set up my Meta ads."**
@@ -48,7 +48,7 @@ Show the plan and wait for approval:
 
 1. **Campaign name:** [Niche] Leads [Month Year]. Example: Plumbers Leads Nov 2026.
 2. **Ad set name:** [Country] Broad.
-3. **Ads:** the number from Step 1, each a genuinely different angle. Use the finished videos from the ad editing skill and the statics. Name each ad [Angle] [Hook number] [Video or Static]. Example: Missed calls Hook1 Video.
+3. **Ads:** the number from Step 1, each a genuinely different angle. Use the approved videos and statics in AdCreative (edited videos first; until the ad editing skill is installed, videos the member edited themselves). If there are fewer ready ads than the number, say which angles are missing and offer the ad scripting or static ad creator skill. Name each ad [Angle] [Hook number] [Video or Static]. Example: Missed calls Hook1 Video.
 4. **Daily budget** from Step 1.
 5. **Landing page link** with tracking added to each ad: `?utm_source=meta&utm_campaign=[campaign name]&utm_content=[ad name]`, spaces replaced with hyphens.
 
@@ -99,7 +99,7 @@ Explain in one line: "Your ad's words do the targeting now. Narrowing the audien
 2. Publish. Ads go into review, usually within a day.
 3. Say: "Now leave it alone for 24 hours. Send me a screenshot tomorrow and say 'check my ads'."
 
-Save the campaign: in the app's Campaign table the name, status "live" and approved_date; in CampaignExtra the date live, daily budget, spending limit, each ad's name and angle, and the target numbers.
+Save the campaign: in the app's Campaign table the name, status "live" and approved_date; in CampaignExtra the date live, daily budget, spending limit, each ad's name and angle, and the target numbers. Set campaign_id and status live on each AdCreative row the campaign uses.
 
 ## Step 4: the checks
 

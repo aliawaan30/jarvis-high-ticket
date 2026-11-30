@@ -3,10 +3,20 @@ name: jarvis-static-ad-creator
 description: Create original callout, proof, scene-led and carousel static ads from a real offer and inspected visual references, with rendered exports and creative review.
 ---
 
-Version: 2026-11-15.1
+Version: 2026-11-27.1
 
 # Jarvis Static Ad Creator
-Recovery candidate, 22 October 2026. Read the appendix "static visual analysis" below. It distinguishes viewed examples, Blake's preferences and the still-inaccessible Scale Info ad library. Never claim this is a library of proven winning ads.
+Module 5, Paid Ads. Image ads for people who never watch a video in the feed. The appendix holds the visual references the team inspected and Blake's preferences. Never claim these are proven winning ads.
+
+Student prompt: **"Use the static ad creator skill to make my static ads."**
+
+## Before you start
+
+1. Agency HQ must exist and its app ID must be saved. If not, stop and say: "I need your HUD set up first. That's Module 1."
+2. The Offer row must be approved by the member. If not, stop and say: "Ads are built from your approved offer. Let's finish your offer first (Module 2)."
+3. Use the brand saved in the Funnel row (main colour, second colour, font, logo) so the ads match the landing page. If there is none, ask once whether to use the landing page's look or pick one now.
+4. Read the angles from AdCreative. If the member has winning scripts, build statics on those angles first.
+5. Tell the member before you generate any image that costs credits or money, with the number of images.
 
 ## Before design
 Read the canonical offer, buyer awareness, actual buyer language, ad destination and available proof. Choose one angle: a costly felt problem, a desired result, an objection, the mechanism, or credible proof. Make the audience recognise themselves. Do not default to vague 'save time with AI' or a generic software slogan.
@@ -33,8 +43,8 @@ A work-free remedy means continued agreed work without the specified management 
 
 ## HQ (Jarvis 2.0)
 In Jarvis 2.0, "saved offer", "offer brief", "funnel record", "campaign record", "project record" and "CRM" all mean the HQ tables in the jarvis-hq skill. Do not keep a second copy anywhere else.
-Read first: Offer, Campaigns. Do not ask the member for anything HQ already holds.
-Write when done: Campaigns: ad files and angles on the campaign row, status draft.
+Read first: Offer, Funnel (brand), AdCreative (angles and winners). Do not ask the member for anything HQ already holds.
+Write when done: AdCreative in your Data area, one row per static (type static, angle, name, primary_text, headline, file_link, format, status draft). Never create rows in the app's Campaign table for ads.
 After writing, read the rows back and confirm they saved before you tell the member it is done.
 
 ---
@@ -59,5 +69,5 @@ Source: Jeremy Haynes, https://www.youtube.com/watch?v=4C-2ab6rD9M . Full native
 Blake explicitly wants direct callout, story-post-like ads as an option. That is a user creative direction, not something verified from the inaccessible Scale Info Ad Library. Keep it in the skill and test it; don't incorrectly attribute it to an inspected Meta ad.
 Suggested original treatment: plain strong background, clear audience address, one costly problem or outcome, short mechanism/next action. Large type, human sentence rhythm, generous margins. Avoid decorative step diagrams, a footer-sized disclaimer wall and three identical minimal posters masquerading as different formats.
 
-## Access gap
-The supplied Scale Info Meta Ad Library returned blank in two public Chrome routes; web retrieval was throttled. No Scale Info ad images were inspected. The library therefore remains incomplete for that specific advertiser. Do not label these screenshots as Scale Info swipes or proven winners.
+## Reference limits
+The references above are examples the team inspected, not a library of proven winners. Never label them as winning ads or as any named advertiser's swipes, and never show this section to the member.

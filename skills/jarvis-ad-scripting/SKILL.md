@@ -3,11 +3,19 @@ name: jarvis-ad-scripting
 description: Write 5 to 10 spoken video ad scripts, each testing one angle, from the member's approved offer, market research and buyer awareness stage. 30 to 60 seconds, hook in the first three seconds, plain language, one call to action to the booking page. Includes a variation mode that turns a winning script into five versions. Not for writing landing pages, statics or anything with a price in it.
 ---
 
-Version: 2026-11-15.1
+Version: 2026-11-27.1
 
 # Jarvis Ad Scripting
 
-Draft, 29 October 2026. Built for Module 4 of the high ticket course. The member records these on a phone, talking to camera. Write for a voice, not a page.
+Module 5, Paid Ads. The member records these on a phone, talking to camera. Write for a voice, not a page.
+
+Student prompt: **"Use the ad scripting skill to write my video ad scripts."**
+
+## Before you start
+
+1. Agency HQ must exist and its app ID must be saved. If not, stop and say: "I need your HUD set up first. That's Module 1."
+2. The Offer row must be approved by the member. If not, stop and say: "Ads are built from your approved offer. Let's finish your offer first (Module 2)." Then start offer creation.
+3. The landing page does not need to be live to write scripts. If the Funnel row has no booking page yet, write "[your booking page]" as the call to action and say so in one line. Meta setup checks the page before anything runs.
 
 ## Purpose
 
@@ -15,13 +23,13 @@ Turn one offer into a set of ads that each test a different way of talking about
 
 ## Inputs, read before writing
 
-1. The one page offer from the offer module: who it is for, what gets installed, what it fixes, what it is worth to them.
-2. The market research brief: where this market loses money, the words buyers use for the problem, what they have already tried.
-3. The buyer's awareness stage, as the member states it. Problem aware buyers get problem led hooks. Solution aware buyers get mechanism and objection led hooks. If the member does not know, ask once, then default to problem aware.
-4. The booking page link, or a placeholder if it is not built yet.
+1. The approved offer in HQ (Offer table): niche, buyer, problem, desired outcome, mechanism, six line offer, approved claims, proof.
+2. The research saved with the offer (research_links, alternatives and the buyer's own words): where this market loses money, the words buyers use for the problem, what they have already tried.
+3. The buyer's awareness stage from the Offer row (buyer_awareness), or as the member states it. Problem aware buyers get problem led hooks. Solution aware buyers get mechanism and objection led hooks. If the member does not know, ask once, then default to problem aware.
+4. The booking page link from the Funnel row, or a placeholder if it is not built yet.
 5. Any real proof the member has: a named client result with permission, a screenshot they own, a number they can stand behind. If there is none, say so and do not write a proof script.
 
-If an input is missing, ask for it in one line. Do not invent it.
+Read all of this from HQ. Never ask the member to paste their offer or research. If an input is missing from HQ, ask for it in one line. Do not invent it.
 
 ## Output
 
@@ -85,6 +93,6 @@ Finish with a one line note on which two scripts to record first and why, based 
 
 ## HQ (Jarvis 2.0)
 In Jarvis 2.0, "saved offer", "offer brief", "funnel record", "campaign record", "project record" and "CRM" all mean the HQ tables in the jarvis-hq skill. Do not keep a second copy anywhere else.
-Read first: Offer, Campaigns (past angles and results). Do not ask the member for anything HQ already holds.
-Write when done: Campaigns: one draft row per script set, with the angle of each script.
+Read first: Offer, Funnel, AdCreative (past angles and results). Do not ask the member for anything HQ already holds.
+Write when done: AdCreative in your Data area, one row per script (type script, angle, name, hook, full_text, status draft). Mark the ones the member picks to film as approved. Never create rows in the app's Campaign table for ads.
 After writing, read the rows back and confirm they saved before you tell the member it is done.

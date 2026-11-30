@@ -5,14 +5,14 @@ description: HQ, the business record, kept in the member's Agency HQ app (the Ja
 
 # HQ: the business record
 
-Version: 2026-11-18.3 (matches Agency HQ app v3.15)
+Version: 2026-11-27.1 (matches Agency HQ app v3.15)
 
 HQ is the member's whole business in one place. Every skill reads from it and writes back to it. Chat memory holds who the member is. HQ holds the business.
 
 ## Where HQ lives
 
 1. **The Agency HQ app** (also called the Jarvis HUD). The member installs it from the Agency HQ package in the course. You read and write it through cross-app access, with "Update data" on. The member sees everything you write: the HUD, the pipeline, each lead's page, campaigns, clients, results.
-2. **Your own Data area** holds the HQ tables the app does not have: Offer, Funnel, Calls and Proposals, plus any extra fields described under "Extra fields" below. The member does not see these in the app; show them in chat when asked.
+2. **Your own Data area** holds the HQ tables the app does not have: Offer, Funnel, Calls, Proposals and AdCreative, plus any extra fields described under "Extra fields" below. The member does not see these in the app; show them in chat when asked.
 3. **Until the app is installed:** keep every HQ table in your Data area so nothing waits. Move in when the app is ready (see "Moving in").
 4. Never build, rebuild, redesign or edit the Agency HQ app, its tables, pages or functions, and never add fields to it. If something in the app is broken or missing, use "Checking the app" below.
 5. Never read into, change or delete records whose name or note starts with SAMPLE.
@@ -80,6 +80,7 @@ Field names are exact. Use only the listed values for fields with a fixed list.
 2. **Funnel:** one row per offer version. Fields: offer_version, landing_page_url, application_form_url, booking_page_url, confirmation_page_url, vsl_status (none, script, filmed, live), fit_rules, calendar_link, precall_sequence_version, sender_email, sms_sender, pixel_id, integration_status (each item: tested, drafted, missing), notes.
 3. **Calls:** deal_id, type (call one, call two, other), date, recorded (yes or no), everyone_told (yes or no), summary, number_agreed, objections, review_score, one_change.
 4. **Proposals:** deal_id, version, status (draft, sent, presented, accepted, declined), build_price, currency, monthly_running_cost, timeline, file_link, sent_date.
+5. **AdCreative:** every ad script, edited video and static ad (Module 5). Fields: offer_version, type (script, video, static), angle (problem, result, objection, mechanism, proof), name, hook, full_text, primary_text, headline, file_link, format (feed, story), status (draft, approved, recorded, edited, live, paused, killed), campaign_id (blank until the Meta campaign uses it), results_note, created_date. Ad work never creates rows in the app's Campaign table until the Meta campaign is set up.
 
 ## Extra fields
 
