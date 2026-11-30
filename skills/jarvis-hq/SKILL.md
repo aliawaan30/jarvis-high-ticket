@@ -5,7 +5,7 @@ description: HQ, the business record, kept in the member's Agency HQ app (the Ja
 
 # HQ: the business record
 
-Version: 2026-11-27.1 (matches Agency HQ app v3.15)
+Version: 2026-11-30.1 (matches Agency HQ app v3.15)
 
 HQ is the member's whole business in one place. Every skill reads from it and writes back to it. Chat memory holds who the member is. HQ holds the business.
 
@@ -54,7 +54,7 @@ Run this after install, after any update, and whenever a write fails.
 
 ## Moving in
 
-When the app is ready and you hold rows in your Data area for tables the app has (Account, Touch, Deal, Campaign, Client, Mission, WeekNumbers), copy every row into the app, check the counts match table by table, then tell the member in one line. If any count does not match, stop, keep both copies, and say which table differs. Keep your Data area copy for 7 days, then ask before clearing it. Offer, Funnel, Calls and Proposals stay in your Data area.
+When the app is ready and you hold rows in your Data area for tables the app has (Account, Touch, Deal, Campaign, Client, Mission, WeekNumbers), copy every row into the app, check the counts match table by table, then tell the member in one line. If any count does not match, stop, keep both copies, and say which table differs. Keep your Data area copy for 7 days, then ask before clearing it. Offer, Funnel, Calls, Proposals and AdCreative stay in your Data area.
 
 ## Tables in the app
 
@@ -77,10 +77,20 @@ Field names are exact. Use only the listed values for fields with a fixed list.
 ## Tables in your Data area
 
 1. **Offer:** the single offer brief every skill reads. One active row; old versions stay with active set to no. Fields: version, active, approved_by_member (yes or no, date), niche, buyer, problem, buyer_awareness, desired_outcome, solution, mechanism, deliverables, timeframe, risk_reversal, proof (only real, with source), approved_claims, alternatives, price_and_terms, value_model, six_line_offer, delivery_route (self build, developer, hybrid), research_links, created_date.
-2. **Funnel:** one row per offer version. Fields: offer_version, landing_page_url, application_form_url, booking_page_url, confirmation_page_url, vsl_status (none, script, filmed, live), fit_rules, calendar_link, precall_sequence_version, sender_email, sms_sender, pixel_id, integration_status (each item: tested, drafted, missing), notes.
+2. **Funnel:** one row per offer version. Fields: offer_version, landing_page_url, application_form_url, booking_page_url, confirmation_page_url, vsl_status (none, script, filmed, live), fit_rules, calendar_link, precall_sequence_version, sender_email, sms_sender, pixel_id, integration_status (each item: tested, drafted, missing), brand_primary, brand_secondary, brand_font, logo_url (set by the landing page skill; the video editor and static ad creator reuse them), notes.
 3. **Calls:** deal_id, type (call one, call two, other), date, recorded (yes or no), everyone_told (yes or no), summary, number_agreed, objections, review_score, one_change.
 4. **Proposals:** deal_id, version, status (draft, sent, presented, accepted, declined), build_price, currency, monthly_running_cost, timeline, file_link, sent_date.
-5. **AdCreative:** every ad script, edited video and static ad (Module 5). Fields: offer_version, type (script, video, static), angle (problem, result, objection, mechanism, proof), name, hook, full_text, primary_text, headline, file_link, format (feed, story), status (draft, approved, recorded, edited, live, paused, killed), campaign_id (blank until the Meta campaign uses it), results_note, created_date. Ad work never creates rows in the app's Campaign table until the Meta campaign is set up.
+
+5. **AdCreative:** every ad, from script to result, one row per creative. Module 5 skills share it, so
+   nothing is copied between them. Fields: name (the Ads Manager name: [Angle] Hook[n] Video, or
+   [Angle] Static[n]), angle, type (script, video, static), status (draft, approved, filmed, edited, ready,
+   live, winner, killed), offer_version, hooks (script rows: the hook lines, one per line), body, cta,
+   delivery_notes, script_id (videos and statics made from a script: that script row's id), file_link (the 9:16 file), feed_file_link
+   (the 4:5 file for Facebook Feed),
+   primary_text, headline, taste, preset, length_s, campaign_id (the app's Campaign id once live),
+   result_note (the Meta skill's latest decision and why), created_date.
+   Who writes what: ad scripting writes script rows; the video editor and static ad creator write video and
+   static rows; Meta campaign setup reads ready rows and writes campaign_id, status and result_note.
 
 ## Extra fields
 

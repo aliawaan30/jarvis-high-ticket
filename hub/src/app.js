@@ -79,6 +79,8 @@
     </svg>`;
   }
 
+  const supportUrl = () => { const u = SITE && SITE.site.support_url; return u && /^https:\/\//.test(u) && !u.includes('REPLACE') ? u : ''; };
+  const supportBtn = (cls = 'btn') => supportUrl() ? `<a class="${cls}" href="${esc(supportUrl())}" target="_blank" rel="noopener">${esc(SITE.site.support_label || 'Talk to tech support')}</a>` : '';
   const packById = (id) => SITE.packs.find((p) => p.id === id);
   const stepKey = (page, step) => `step:${page.slug}:${step.id}`;
   const isSoon = (s) => /coming soon/i.test(s.time);
@@ -158,6 +160,7 @@
         <div class="nav-label">Any time</div>
         ${extra.map((p) => item(p, p.slug === 'help' ? '?' : 'W')).join('')}
       </nav>
+      ${supportUrl() ? `<div class="help-card"><b>Stuck on a build?</b><span>Book a call with our tech specialist.</span>${supportBtn('btn primary')}</div>` : ''}
       <div class="side-foot">${esc(member?.email || '')}${DEMO ? '' : '<br><button data-signout>Sign out</button>'}</div>
     </aside>`;
   }
@@ -175,7 +178,7 @@
           <div class="cta"><button class="btn light" data-path="existing">Yes, I have Jarvis</button><button class="btn ghost" data-path="new">No, I'm new to Jarvis</button></div></div>`
       : `<div class="hero-next"><small>${started ? 'Pick up where you left off' : 'Your first step'}</small>
           <b>${esc(r.step ? r.step.title : r.page.title)}</b><span>${esc(where)}${r.step && r.step.time ? ' · ' + esc(r.step.time) : ''}</span>
-          <div class="cta"><a class="btn light" href="#/${r.page.slug}">${started ? 'Continue' : 'Start now'}</a><button class="btn ghost" data-path="">Change my answer</button></div></div>`;
+          <div class="cta"><a class="btn light" href="#/${r.page.slug}">${started ? 'Continue' : 'Start now'}</a>${supportBtn('btn ghost')}<button class="btn ghost" data-path="">Change my answer</button></div></div>`;
 
     let given = false;
     const journey = modules().map((p) => {
@@ -298,7 +301,7 @@
     const m = document.createElement('div');
     m.className = 'modal';
     m.innerHTML = `<div class="modal-box"><h3>Stuck on "${esc(stepTitle)}"?</h3>
-      <p>Tell us what you see. A screenshot helps: post it in your Discord channel after sending this.</p>
+      <p>Tell us what you see. A screenshot helps: post it in your Discord channel after sending this.${supportUrl() ? ` Rather talk it through? <a href="${esc(supportUrl())}" target="_blank" rel="noopener">Book a tech support call</a>.` : ''}</p>
       <textarea placeholder="What happened, and what did Jarvis say?"></textarea>
       <div class="row"><button class="btn" data-x>Cancel</button><button class="btn primary" data-send>Send to the team</button></div></div>`;
     document.body.appendChild(m);

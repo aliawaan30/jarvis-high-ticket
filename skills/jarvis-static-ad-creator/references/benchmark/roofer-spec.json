@@ -1,0 +1,74 @@
+{
+ "brand": {
+  "primary": "#0F2A44",
+  "accent": "#F5B700",
+  "name": "Jake Miller",
+  "handle": "@roofcallpro"
+ },
+ "ads": [
+  {
+   "id": "roofer-headline",
+   "template": "headline",
+   "photo": "references/benchmark/roofer-photo.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "phone": [
+    0.657,
+    0.627
+   ],
+   "line": "You can't answer the phone from up here.",
+   "hero": [
+    "phone"
+   ],
+   "sub": "We answer every call and book the inspection while you work.",
+   "next": "See if it fits your business",
+   "subject_top": 0.29
+  },
+  {
+   "id": "roofer-notify",
+   "template": "notify",
+   "photo": "references/benchmark/roofer-photo.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "phone": [
+    0.657,
+    0.627
+   ],
+   "rows": [
+    [
+     "Missed Call",
+     "Unknown caller \u00b7 4:12 PM"
+    ],
+    [
+     "Missed Call",
+     "Unknown caller \u00b7 4:31 PM"
+    ],
+    [
+     "Missed Call",
+     "Unknown caller \u00b7 5:05 PM"
+    ]
+   ],
+   "line": "Every missed call is a job for someone else.",
+   "hero": [
+    "job"
+   ],
+   "subject_top": 0.29
+  },
+  {
+   "id": "roofer-postit",
+   "template": "postit",
+   "photo": "references/benchmark/roofer-photo.jpg",
+   "focus": [
+    0.6,
+    0.6
+   ],
+   "note": "Who's answering your phone right now?",
+   "answer": "We are. Every call, booked.",
+   "subject_top": 0.29
+  }
+ ]
+}

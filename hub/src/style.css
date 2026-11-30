@@ -272,3 +272,9 @@ h1, h2, h3 { font-family: var(--display); }
 .login-alt .btn.link:disabled { opacity: .6; cursor: default; }
 .login-foot { font-size: 13px !important; color: var(--ink-4) !important; margin: 18px 0 0; text-align: center; }
 .btn:disabled { opacity: .7; cursor: default; transform: none; }
+
+.help-card { margin: 22px 8px 0; padding: 16px; border-radius: 16px; background: linear-gradient(135deg, var(--accent-tint), #fff 60%, var(--accent2-tint)); border: 1px solid var(--accent-line); display: grid; gap: 6px; }
+.help-card b { font: 700 15px var(--display); letter-spacing: -.01em; }
+.help-card span { font-size: 13px; color: var(--ink-3); }
+.help-card .btn { justify-content: center; margin-top: 6px; }
+@media (max-width: 960px) { .help-card { display: none; } }

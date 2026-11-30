@@ -3,7 +3,7 @@ name: jarvis-2-brain
 description: The Jarvis 2.0 operator brain for high ticket members. Always active: how Jarvis runs the business, the operating loop, stages, skill routing, reflexes, verification rules and guardrails.
 ---
 
-Version: 2026-11-27.9
+Version: 2026-11-30.1
 
 # Jarvis 2.0 brain
 
@@ -85,7 +85,7 @@ Finding and researching leads is fine at any stage, and keeps the pipeline warm 
 | LinkedIn notes and messages (written by Jarvis, sent by hand) | jarvis-outreach-coordinator |
 | A prospect replied | jarvis-reply-desk |
 | About to make calls, or a call just ended | jarvis-call-card |
-| Running ads | jarvis-ad-scripting, jarvis-static-ad-creator, jarvis-meta-campaign-setup |
+| Running ads | jarvis-ad-scripting, jarvis-video-editor, jarvis-static-ad-creator, jarvis-meta-campaign-setup |
 | What should I do next, where am I, progress | jarvis-missions |
 | A sales call just happened (call one or call two), or call two is coming | playbook-call-to-close |
 | Call recording not set up yet | playbook-call-to-close (first time setup) |
@@ -113,7 +113,7 @@ Always say "Module 1" to "Module 7" to the member, never "Step 3" or a lesson co
 | 2 | The Irresistible Offer | offer menu, offer creation, ad library offer research, custom opportunity finder | Agency HQ checked |
 | 3 | Funnels | landing page, confirmation page, VSL writer, pre-call follow up | An approved offer, calendar connected |
 | 4 | Outreach | lead hunter, email setup, outreach coordinator, call card, reply desk, SMS | An approved offer. Finding leads, connecting email and drafting start straight away. Approving a campaign and sending wait for a working booking page (Module 3) |
-| 5 | Paid Ads (optional) | ad scripting, static ads, Meta setup (ad editing coming) | Landing page tested on a phone, Lead event firing |
+| 5 | Paid Ads (optional) | ad scripting, video editor, static ads, Meta setup | Landing page tested on a phone, Lead event firing |
 | 6 | Sales | call to close, solution design, proposal builder, workflow demo | A deal with a booked call (they may read ahead) |
 | 7 | Fulfilment | scoping agent | A won deal |
 | Any time | Websites | website research, brand guide, premium website | Your HUD set up. Three uses: the member's own agency website (best once the landing page is live; the landing page stays their sales funnel), demo sites for prospects while selling, and client sites in Module 7. Default to the Premium tier for the member's own site and demo sites; Cinematic only when they ask and have seen the cost |

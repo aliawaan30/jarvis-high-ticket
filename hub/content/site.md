@@ -3,6 +3,8 @@ name: Jarvis 2.0 Onboarding
 programme: 0 to $20k a month with your AI agency
 booking_url: https://REPLACE-WITH-ONBOARDING-CALENDAR-LINK
 discord_url: https://REPLACE-WITH-DISCORD-INVITE
+support_url: https://REPLACE-WITH-TECH-SUPPORT-CALENDAR
+support_label: Talk to tech support
 video_url:
 support_note: Post in your private Discord channel. Blake, Ali and the team are in there.
 ---
@@ -45,4 +47,6 @@ Have these ready. It takes 2 minutes to check.
 
 3. **The "I'm stuck" button:** on every step of this page. It tells the team exactly where you are.
 
-4. **Jarvis itself:** send it a screenshot. It knows every step.
+4. **Talk to tech support:** book a call with our tech specialist from the button on the left, any time you are stuck on a build.
+
+5. **Jarvis itself:** send it a screenshot. It knows every step.

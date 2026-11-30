@@ -1,0 +1,74 @@
+{
+ "_what": "Built from 29 proven short-form videos (14 organic outliers at 5x to 80x their account median, 15 ads running 30 to 414 days), Nov 2026. Same craft as blake (silence cuts, word-pop captions, safe zones, QA gate); pace, sound and music follow the preset. Highlight colour is the creator's brand accent.",
+ "colours": {
+  "accent": "$accent",
+  "hero": "$accent"
+ },
+ "pacing": {
+  "wpm_range": [
+   120,
+   280
+  ]
+ },
+ "audio": {
+  "music": "recommended"
+ },
+ "graphics": {
+  "allowedKinds": [
+   "shot",
+   "bignum",
+   "versus",
+   "calls",
+   "hooktitle",
+   "cta",
+   "steps"
+  ],
+  "pil_kinds": [
+   "shot",
+   "bignum",
+   "versus",
+   "calls",
+   "hooktitle",
+   "cta",
+   "steps"
+  ],
+  "banned_kinds": [
+   "hook",
+   "lower-third",
+   "lower3",
+   "label",
+   "stat",
+   "checklist",
+   "scene-stack",
+   "note",
+   "step",
+   "follow",
+   "counter",
+   "type",
+   "banner",
+   "pill"
+  ],
+  "hides_captions": [
+   "bignum",
+   "versus",
+   "cta",
+   "steps"
+  ],
+  "takeovers": [
+   "versus",
+   "calls",
+   "cta",
+   "steps"
+  ],
+  "blur_under": {
+   "kinds": [
+    "versus",
+    "calls",
+    "cta",
+    "steps"
+   ],
+   "sigma": 18
+  },
+  "_why": "Benchmark: 23 of 29 winners show text in the first 2s, 10 keep a hook title, the ads end on a card or a spoken line, 17 use visuals. All of it moves and lands on the spoken word; static banners, pills and stat cards stay banned."
+ }
+}

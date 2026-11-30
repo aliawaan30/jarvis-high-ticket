@@ -1,0 +1,36 @@
+{
+ "_what": "Fast direct response: 15+ changes a minute, many punch-ins, dense sound. Benchmark: Colton T. Havens ad (240 days), SMB Team, Businessai. For coaches, offers and ads that sell hard.",
+ "pacing": {
+  "max_event_gap_s": 5.0,
+  "max_head_run_s": 6.0,
+  "punch_every_s": [
+   2.0,
+   4.5
+  ],
+  "max_punches": 8
+ },
+ "motion": {
+  "max_pushes": 8,
+  "push_every_s": 4.0,
+  "push_min_score": 1,
+  "transitions": {
+   "hook": "whip",
+   "beats": "shake"
+  }
+ },
+ "audio": {
+  "sfx": "full",
+  "max_sfx_per_10s": 5
+ },
+ "auto_visuals": {
+  "kinds": [
+   "numbers",
+   "words"
+  ],
+  "every_s": 5.0,
+  "gap_s": 0.6,
+  "dur_s": 1.3,
+  "lead_s": 0.08
+ },
+ "_note_pushes": "8 push-ins and punch cuts at most: about one every 8 s on a 60 s video (5 ran out on Ali's 66 s intro, 27 Nov)"
+}

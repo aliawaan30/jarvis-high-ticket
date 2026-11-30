@@ -1,0 +1,34 @@
+{
+ "_what": "Single take or few cuts, small word-by-word captions, no zooms, no sound design. Benchmark: Leila Hormozi podcast clip, Atom Acquisition ad (147 days), Maker School ad, ehmad_ai. For podcasts, testimonials, dentists, med spas, premium brands.",
+ "layouts": {
+  "punch_cuts": false,
+  "tight_zoom": 1.04
+ },
+ "pacing": {
+  "max_event_gap_s": null,
+  "max_head_run_s": null,
+  "punch_every_s": [
+   25.0,
+   40.0
+  ],
+  "max_punches": 1
+ },
+ "motion": {
+  "auto_push": false,
+  "max_pushes": 0,
+  "drift_per_s": 0.004,
+  "drift_max": 0.03
+ },
+ "captions": {
+  "pop": {
+   "from": 0.9,
+   "peak": 1.03,
+   "s": 0.2
+  }
+ },
+ "audio": {
+  "sfx": "off",
+  "music": "optional",
+  "music_under_speech_db": 18
+ }
+}

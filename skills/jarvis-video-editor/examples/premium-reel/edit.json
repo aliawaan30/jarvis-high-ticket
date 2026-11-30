@@ -1,0 +1,414 @@
+{
+ "style": "premium",
+ "cuts": [
+  {
+   "id": "b01a",
+   "src": "raw/take1.mov",
+   "in": 139.54,
+   "out": 143.3,
+   "text": "you might sell the exact same bills receptionist to a construction company,",
+   "beat": 1,
+   "role": "hook",
+   "why": "Hook: same receptionist, 10x the price. The payoff line, pulled to the front; drops the 'Meaning,' that leaned on the line before it.",
+   "layout": "fill"
+  },
+  {
+   "id": "b01b",
+   "src": "raw/take1.mov",
+   "in": 143.3,
+   "out": 146.123,
+   "text": "you a bill to a dental company, but be able to charge",
+   "beat": 1,
+   "role": "hook",
+   "why": "Hook: same receptionist, 10x the price. The payoff line, pulled to the front; drops the 'Meaning,' that leaned on the line before it.",
+   "layout": "fill"
+  },
+  {
+   "id": "b01c",
+   "src": "raw/take1.mov",
+   "in": 146.86,
+   "out": 151.993,
+   "text": "10x the price for the construction company because the problem is valued so much more for that specific business.",
+   "beat": 1,
+   "role": "hook",
+   "why": "Hook: same receptionist, 10x the price. The payoff line, pulled to the front; drops the 'Meaning,' that leaned on the line before it.",
+   "layout": "tight"
+  },
+  {
+   "id": "b02a",
+   "src": "raw/take1.mov",
+   "in": 9.38,
+   "out": 13.967,
+   "text": "So think of it this way, if I go into a company and I want to build an AI voice receptionist,",
+   "beat": 2,
+   "role": "body",
+   "why": "Sets up the small-problem case: a business only missing $1,000 of deals.",
+   "layout": "fill"
+  },
+  {
+   "id": "b02b",
+   "src": "raw/take1.mov",
+   "in": 13.967,
+   "out": 17.96,
+   "text": "but for them, it's like they're only missing maybe $1000 worth of deals.",
+   "beat": 2,
+   "role": "body",
+   "why": "Sets up the small-problem case: a business only missing $1,000 of deals.",
+   "layout": "tight"
+  },
+  {
+   "id": "b03a",
+   "src": "raw/take1.mov",
+   "in": 18.66,
+   "out": 22.7,
+   "text": "then saying to them hey I'm gonna charge you $5 ,000 upfront to set my system",
+   "beat": 3,
+   "role": "body",
+   "why": "The price you'd ask. Stops at '$500 a month' before the rambling 'in terms of to actually keep the system running\u2026'.",
+   "layout": "fill"
+  },
+  {
+   "id": "b03b",
+   "src": "raw/take1.mov",
+   "in": 22.7,
+   "out": 25.097,
+   "text": "and then also $500 a month",
+   "beat": 3,
+   "role": "body",
+   "why": "The price you'd ask. Stops at '$500 a month' before the rambling 'in terms of to actually keep the system running\u2026'.",
+   "layout": "tight"
+  },
+  {
+   "id": "b04a",
+   "src": "raw/take1.mov",
+   "in": 30.2,
+   "out": 31.767,
+   "text": "Then to them, the value's not really there",
+   "beat": 4,
+   "role": "body",
+   "why": "Why that fails: a $1,000 problem with $5,000 upfront. The 4 restarts of 'not actually solving the problem' (36-52s) are cut.",
+   "layout": "fill"
+  },
+  {
+   "id": "b04b",
+   "src": "raw/take1.mov",
+   "in": 31.767,
+   "out": 36.42,
+   "text": "because you're solving a $1 ,000 problem with $5 ,000 uptime and $500 uptime.",
+   "beat": 4,
+   "role": "body",
+   "why": "Why that fails: a $1,000 problem with $5,000 upfront. The 4 restarts of 'not actually solving the problem' (36-52s) are cut.",
+   "layout": "tight"
+  },
+  {
+   "id": "b05a",
+   "src": "raw/take1.mov",
+   "in": 52.54,
+   "out": 57.067,
+   "text": "Now, in terms of if you then took that from an instructional company, and let's say they're missing,",
+   "beat": 5,
+   "role": "body",
+   "why": "Turn: the construction company, 30 missed calls, $100K average deal.",
+   "layout": "fill"
+  },
+  {
+   "id": "b05b",
+   "src": "raw/take1.mov",
+   "in": 57.067,
+   "out": 60.027,
+   "text": "I don't know, 30 calls a month, and on average,",
+   "beat": 5,
+   "role": "body",
+   "why": "Turn: the construction company, 30 missed calls, $100K average deal.",
+   "layout": "tight"
+  },
+  {
+   "id": "b05c",
+   "src": "raw/take1.mov",
+   "in": 60.88,
+   "out": 65.347,
+   "text": "if you ask them, hey, what's the average deal size? The average deal size for them is 100K.",
+   "beat": 5,
+   "role": "body",
+   "why": "Turn: the construction company, 30 missed calls, $100K average deal.",
+   "layout": "fill",
+   "punch": 64.71
+  },
+  {
+   "id": "b06a",
+   "src": "raw/take1.mov",
+   "in": 65.36,
+   "out": 67.693,
+   "text": "And so if you had 30 more people speak to them",
+   "beat": 6,
+   "role": "body",
+   "why": "The maths, part 1: 30 more people speak to them. Stops before 'come in directly with the\u2026' (the last word is not clear on the recording, two transcribers disagree).",
+   "layout": "tight"
+  },
+  {
+   "id": "b07a",
+   "src": "raw/take1.mov",
+   "in": 69.15,
+   "out": 72.267,
+   "text": "and they say, okay, well, we probably maybe close two, three.",
+   "beat": 7,
+   "role": "body",
+   "why": "The maths, part 2: close two or three at 100 grand, $300,000 missed.",
+   "layout": "fill"
+  },
+  {
+   "id": "b07b",
+   "src": "raw/take1.mov",
+   "in": 72.267,
+   "out": 75.8,
+   "text": "Okay, that means that if their average ticket size is 100 grand,",
+   "beat": 7,
+   "role": "body",
+   "why": "The maths, part 2: close two or three at 100 grand, $300,000 missed.",
+   "layout": "fill"
+  },
+  {
+   "id": "b07c",
+   "src": "raw/take1.mov",
+   "in": 75.8,
+   "out": 78.48,
+   "text": "then they're missing truly $300 ,000.",
+   "beat": 7,
+   "role": "body",
+   "why": "The maths, part 2: close two or three at 100 grand, $300,000 missed.",
+   "layout": "tight",
+   "punch": 77.05
+  },
+  {
+   "id": "b07d",
+   "src": "raw/take1.mov",
+   "in": 78.78,
+   "out": 81.38,
+   "text": "for not entering their phone calls at night.",
+   "beat": 7,
+   "role": "body",
+   "why": "The maths, part 2: close two or three at 100 grand, $300,000 missed.",
+   "layout": "fill"
+  },
+  {
+   "id": "b08a",
+   "src": "raw/take1.mov",
+   "in": 87.32,
+   "out": 90.7,
+   "text": "Meaning if you then said to them, hey it's a $5 ,000 upfront",
+   "beat": 8,
+   "role": "body",
+   "why": "Payoff: $5,000 to solve a $200K a month problem. 'It's a fucking no-brainer.' Skips 81-87s, which the close says better.",
+   "layout": "fill"
+  },
+  {
+   "id": "b08b",
+   "src": "raw/take1.mov",
+   "in": 90.7,
+   "out": 94.033,
+   "text": "investment to solve a 200K a month problem.",
+   "beat": 8,
+   "role": "body",
+   "why": "Payoff: $5,000 to solve a $200K a month problem. 'It's a fucking no-brainer.' Skips 81-87s, which the close says better.",
+   "layout": "tight",
+   "punch": 92.35
+  },
+  {
+   "id": "b08c",
+   "src": "raw/take1.mov",
+   "in": 94.56,
+   "out": 96.76,
+   "text": "It's fucking no brand. Why would they not deploy that sort of thing?",
+   "beat": 8,
+   "role": "body",
+   "why": "Payoff: $5,000 to solve a $200K a month problem. 'It's a fucking no-brainer.' Skips 81-87s, which the close says better.",
+   "layout": "fill"
+  },
+  {
+   "id": "b09a",
+   "src": "raw/take1.mov",
+   "in": 128.52,
+   "out": 132.033,
+   "text": "And so that's why if you're able to solve bigger problems to bigger businesses,",
+   "beat": 9,
+   "role": "close",
+   "why": "Close: bigger problems for bigger businesses, charge more.",
+   "layout": "tight"
+  },
+  {
+   "id": "b09b",
+   "src": "raw/take1.mov",
+   "in": 132.033,
+   "out": 138.03,
+   "text": "then at the end of the day you're actually able to charge more for that specific solution.",
+   "beat": 9,
+   "role": "close",
+   "why": "Close: bigger problems for bigger businesses, charge more.",
+   "layout": "fill"
+  }
+ ],
+ "captions": {
+  "hero": [
+   "10x",
+   "no-brainer.",
+   "bigger"
+  ],
+  "fix": {
+   "$5 ,000 uptime": "$5,000 upfront",
+   "$500 uptime.": "$500 upfront.",
+   "$5 ,000": "$5,000",
+   "$1 ,000": "$1,000",
+   "$300 ,000.": "$300,000.",
+   "$200 ,000.": "$200,000.",
+   "$20 ,000": "$20,000",
+   "10 %": "10%",
+   "$1000": "$1,000",
+   "an instructional": "a construction",
+   "entering": "answering",
+   "no brand.": "no-brainer.",
+   "100K.": "$100K.",
+   "200K": "$200K",
+   "some time from the setup of the year.": "this entire thing set up for the year.",
+   "we're only gonna charge me": "you're only gonna charge me",
+   "bills receptionist": "voice receptionist",
+   "set my system": "set up the system",
+   "truly $300 ,000.": "$300,000.",
+   "charge,": "charge",
+   "you a bill to": "to"
+  }
+ },
+ "graphics": [],
+ "sfx": [
+  {
+   "at": 6.6,
+   "name": "click",
+   "why": "punch cut b01c",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "peak_at": 11.733,
+   "name": "riser",
+   "db": -16,
+   "why": "riser crests on the hook->body cut",
+   "event": "turn",
+   "auto": true
+  },
+  {
+   "at": 11.733,
+   "name": "impact-bass-1",
+   "db": -26,
+   "why": "soft hit on the hook->body cut",
+   "event": "turn",
+   "auto": true
+  },
+  {
+   "at": 16.333,
+   "name": "key-press",
+   "why": "punch cut b02b",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "at": 18.406,
+   "name": "whoosh",
+   "why": "big punch-in in b02b",
+   "event": "push",
+   "auto": true
+  },
+  {
+   "at": 22.39,
+   "name": "pop",
+   "why": "'$5,000' lands",
+   "event": "keyword",
+   "auto": true
+  },
+  {
+   "at": 24.367,
+   "name": "click",
+   "why": "punch cut b03b",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "at": 28.333,
+   "name": "key-press",
+   "why": "punch cut b04b",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "at": 30.523,
+   "name": "ping",
+   "why": "'$5,000' lands",
+   "event": "keyword",
+   "auto": true
+  },
+  {
+   "at": 32.043,
+   "name": "ping",
+   "why": "'$500' lands",
+   "event": "keyword",
+   "auto": true
+  },
+  {
+   "at": 37.533,
+   "name": "click",
+   "why": "punch cut b05b",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "at": 44.967,
+   "name": "key-press",
+   "why": "punch cut b06a",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "at": 53.343,
+   "name": "pop",
+   "why": "'100' lands",
+   "event": "keyword",
+   "auto": true
+  },
+  {
+   "at": 55.057,
+   "name": "whoosh-short",
+   "why": "big punch-in in b07c",
+   "event": "push",
+   "auto": true
+  },
+  {
+   "at": 61.01,
+   "name": "pop",
+   "why": "'$5,000' lands",
+   "event": "keyword",
+   "auto": true
+  },
+  {
+   "at": 62.6,
+   "name": "click",
+   "why": "punch cut b08b",
+   "event": "cut",
+   "auto": true
+  },
+  {
+   "at": 64.09,
+   "name": "whoosh",
+   "why": "big punch-in in b08b",
+   "event": "push",
+   "auto": true
+  },
+  {
+   "at": 68.133,
+   "name": "key-press",
+   "why": "punch cut b09a",
+   "event": "cut",
+   "auto": true
+  }
+ ],
+ "music": {
+  "file": "audio/mixkit-close-up-1167.mp3"
+ }
+}
