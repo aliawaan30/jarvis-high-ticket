@@ -186,22 +186,22 @@ What's next?
 > see: Jarvis answers, out loud or under the box.
 > fix: Voice not working? Typing in Message Jarvis works the same.
 
-## Put Jarvis and your HUD on your phone {3 min} optional
+## Put your HUD on your phone {3 min} optional
 
-Both open from your home screen like apps, with no app store needed.
+Once your HUD is published, it opens from your home screen like an app. No app store needed.
 
-1. **iPhone, in Safari:** open your published HUD. Tap Share (the square with the arrow), then Add to Home Screen, then Add. Then open base44.com, sign in, open Personal Agent and pick Jarvis, and add that page the same way.
+1. **Give it the Jarvis icon (once):** download the [Agency HQ icon](https://onboarding.theaiagencybuilder.com/media/icon-512.png). In Base44, open your Agency HQ app's settings and upload it as the app logo, then publish again. Your phone uses the app logo as the home screen icon.
 
-2. **Android, in Chrome:** open each one, tap the three dots menu, then Add to home screen (or Install app), then Add.
+2. **iPhone, in Safari:** open your published HUD. Tap Share (the square with the arrow), then Add to Home Screen, then Add.
 
-3. Open each new icon and sign in once. It remembers you after that.
+3. **Android, in Chrome:** open your published HUD. Tap the three dots menu, then Add to home screen (or Install app), then Add.
 
-Prefer a store app? Base44 has its own app on the [App Store](https://apps.apple.com/app/base44-build-with-ai/id6757432427) and [Google Play](https://play.google.com/store/apps/details?id=com.base44.android).
+4. Open it from the new icon and log in once. It remembers you after that.
 
 [[image:hud-phone.webp|Your HUD on a phone]]
 
-> see: Two icons on your home screen, Agency HQ and Jarvis, each opening straight in.
-> fix: No Add to Home Screen option? On iPhone it only shows in Safari, not in Chrome. Asked to sign in every time? Sign in from inside the icon, not in the browser.
+> see: An Agency HQ icon on your home screen that opens straight into your HUD.
+> fix: No Add to Home Screen option? On iPhone it only shows in Safari, not in Chrome. Old icon showing? Remove it, publish again, and add it once more.
 
 ## Get your check-ins on WhatsApp or Telegram {1 min} optional
 
