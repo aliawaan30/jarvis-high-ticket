@@ -3,7 +3,7 @@ name: playbook-call-to-close
 description: Run after any sales call, call one or call two, or when the member says "here's my call", pastes or uploads a call, asks about a recent call, wants to prepare for call two, or says a deal is a yes. Also helps them set up call recording. Turns call one into a brief, a review, a solution design, a proposal and a demo; prepares call two; after call two logs the outcome, drafts the agreement and moves the deal. Updates the deal in HQ.
 ---
 
-Version: 2026-11-27.9
+Version: 2026-12-01.1
 
 # Playbook: call to close
 
@@ -49,7 +49,7 @@ Objection list: too expensive, need to think, check with partner, tried AI befor
 4. Outcome, one of: yes, follow up booked, no. Ask the member if the transcript does not make it clear.
 5. Yes: draft the service agreement from the saved proposal (build parts, timeline, costs). The parties are the member's agency (agency_name and agency_city from memory, never the member's personal name or home city unless they trade under it) and the client. If agency_name is missing, ask for it first. One page, plain language, for the client's country: deliverables, exclusions, what the client provides and when, milestones with dates, price as deposit on signing and balance at launch, monthly running costs as separate lines, support included and for how long, how either side ends it. Flag anything a lawyer should check. Save it in DealExtra as agreement_link. The member sends it the same day as the yes, with an e-signature (any e-sign tool they use, or a simple signed reply if they have none) and a deposit payment link from their payment provider (for example a Stripe payment link). Ask for the link; never create charges yourself. Never send it yourself.
    Not signed on the call: make sure the proposal link goes to every decision maker the same day, and set follow ups for day 2 and day 5.
-6. Deal update, and the lead's call card becomes the outcome card (see "The call card in the HUD"). Yes: next action "agreement and deposit", stay at proposal sent until the deposit is paid. Only when the member confirms the deposit is paid: stage won, won_date, proposed_price, and the Proposal to accepted. Then offer jarvis-scoping-agent. Follow up: next action and date, the objection in notes. No: stage lost with the reason in their words, and the Proposal to declined.
+6. Deal update, and the lead's call card becomes the outcome card (see "The call card in the HUD"). Yes: next action "agreement and deposit", stay at proposal sent until the deposit is paid. Only when the member confirms the deposit is paid: stage won, won_date, proposed_price, and the Proposal to accepted. Then offer to write the build plan (Module 7: "Write the full build plan for [client]"). Follow up: next action and date, the objection in notes. No: stage lost with the reason in their words, and the Proposal to declined.
 7. Report in one short message: outcome, the review score with the call numbers (always the talk share; flag it if it is far above the guide), what to send today, the review's one change.
 
 ## The call card in the HUD

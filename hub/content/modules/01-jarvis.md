@@ -12,6 +12,10 @@ missions: 1 to 3
 
 This is the foundation. Do it in one sitting, ideally on your onboarding call. After the upgrade, Jarvis leads every step with you.
 
+Three stages: upgrade Jarvis (10 minutes), build your HUD (25 minutes), then connect them (10 minutes).
+
+# Upgrade Jarvis
+
 ## Open your Jarvis {1 min}
 
 Jarvis is your Base44 personal agent. If you already have Jarvis from the free course, use that one. It keeps what it knows about you.
@@ -53,19 +57,6 @@ Jarvis asks only what it needs: your monthly target, sales calls a week, when yo
 > see: Jarvis says "You're on Jarvis 2.0", with your goal, your check-ins and the plan ahead.
 > fix: Not sure on a target? Pick a number you'd be proud of in 90 days. You can change it later.
 
-## Get your check-ins on your phone {1 min} optional
-
-Every working day Jarvis checks in twice: a morning plan and an afternoon progress check.
-
-1. In Jarvis, open Channels.
-
-2. Click Connect next to WhatsApp or Telegram.
-
-3. Scan the code with your phone and send the activation code.
-
-> see: A message from Jarvis arrives on your phone.
-> fix: Prefer not to? Skip this. Check-ins still arrive in your Jarvis chat.
-
 ## Save your update link {1 min}
 
 When we improve a skill, Jarvis can check this link and update itself. Your link is personal. Don't share it.
@@ -78,6 +69,8 @@ Save this as my Jarvis 2.0 update link: {{update_link}}
 
 > see: Jarvis confirms it saved your update link.
 > fix: No link showing above? Refresh this page. Still nothing, press "I'm stuck".
+
+# Build your HUD
 
 ## Ask Jarvis to start your HUD {1 min}
 
@@ -144,14 +137,16 @@ At the end, run the build and fix only genuine build errors, register the workfl
 
 ## Publish your HUD {2 min}
 
-Publishing makes your HUD live. Do it twice, so everything loads.
+Publishing makes your HUD live.
 
-1. Click Publish. When it's done, click Publish again.
+1. Click Publish. When it finishes, click Publish once more, so the server code and the pages go live together.
 
 2. Open your published app and log in.
 
 > see: Your HUD opens: the ring, your missions and Talk to Jarvis.
 > fix: If you only see an error, tell Jarvis. It gives you a one line fix for the builder.
+
+# Connect and go
 
 ## Connect Jarvis and your HUD {5 min}
 
@@ -191,26 +186,41 @@ What's next?
 > see: Jarvis answers, out loud or under the box.
 > fix: Voice not working? Typing in Message Jarvis works the same.
 
-## Put your HUD on your phone {2 min} optional
+## Put Jarvis and your HUD on your phone {3 min} optional
 
-Open your HUD like an app, straight from your home screen.
+Both open from your home screen like apps, with no app store needed.
 
-1. **iPhone:** open your published HUD in Safari. Tap Share (the square with the arrow), then Add to Home Screen, then Add.
+1. **iPhone, in Safari:** open your published HUD. Tap Share (the square with the arrow), then Add to Home Screen, then Add. Then open base44.com, sign in, open Personal Agent and pick Jarvis, and add that page the same way.
 
-2. **Android:** open your published HUD in Chrome. Tap the three dots menu, then Add to home screen (or Install app), then Add.
+2. **Android, in Chrome:** open each one, tap the three dots menu, then Add to home screen (or Install app), then Add.
 
-3. Open it from the new icon and log in once.
+3. Open each new icon and sign in once. It remembers you after that.
 
-[[image:hud-phone.png|Your HUD on a phone]]
+Prefer a store app? Base44 has its own app on the [App Store](https://apps.apple.com/app/base44-build-with-ai/id6757432427) and [Google Play](https://play.google.com/store/apps/details?id=com.base44.android).
 
-> see: A HUD icon on your home screen that opens straight into your HUD.
-> fix: No Add to Home Screen option? On iPhone it only shows in Safari, not in Chrome.
+[[image:hud-phone.webp|Your HUD on a phone]]
+
+> see: Two icons on your home screen, Agency HQ and Jarvis, each opening straight in.
+> fix: No Add to Home Screen option? On iPhone it only shows in Safari, not in Chrome. Asked to sign in every time? Sign in from inside the icon, not in the browser.
+
+## Get your check-ins on WhatsApp or Telegram {1 min} optional
+
+Every working day Jarvis checks in twice: a morning plan and an afternoon progress check.
+
+1. In Jarvis, open Channels.
+
+2. Click Connect next to WhatsApp or Telegram.
+
+3. Scan the code with your phone and send the activation code.
+
+> see: A message from Jarvis arrives on your phone.
+> fix: Prefer not to? Skip this. Check-ins still arrive in your Jarvis chat.
 
 ## See what you've built {1 min} optional
 
 This is your HUD once leads, emails and calls start moving: today's mission, who needs you, your pipeline and Talk to Jarvis.
 
-[[image:hud-desktop.png|Your HUD on a computer]]
+[[image:hud-desktop.webp|Your HUD on a computer]]
 
 > see: Yours fills up like this as you work through Modules 2 to 4.
 > fix: Yours looks empty? That's normal until your first leads arrive in Module 4.
@@ -219,7 +229,7 @@ This is your HUD once leads, emails and calls start moving: today's mission, who
 
 A fast, natural voice for Talk to Jarvis, and Jarvis can phone you. Retell is a separate account that charges by the minute, so check their pricing first.
 
-1. Sign up at dashboard.retellai.com/?ref=blake9a and add a card.
+1. Sign up at [dashboard.retellai.com](https://dashboard.retellai.com/?ref=blake9a) and add a card.
 
 2. In Retell: Settings, API Keys. Copy your key.
 

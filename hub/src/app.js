@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   const cfg = window.HUB_CONFIG || {};
-  const DEMO = !cfg.supabaseUrl || new URLSearchParams(location.search).has('demo');
+  const DEMO = !cfg.supabaseUrl; // local builds only: production always has Supabase set
   const $app = document.getElementById('app');
   let SITE, sb, session, member, progress = {};
   const openStep = {}; // page slug -> step id the student opened
@@ -79,7 +79,9 @@
     </svg>`;
   }
 
-  const supportUrl = () => { const u = SITE && SITE.site.support_url; return u && /^https:\/\//.test(u) && !u.includes('REPLACE') ? u : ''; };
+  const siteUrl = (k) => { const u = SITE && SITE.site[k]; return u && /^https:\/\//.test(u) && !u.includes('REPLACE') ? u : ''; };
+  const supportUrl = () => siteUrl('support_url');
+  const linkBtn = (k, label, cls = 'btn') => siteUrl(k) ? `<a class="${cls}" href="${esc(siteUrl(k))}" target="_blank" rel="noopener">${esc(label)}</a>` : '';
   const supportBtn = (cls = 'btn') => supportUrl() ? `<a class="${cls}" href="${esc(supportUrl())}" target="_blank" rel="noopener">${esc(SITE.site.support_label || 'Talk to tech support')}</a>` : '';
   const packById = (id) => SITE.packs.find((p) => p.id === id);
   const stepKey = (page, step) => `step:${page.slug}:${step.id}`;
@@ -161,6 +163,7 @@
         ${extra.map((p) => item(p, p.slug === 'help' ? '?' : 'W')).join('')}
       </nav>
       ${supportUrl() ? `<div class="help-card"><b>Stuck on a build?</b><span>Book a call with our tech specialist.</span>${supportBtn('btn primary')}</div>` : ''}
+      ${siteUrl('discord_url') ? `<div class="side-links">${linkBtn('discord_url', 'Open your Discord', 'btn ghost')}</div>` : ''}
       <div class="side-foot">${esc(member?.email || '')}${DEMO ? '' : '<br><button data-signout>Sign out</button>'}</div>
     </aside>`;
   }
@@ -178,7 +181,7 @@
           <div class="cta"><button class="btn light" data-path="existing">Yes, I have Jarvis</button><button class="btn ghost" data-path="new">No, I'm new to Jarvis</button></div></div>`
       : `<div class="hero-next"><small>${started ? 'Pick up where you left off' : 'Your first step'}</small>
           <b>${esc(r.step ? r.step.title : r.page.title)}</b><span>${esc(where)}${r.step && r.step.time ? ' · ' + esc(r.step.time) : ''}</span>
-          <div class="cta"><a class="btn light" href="#/${r.page.slug}">${started ? 'Continue' : 'Start now'}</a>${supportBtn('btn ghost')}<button class="btn ghost" data-path="">Change my answer</button></div></div>`;
+          <div class="cta"><a class="btn light" href="#/${r.page.slug}">${started ? 'Continue' : 'Start now'}</a>${started ? '' : linkBtn('booking_url', 'Book your onboarding call', 'btn ghost')}${supportBtn('btn ghost')}<button class="btn ghost" data-path="">Change my answer</button></div></div>`;
 
     let given = false;
     const journey = modules().map((p) => {
@@ -226,12 +229,21 @@
     const facts = [['Time', p.time], ['Ready when', p.gate], ['You get', p.outcome], ['Missions', p.missions]]
       .filter(([, v]) => v && v !== 'none' && v !== 'None.').map(([k, v]) => `<div class="fact"><b>${k}</b><span>${esc(v)}</span></div>`).join('');
 
-    let n = 0;
-    const steps = p.steps.map((s) => {
+    let n = 0, si = -1;
+    const stageCount = p.steps.filter((x) => x.stage).length;
+    const stageOf = []; p.steps.forEach((x, i) => { if (x.stage) si += 1; stageOf[i] = si; }); si = -1;
+    const stageHead = (s, i) => {
+      if (!s.stage) return '';
+      si += 1;
+      const req = p.steps.filter((x, j) => stageOf[j] === si && !x.optional && !isSoon(x));
+      const got = req.filter((x) => progress[stepKey(p, x)]).length;
+      return `<div class="stage-head ${req.length && got === req.length ? 'is-done' : ''}"><small>Stage ${si + 1} of ${stageCount}</small><b>${esc(s.stage)}</b>${req.length ? `<span>${got}/${req.length} done</span>` : ''}</div>`;
+    };
+    const steps = p.steps.map((s, i) => {
       const key = stepKey(p, s), done = !!progress[key], soon = isSoon(s), isOpen = s.id === open, isNext = current && s.id === current.id;
       n += 1;
       const tags = [s.time && !soon ? `<span class="tag">${esc(s.time)}</span>` : '', s.optional ? '<span class="tag">Optional</span>' : '', soon ? '<span class="tag">Coming soon</span>' : '', isNext && !isOpen ? '<span class="tag next">Up next</span>' : ''].join('');
-      return `<section class="step ${done ? 'is-done' : ''} ${isOpen ? 'is-open' : ''} ${isNext ? 'is-next' : ''}" id="${esc(s.id)}">
+      return `${stageHead(s, i)}<section class="step ${done ? 'is-done' : ''} ${isOpen ? 'is-open' : ''} ${isNext ? 'is-next' : ''}" id="${esc(s.id)}">
         <button class="step-head" data-open="${esc(s.id)}" aria-expanded="${isOpen}"><span class="step-n">${done ? '&#10003;' : n}</span><span class="step-title">${esc(s.title)}${tags}</span><span class="chev"></span></button>
         ${isOpen ? `<div class="step-body">${blocks(s.blocks)}</div>
         ${soon || !tracked(p) ? '' : `<div class="step-actions">

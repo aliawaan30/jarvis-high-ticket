@@ -7,7 +7,6 @@
    Storage, records them in pack_versions, and posts an update notice to Discord.
 
 Run locally:  python3 scripts/build_hub.py            (build only)
-              python3 scripts/build_hub.py --sync-downloads   (also refresh course/downloads/jarvis-2)
 """
 from pathlib import Path
 import hashlib, html, json, os, re, shutil, sys, urllib.request, urllib.error, zipfile
@@ -47,12 +46,16 @@ def add_file(z, src, arc):
 
 def build_pack(p):
     PACKS_OUT.mkdir(parents=True, exist_ok=True)
-    if p.get('prebuilt'):
-        src = ROOT / p['prebuilt']
-        if not src.exists():
-            fail(f'prebuilt file missing for {p["id"]}: {src}')
-        out = PACKS_OUT / src.name
-        shutil.copy2(src, out)
+    if p.get('folder'):
+        # An app package kept as plain files (apps/agency-hq), zipped under its folder name.
+        src = ROOT / p['folder']
+        if not src.is_dir():
+            fail(f'package folder missing for {p["id"]}: {src}')
+        out = PACKS_OUT / p['file']
+        with zipfile.ZipFile(out, 'w') as z:
+            for f in sorted(src.rglob('*')):
+                if f.is_file() and not (SKIP & set(f.parts)):
+                    add_file(z, f, src.name + '/' + f.relative_to(src).as_posix())
         version, skills = p['version'], []
     else:
         out = PACKS_OUT / p['file']
@@ -166,13 +169,21 @@ def slug(t):
     return re.sub(r'[^a-z0-9]+', '-', t.lower()).strip('-')[:60]
 
 
+def take_stage(text):
+    """A '# Stage title' line at the end of a block starts a stage at the next step."""
+    m = re.search(r'^# (.+?)\s*$\n*\Z', text, re.M)
+    return (m.group(1), text[:m.start()]) if m else (None, text)
+
+
 def parse_page(path, pack_ids):
     meta, body = front_matter(path.read_text(), path)
     parts = re.split(r'^## ', body, flags=re.M)
+    stage, parts[0] = take_stage(parts[0])
     intro = parse_blocks(parts[0])
     steps, seen = [], set()
     for part in parts[1:]:
         head, _, rest = part.partition('\n')
+        this_stage, (stage, rest) = stage, take_stage(rest)
         m = re.match(r'^(.*?)\s*(?:\{([^}]*)\})?\s*(optional)?\s*$', head.strip())
         title, time, optional = m.group(1), m.group(2) or '', bool(m.group(3))
         sid = slug(title)
@@ -183,7 +194,8 @@ def parse_page(path, pack_ids):
         for b in blocks:
             if b['type'] == 'pack' and b['id'] not in pack_ids:
                 fail(f'{path.name}: unknown pack {b["id"]}')
-        steps.append({'id': sid, 'title': title, 'time': time, 'optional': optional, 'blocks': blocks})
+        steps.append({'id': sid, 'title': title, 'time': time, 'optional': optional, 'blocks': blocks,
+                      **({'stage': this_stage} if this_stage else {})})
     meta['packs'] = [p.strip() for p in meta.get('packs', '').split(',') if p.strip()]
     for p in meta['packs']:
         if p not in pack_ids:
@@ -291,6 +303,11 @@ def upload(packs):
     for p in packs:
         old = current.get(p['id'])
         if old and old['hash'] == p['hash']:
+            if old.get('note') != p['note'] or old.get('title') != p['title']:
+                # Same zip, new wording: refresh the row only, so Jarvis reads the current note.
+                api('PATCH', f'{url}/rest/v1/pack_versions?id=eq.{p["id"]}', key,
+                    body={'note': p['note'], 'title': p['title']})
+                print(f'Updated note for {p["id"]}')
             continue
         path = f'{p["id"]}/{p["version"]}-{p["hash"][:8]}.zip'
         api('POST', f'{url}/storage/v1/object/packs/{path}', key,
@@ -301,7 +318,7 @@ def upload(packs):
                    'path': path, 'file': p['file'], 'note': p['note'], 'module': p['module']}],
             headers={'Prefer': 'resolution=merge-duplicates'})
         print(f'Uploaded {p["id"]} {p["version"]}')
-        if old:
+        if old and old.get('version') != p['version']:
             changed.append(p)
     hook = os.environ.get('DISCORD_WEBHOOK_URL')
     if changed and hook:
@@ -384,12 +401,6 @@ def main():
         (HUB / 'preview.html').write_text(h)
         print('Preview: hub/preview.html')
 
-    if '--sync-downloads' in sys.argv:
-        dl = ROOT / 'course/downloads/jarvis-2'
-        for p in packs:
-            if p['skills']:
-                shutil.copy2(PACKS_OUT / p['file'], dl / p['file'])
-        print('Synced course/downloads/jarvis-2')
 
     if os.environ.get('CONTEXT') == 'production' or '--upload' in sys.argv:
         upload(packs)

@@ -5,7 +5,7 @@ title: Funnels
 short: A landing page that books qualified calls, plus reminders so they show up.
 time: About 30 minutes
 outcome: A live landing page, a short application and a booking page, tested on your phone.
-gate: An approved offer and your calendar connected.
+gate: An approved offer (Module 2).
 packs: funnel
 missions: 6
 ---
@@ -56,7 +56,7 @@ If it doesn't work on a phone, it doesn't work.
 
 3. Tell Jarvis "Done".
 
-> see: Jarvis confirms your test arrived in your HUD. Your drafted emails from Module 4 can now go out.
+> see: Jarvis confirms your test arrived in your HUD. From now on, approved outreach emails can go out (Module 4).
 > fix: If nothing arrived, send Jarvis a screenshot of the page.
 
 ## Confirmation page and reminders {10 min}

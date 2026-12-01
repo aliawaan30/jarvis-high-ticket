@@ -3,6 +3,9 @@
   command = "python3 ../scripts/build_hub.py"
   publish = "dist"
   functions = "functions"
+  # Base directory is hub, so by default Netlify skips commits that only touch skills or the HUD.
+  # Build whenever anything that ships changes. Exit 0 means skip.
+  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ../skills ../apps ../scripts ../course/studio/data ../docs/jarvis-2"
 
 [build.environment]
   PYTHON_VERSION = "3.11"

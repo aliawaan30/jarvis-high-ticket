@@ -19,13 +19,14 @@
           "as": "INSTALL.md"
         }
       ],
-      "note": "Module 1 to 7 naming everywhere, Module 4 opens once your offer is approved, update link support."
+      "note": "Leads, deals and campaigns now go straight into your Agency HQ app. No need to ask Jarvis to send them."
     },
     {
       "id": "hud",
       "module": 1,
       "title": "Agency HQ app (your HUD)",
-      "prebuilt": "course/downloads/jarvis-2/agency-hq-v4.1.0.zip",
+      "folder": "apps/agency-hq",
+      "file": "agency-hq-v4.1.0.zip",
       "version": "4.1.0",
       "note": "Built for the new Base44 app format. Installs in three batches."
     },
@@ -68,7 +69,7 @@
         "jarvis-reply-desk",
         "jarvis-sms"
       ],
-      "note": "Drafts wait until your booking page works, then send through the safety check."
+      "note": "Lead hunter saves every lead straight into your HUD."
     },
     {
       "id": "ads",
@@ -94,7 +95,7 @@
         "jarvis-proposal-builder",
         "jarvis-workflow-demo"
       ],
-      "note": "Call brief, solution design and the one page proposal."
+      "note": "After a win, Jarvis offers the Module 7 build plan."
     },
     {
       "id": "websites",

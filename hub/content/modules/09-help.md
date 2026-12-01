@@ -35,6 +35,19 @@ Update my Jarvis 2.0 skills.
 > see: Jarvis says "Updated" and what's new, in one or two lines.
 > fix: Jarvis can't fetch the update? Download the file from the module page and install it.
 
+## Put this page on your phone {1 min} optional
+
+Open this hub like an app, straight from your home screen.
+
+1. **iPhone:** open this page in Safari. Tap Share, then Add to Home Screen, then Add.
+
+2. **Android:** open this page in Chrome. Tap the three dots menu, then Add to home screen (or Install app).
+
+3. Open it from the new Jarvis 2.0 icon and sign in once.
+
+> see: A Jarvis 2.0 icon on your home screen that opens your progress.
+> fix: Setup itself works best on a computer. Use the phone icon to check your next step and copy prompts.
+
 ## Something's wrong {any time}
 
 1. First, send Jarvis a screenshot. It knows every step and fixes most things itself.

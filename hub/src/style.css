@@ -324,3 +324,13 @@ h1, h2, h3 { font-family: var(--display); }
 
 /* centre the page on wide screens */
 .main { margin: 0 auto; }
+
+.side-links { margin: 10px 8px 0; }
+@media (max-width: 960px) { .side-links { display: none; } }
+.side-links .btn { width: 100%; justify-content: center; }
+.stage-head { display: flex; align-items: baseline; gap: 12px; margin: 26px 4px 10px; }
+.stage-head:first-child { margin-top: 4px; }
+.stage-head small { font: 600 11px/1 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent-deep); }
+.stage-head b { font-family: var(--display); font-size: 20px; letter-spacing: -.01em; }
+.stage-head span { margin-left: auto; font-size: 13px; color: var(--ink-3); }
+.stage-head.is-done span { color: var(--accent-deep); font-weight: 600; }

@@ -16,7 +16,7 @@ Students still update their own Jarvis: they send "Update my Jarvis 2.0 skills" 
 | Path | What |
 | --- | --- |
 | content/packs.json | Which skills go in which zip |
-| content/site.md | Welcome page, booking link, Discord link |
+| content/site.md | Welcome page. booking_url, discord_url and support_url show as buttons once they hold a real https link |
 | content/modules/*.md | One file per page. `## Step title {time} optional`, prompt blocks, `> see:` and `> fix:` notes, `[[pack:id]]`, `[[link:slug]]` |
 | src/ | The site (plain HTML, CSS, JS) |
 | functions/pack.mjs | Signed downloads and the update manifest for Jarvis |
