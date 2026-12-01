@@ -255,6 +255,18 @@
       <div class="nextbar">${prev ? `<a class="btn" href="#/${prev.slug}">Module ${prev.module}</a>` : '<span></span>'}${next ? `<a class="btn primary" href="#/${next.slug}">Next: Module ${next.module}</a>` : ''}</div>`;
   }
 
+  // Preloader (index.html): shown at least 700 ms so it never flashes, then fades out.
+  const preloadStart = Date.now();
+  let preloadGone = false;
+  function hidePreload() {
+    if (preloadGone) return;
+    preloadGone = true;
+    const el = document.getElementById('preload');
+    if (!el) return;
+    setTimeout(() => { el.classList.add('done'); setTimeout(() => el.remove(), 500); }, Math.max(0, 700 - (Date.now() - preloadStart)));
+  }
+  setTimeout(hidePreload, 12000);
+
   function render(keepScroll) {
     document.querySelectorAll('.modal').forEach((m) => m.remove());
     const slug = (location.hash.replace(/^#\/?/, '') || 'welcome').split('/')[0];
@@ -262,6 +274,7 @@
     const y = window.scrollY;
     document.title = (p ? (p.module ? `Module ${p.module}: ${p.title}` : p.title) : 'Start here') + ' | ' + SITE.site.name;
     $app.innerHTML = `<div class="shell">${nav(p ? p.slug : 'welcome')}<main class="main">${p ? page(p) : welcome()}</main></div>`;
+    hidePreload();
     window.scrollTo(0, keepScroll ? y : 0);
   }
   const scrollToStep = (id) => setTimeout(() => {
@@ -349,6 +362,7 @@
       <p class="err" role="alert">${esc(errMsg)}</p>
       <p class="login-foot">Only programme members can sign in. Trouble? Ask in your Discord channel.${DEMO ? ' <a href="#/welcome">Back to the preview</a>' : ''}</p>
     </div></div>`;
+    hidePreload();
     let email = '', cooldown = 0, timer;
     const $ = (q) => $app.querySelector(q);
     const err = (m) => { $('.err').textContent = m; };
@@ -439,5 +453,5 @@
     const { data } = await sb.auth.getSession();
     go(data.session);
   }
-  start().catch(() => { $app.innerHTML = '<p class="loading">Could not load the hub. Refresh the page.</p>'; });
+  start().catch(() => { $app.innerHTML = '<p class="loading">Could not load the hub. Refresh the page.</p>'; hidePreload(); });
 })();

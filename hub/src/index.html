@@ -10,13 +10,52 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Preloader: inline so it paints before style.css and the fonts load. */
+#preload { position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; background:
+  radial-gradient(900px 460px at 12% -180px, rgba(44, 61, 245, .09), transparent 68%),
+  radial-gradient(760px 420px at 92% -60px, rgba(255, 186, 92, .13), transparent 66%), #ffffff;
+  transition: opacity .45s cubic-bezier(.2, .7, .3, 1), visibility .45s; }
+#preload.done { opacity: 0; visibility: hidden; }
+#preload .pl-box { display: grid; justify-items: center; gap: 18px; }
+#preload svg { width: 132px; height: 132px; overflow: visible; filter: drop-shadow(0 18px 30px rgba(7, 26, 58, .28)); }
+#preload .pl-ring-a { transform-origin: 60px 60px; animation: pl-spin 6s linear infinite; }
+#preload .pl-ring-b { transform-origin: 60px 60px; animation: pl-spin 9s linear infinite reverse; }
+#preload .pl-tri { stroke-dasharray: 90; stroke-dashoffset: 90; animation: pl-draw 1.6s cubic-bezier(.2, .7, .3, 1) infinite; }
+#preload .pl-core { transform-origin: 60px 65px; animation: pl-pulse 1.6s ease-in-out infinite; }
+#preload .pl-glow { animation: pl-glow 1.6s ease-in-out infinite; }
+#preload .pl-word { font: 700 15px/1 "Bricolage Grotesque", "Instrument Sans", system-ui, -apple-system, sans-serif; letter-spacing: .32em; color: #15171d; padding-left: .32em; }
+#preload .pl-bar { width: 132px; height: 3px; border-radius: 3px; background: #e6eae8; overflow: hidden; }
+#preload .pl-bar i { display: block; width: 40%; height: 100%; border-radius: 3px; background: linear-gradient(90deg, #32d09f, #8b5cf6); animation: pl-slide 1.2s cubic-bezier(.4, 0, .2, 1) infinite; }
+@keyframes pl-spin { to { transform: rotate(360deg); } }
+@keyframes pl-draw { 0% { stroke-dashoffset: 90; } 55%, 100% { stroke-dashoffset: 0; } }
+@keyframes pl-pulse { 0%, 100% { transform: scale(.82); opacity: .55; } 50% { transform: scale(1); opacity: 1; } }
+@keyframes pl-glow { 0%, 100% { opacity: .25; } 50% { opacity: .8; } }
+@keyframes pl-slide { 0% { transform: translateX(-110%); } 100% { transform: translateX(260%); } }
+@media (prefers-reduced-motion: reduce) { #preload * { animation: none !important; } #preload .pl-tri { stroke-dashoffset: 0; } }
+</style>
 <link rel="stylesheet" href="style.css">
 <script src="config.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js" defer></script>
 <script src="app.js" defer></script>
 </head>
 <body>
-<div id="app"><p class="loading">Loading...</p></div>
+<div id="preload" role="status" aria-label="Loading Jarvis 2.0">
+  <div class="pl-box">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <defs><radialGradient id="pl-g" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#16295a"/><stop offset="1" stop-color="#071a3a"/></radialGradient></defs>
+      <g class="pl-ring-a"><circle cx="60" cy="60" r="56" fill="none" stroke="#52b5ff" stroke-width="2.4" stroke-dasharray="22 10" stroke-linecap="round"/></g>
+      <g class="pl-ring-b"><circle cx="60" cy="60" r="48" fill="none" stroke="#8b5cf6" stroke-opacity=".55" stroke-width="1.4" stroke-dasharray="3 6"/></g>
+      <circle cx="60" cy="60" r="40" fill="url(#pl-g)"/>
+      <circle class="pl-glow" cx="60" cy="60" r="40" fill="none" stroke="#52b5ff" stroke-width="1.2"/>
+      <path class="pl-tri" d="M60 38 L80 74 H40 Z" fill="none" stroke="#f5b13d" stroke-width="4" stroke-linejoin="round"/>
+      <path class="pl-core" d="M60 55 L69 70 H51 Z" fill="#f5b13d"/>
+    </svg>
+    <div class="pl-word">JARVIS 2.0</div>
+    <div class="pl-bar"><i></i></div>
+  </div>
+</div>
+<div id="app"></div>
 <noscript><p class="loading">This page needs JavaScript switched on.</p></noscript>
 <div id="toast" role="status" aria-live="polite"></div>
 </body>
