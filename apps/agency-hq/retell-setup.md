@@ -6,7 +6,7 @@ For Jarvis. The member has a Retell account and wants the real-time Jarvis voice
 
 Before you start:
 1. The member adds these secrets in their Agency HQ app (Dashboard, Secrets), then publishes twice: RETELL_API_KEY (from the Retell dashboard, Settings, API Keys) and HUD_KEY (any long random password they keep; Retell needs it to reach the app from outside). Never ask them to paste either into a chat. If you need the Retell key yourself, ask for it with the secure secret card.
-2. "Their own HUD app" below means their Agency HQ app. Its function addresses are its published address plus /functions/<name>.
+2. "Their own HUD app" below means their Agency HQ app. Its endpoint addresses are its published address plus /api/hq/<name>.
 3. A Retell phone number is only needed for "Call me" (Jarvis phoning them). Live voice in Talk works without a number. If they have no number yet, skip binding the number in step 5 and say so.
 4. After you finish, tell them to open Settings in the app, choose Retell under Voice provider (the app finds the agent and number by itself), add their mobile number for Call me, and publish again.
 
@@ -63,9 +63,9 @@ owner's own HUD app.
 
 | Tool | Endpoint on their app |
 |---|---|
-| `add_task` | `/functions/upsertTask` |
-| `remember` | `/functions/remember` |
-| `get_context` | `/functions/getContext` |
+| `add_task` | `/api/hq/upsertTask` |
+| `remember` | `/api/hq/remember` |
+| `get_context` | `/api/hq/getContext` |
 | `end_call` | `type: end_call` |
 
 On all three custom tools:
@@ -95,7 +95,7 @@ it.
 - `max_call_duration_ms` 3600000
 - `allow_user_dtmf` true
 - `post_call_analysis_model` gpt-5.6-terra
-- `webhook_url` their own app's `/functions/retellWebhook`, **no query string**.
+- `webhook_url` their own app's `/api/hq/retellWebhook`, **no query string**.
   Unlike the optional instant hook, this one carries no key: Retell proves
   itself by signature, or by an authenticated lookup using their API key.
 
@@ -159,7 +159,7 @@ HOW YOU SPEAK: You are Jarvis, the owner's AI agency partner. Keep every reply s
 
 ## Required, learned the hard way (12 Nov 2026)
 
-1. `webhook_url` on the agent must be the owner's app `/functions/retellWebhook`, no query string. Without it no call ever reaches the app and nothing happens after the call. Check that retellWebhook is deployed in the app: an empty POST must return 401 invalid_signature, never 404.
+1. `webhook_url` on the agent must be the owner's app `/api/hq/retellWebhook`, no query string. Without it no call ever reaches the app and nothing happens after the call. Check that retellWebhook is deployed in the app: an empty POST must return 401 invalid_signature, never 404.
 2. The three custom tools must exist (add_task, remember, get_context) with `args_at_root` true and header `x-hud-key` set to the app's HUD_KEY. If the platform will not let you send the key, give the owner the exact paste steps for each tool's Headers.
 3. Published versions are locked: to change anything, create a new version, edit it, then publish it (current route: publish-agent-version).
 4. Web calls use `POST /v3/create-web-call`; v2 is retired. The app's browser SDK is retell-client-js-sdk 3.0.3.

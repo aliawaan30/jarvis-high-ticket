@@ -1,12 +1,17 @@
-# Jarvis 2.0 system pack
+# Jarvis 2.0 high ticket
 
-Start with [START-HERE.md](START-HERE.md). It explains the whole system in two pages, the decisions made, the honest status, and the open items before launch.
+Everything that ships to high ticket students, and the course source behind it.
 
-Then:
+| Path | What |
+| --- | --- |
+| hub/ | The onboarding hub at onboarding.theaiagencybuilder.com (Netlify, base directory hub). See hub/README.md. |
+| skills/ | Every Jarvis 2.0 skill. hub/content/packs.json decides which zip each one ships in. See skills/README.md. |
+| apps/agency-hq/ | The Agency HQ app (the HUD), v4.1.0, as plain files. The build zips it. INSTALL.md and install-prompt.txt explain the install. |
+| course/studio/ | Blake's lesson source and editor. The hub shows these lessons as Training (hub/content/training.json). |
+| docs/jarvis-2/ | INSTALL.md, shipped inside the core pack. |
+| docs/decisions/ | Decisions with their reasons. |
+| scripts/build_hub.py | Builds every pack and the hub. Run locally: python3 scripts/build_hub.py |
 
-1. [skills/README.md](skills/README.md): all 29 skills, the prompt for each, its version and test notes.
-2. [skills/jarvis-2-brain](skills/jarvis-2-brain/SKILL.md) and [skills/jarvis-hq](skills/jarvis-hq/SKILL.md): how Jarvis thinks, and where every piece of data lives.
-3. [apps/agency-hq/INSTALL.md](apps/agency-hq/INSTALL.md): the Agency HQ app (the Jarvis HUD) and how a student installs it.
-4. [previews/](previews/): the redesigned course and the proposal, open in a browser.
+Shipping a change: edit, bump the skill's Version line (or the HUD version in packs.json), update the pack note, push to main. Netlify rebuilds and uploads changed packs.
 
-This pack is a slim snapshot of github.com/aliawaan30/jarvis-high-ticket (main), taken 15 November 2026. Reference videos, test runs, archived skills and earlier status documents stay in GitHub.
+Old research, test runs, reviews, references and the v3 HUD source were moved out of main on 1 Dec 2026. They are kept in the tag archive-2026-12-01 (git checkout archive-2026-12-01).

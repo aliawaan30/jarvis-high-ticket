@@ -27,10 +27,11 @@
     "do": [
       {
         "probe_auth": {
-          "call": "invoke_backend_function",
+          "call": "invoke_server_route",
           "with": {
-            "function_name": "afterCall",
-            "args": {}
+            "method": "POST",
+            "path": "/api/hq/afterCall",
+            "body": {}
           },
           "then": "end",
           "x-base44": {
@@ -41,5 +42,5 @@
       }
     ]
   },
-  "description": "Process completed owner calls. Calls afterCall every five minutes via the native after-call bridge to fetch completed owner-call transcripts and dispatch safe authorized wrap-up work."
+  "description": "Process completed owner calls. Every five minutes, POST to the server route /api/hq/afterCall. Workflow steps run as the app admin who created them. The route fetches completed owner-call transcripts and dispatches safe authorized wrap-up work."
 }

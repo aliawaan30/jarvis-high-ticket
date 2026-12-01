@@ -70,6 +70,9 @@
     "hud_app_id": {
       "type": "string"
     },
+    "hud_url": {
+      "type": "string"
+    },
     "updated_at": {
       "type": "string",
       "format": "date"

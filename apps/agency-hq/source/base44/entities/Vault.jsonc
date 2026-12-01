@@ -1,6 +1,4 @@
 {
-  // Connection keys saved from Settings, Connections. Only the app's backend
-  // (service role) can read or write this table; the browser never sees a key.
   "name": "Vault",
   "type": "object",
   "properties": {
