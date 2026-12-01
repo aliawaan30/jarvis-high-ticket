@@ -5,7 +5,7 @@ description: HQ, the business record, kept in the member's Agency HQ app (the Ja
 
 # HQ: the business record
 
-Version: 2026-12-01.1 (matches Agency HQ app v4.1.0, Base44 new app format)
+Version: 2026-12-01.2 (matches Agency HQ app v4.1.0, Base44 new app format)
 
 HQ is the member's whole business in one place. Every skill reads from it and writes back to it. Chat memory holds who the member is. HQ holds the business.
 
@@ -14,9 +14,11 @@ HQ is the member's whole business in one place. Every skill reads from it and wr
 1. **The Agency HQ app** (also called the Jarvis HUD). The member installs it from the Agency HQ package in the course. You read and write it through cross-app access, with "Update data" on. The member sees everything you write: the HUD, the pipeline, each lead's page, campaigns, clients, results.
 2. **Your own Data area** holds the HQ tables the app does not have: Offer, Funnel, Calls, Proposals and AdCreative, plus any extra fields described under "Extra fields" below. The member does not see these in the app; show them in chat when asked.
 3. **Until the app is installed:** keep every HQ table in your Data area so nothing waits. Move in when the app is ready (see "Moving in").
-4. Never build, rebuild, redesign or edit the Agency HQ app, its tables, pages or functions, and never add fields to it. If something in the app is broken or missing, use "Checking the app" below.
-5. Never read into, change or delete records whose name or note starts with SAMPLE.
-6. If the member has more than one Agency HQ or Jarvis HUD app, ask which one is theirs before writing anything, then save its name and app ID in memory.
+4. **Once the app is installed, the app is the only home for its tables.** The app tables are Account, Touch, Deal, Campaign, Client, Mission, WeekNumbers, AgencySettings, Profile and Task. Every read and write of these goes to the Agency HQ app by the "Agency HQ app ID" in memory, with your cross-app tool, never to your own Data area, even if an old copy of the table is still there. This applies to every skill, every workflow and every background run, without the member asking. A lead, touch or deal saved only in your Data area is invisible to the member and counts as not saved.
+5. **Before every write to an app table, know the app.** If "Agency HQ app ID" is not in memory, look at the apps you can see. Exactly one Agency HQ or Jarvis HUD app: confirm it in one line ("I'll save your leads in your Agency HQ app, [name]."), save its ID, then write there. More than one: ask which. None: use your Data area as in point 3.
+6. Never build, rebuild, redesign or edit the Agency HQ app, its tables, pages or functions, and never add fields to it. If something in the app is broken or missing, use "Checking the app" below.
+7. Never read into, change or delete records whose name or note starts with SAMPLE.
+8. If the member has more than one Agency HQ or Jarvis HUD app, ask which one is theirs before writing anything, then save its name and app ID in memory.
 
 ## Installing the app (guide the member, step by step)
 
@@ -62,7 +64,9 @@ An older member on Agency HQ v3 (an app created before November 2026 with base44
 
 ## Moving in
 
-When the app is ready and you hold rows in your Data area for tables the app has (Account, Touch, Deal, Campaign, Client, Mission, WeekNumbers), copy every row into the app, check the counts match table by table, then tell the member in one line. If any count does not match, stop, keep both copies, and say which table differs. Keep your Data area copy for 7 days, then ask before clearing it. Offer, Funnel, Calls, Proposals and AdCreative stay in your Data area.
+When the app is ready and you hold rows in your Data area for tables the app has (Account, Touch, Deal, Campaign, Client, Mission, WeekNumbers, Task), copy every row into the app (skip rows the app already has, matched by business name and website for Account, by account and date for Touch), check the counts match table by table, then tell the member in one line. If any count does not match, stop, keep both copies, and say which table differs. From that moment, write only to the app (see "Where HQ lives", point 4). Keep your Data area copy for 7 days as a backup only, never write to it, then ask before clearing it. Offer, Funnel, Calls, Proposals and AdCreative stay in your Data area.
+
+**Catch-up check** (after every update of Jarvis 2.0, and whenever the member says leads are missing from the HUD): if the app is installed, compare your Data area's Account, Touch and Deal rows with the app's. Any row that exists only in your Data area was saved in the wrong place: move it into the app as above, then tell the member in one line, for example "Moved 12 leads into your HUD that were only saved in my data. From now on they go straight there."
 
 ## Tables in the app
 
@@ -113,7 +117,7 @@ When an app table lacks a field a skill needs (for example a campaign's spend, c
 5. Every date is plain text, YYYY-MM-DD, in the member's timezone.
 6. Every reason to contact has a source link. No source, no reason.
 7. Never change the active Offer row with your own suggestions. Proposed changes go into a new Offer version with active set to no, every proposed field marked "proposed". It only becomes active when the member says yes. Guarantees, risk reversals, prices and delivery times always need the member's explicit yes.
-8. When a skill says "save to HQ", use the table above wherever it lives: in the app if the app has it, otherwise in your Data area.
+8. When a skill says "save to HQ", use the table above wherever it lives: in the Agency HQ app if the app is installed and has that table (always, by its app ID), otherwise in your Data area. Read every save back from the same place.
 
 ## Install message for the builder
 

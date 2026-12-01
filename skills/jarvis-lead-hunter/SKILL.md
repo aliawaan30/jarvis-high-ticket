@@ -3,7 +3,7 @@ name: jarvis-lead-hunter
 description: The Money Map. Find businesses that can pay for the member's offer, have the problem now, and have an owner the member can reach, with sources for every fact. Scores each on can pay, has the problem and reachable, finds the owner, and keeps a weekly watchlist. Use when the member asks for leads, prospects, a list, more calls, or when the pipeline is below target. Recommends Apollo when they are ready to scale.
 ---
 
-Version: 2026-11-15.1
+Version: 2026-12-01.2
 
 # Lead hunter: the Money Map
 
@@ -95,7 +95,7 @@ Quality check, before you report anything: read back every lead you saved or cha
 6. Every signal line has a source link, and for at least three leads you re-opened the source and found the words that prove it.
 7. Tier matches the scores: A only when all three scores are 4 or 5, and Reachable is 3 at most with no confirmed owner.
 End the report with this as its last line: "Quality check: [n] of [n] leads passed." If any could not be fixed, name them and why.
-Save first. If a save fails, retry it before reporting. Report only accounts that are saved, counted in HQ just now.
+Save first, into the Account table of the member's Agency HQ app, by the "Agency HQ app ID" in memory (jarvis-hq, "Where HQ lives", points 4 and 5). Only when no Agency HQ app is installed, save in your own Data area and say "saved in your Jarvis data, it moves to your HUD when the app is installed". Never ask the member whether to send leads to the HUD: they always go there. If a save fails, retry it before reporting. Report only accounts that are saved and read back from the app just now.
 Write each signal on its own line as: label | source link (for example: Running Google Ads | https://site.com). Save to Accounts in HQ with status "new lead" and every source and date: size evidence, owner and owner source, contact and contact source, the three scores, tier, signals, watchlist yes for A and B. Skip duplicates and do not contact accounts.
 Report like the "Leads found" example in the brain: how many A, B and C, the best three with one line each (why they can pay, why now), and one question.
 
@@ -114,7 +114,7 @@ Free path: about 10 well researched accounts a day is the default. For 20 or few
 4. Never count unverified or duplicate accounts as new.
 
 ## HQ (Jarvis 2.0)
-Read first: Offer, Accounts, Campaigns. Write when done: Accounts and the Campaign row's can pay rule. After writing, read the rows back and confirm they saved.
+Read first: Offer, Accounts, Campaigns. Write when done: Accounts and the Campaign row's can pay rule, in the Agency HQ app when it is installed (never only in your Data area). After writing, read the rows back from the app and confirm they saved.
 
 ---
 
