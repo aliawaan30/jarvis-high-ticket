@@ -25,7 +25,7 @@ Use the AI visibility skill. List the modes you can run, the reference files you
 You should see "checker ready" and:
 
 1. **Free course:** two modes, Snapshot and Coach, and 5 reference files.
-2. **High ticket program:** six modes (Snapshot, Full audit, Foundation Sprint, Monthly Care, Sell, Coach), 15 reference files, and the premium report designer.
+2. **Jarvis 2.0:** six modes (Snapshot, Full audit, Foundation Sprint, Monthly Care, Sell, Coach), 15 reference files, and the premium report designer.
 
 If Jarvis can't find the script or any reference file, send: "Update my Jarvis 2.0 skills" once more, then repeat this step.
 

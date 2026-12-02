@@ -11,10 +11,10 @@ You do not need to be technical. Jarvis does the research, the checks, the writi
 3. **Jarvis is your coach.** Any time you're unsure, ask: "Use the AI visibility skill. Explain [thing] like I'm explaining it to a plumber." Or: "Quiz me on lesson 6."
 4. **Graduation.** Finish the checklist at the end and you're ready to take paying clients.
 
-## Free course and high ticket
+## Free course and Jarvis 2.0
 
 1. **Free course: lessons 1 to 3.** Learn what decides who gets named, set up the skill, and run free Snapshots on real businesses. That's enough to start conversations with owners.
-2. **High ticket program: lessons 4 to 10.** Sell it, deliver it and keep clients: the 30 day setup, Monthly Care that runs on a schedule, client emails, and premium branded reports in your agency's colours.
+2. **Jarvis 2.0: lessons 4 to 10.** Sell it, deliver it and keep clients: the 30 day setup, Monthly Care that runs on a schedule, client emails, and premium branded reports in your agency's colours.
 
 ## The lessons
 

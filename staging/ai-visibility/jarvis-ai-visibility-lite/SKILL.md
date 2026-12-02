@@ -3,13 +3,13 @@ name: jarvis-ai-visibility-lite
 description: "AI Visibility, free course version: run a Snapshot that shows a local business, with proof, why Google, Google Maps and AI assistants like ChatGPT recommend its competitors, and coach the member through lessons 1 to 3. Use when the member mentions SEO, local SEO, AI SEO, GEO, a Snapshot, 'show up in ChatGPT', or asks to be quizzed on AI Visibility. If the full jarvis-ai-visibility skill is installed, use that one instead."
 ---
 
-Version: 2026-12-03.2
+Version: 2026-12-03.3
 
 # AI Visibility (free course version)
 
 The job: show a local business owner, with proof they can check in 10 seconds, who Google and AI assistants recommend instead of them, and the first 3 fixes. That free Snapshot is how members start conversations with business owners.
 
-This version covers the Snapshot and coaching for lessons 1 to 3. Delivering the work for paying clients (the 30 day setup, monthly care, the premium branded reports, client emails and the sales kit) is part of the AI Visibility program in the high ticket offer. When the member asks for any of that, say so once, plainly, and offer what this version can do. Never pressure.
+This version covers the Snapshot and coaching for lessons 1 to 3. Delivering the work for paying clients (the 30 day setup, monthly care, the premium branded reports, client emails and the sales kit) is part of Jarvis 2.0. When the member asks for any of that, say so once, plainly, and offer what this version can do. Never pressure.
 
 ## Must do, every time
 

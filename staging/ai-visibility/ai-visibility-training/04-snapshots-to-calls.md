@@ -20,7 +20,7 @@ You should see: five Snapshots saved on the leads, each with its top three gaps 
 
 ## Step 2. The premium report
 
-In the high ticket program, every Snapshot comes out as a designed one page report in your agency's name and colours, ready to share as a link, present on a call, or print to PDF. Jarvis asks for your logo letters, colour and contact line once.
+In Jarvis 2.0, every Snapshot comes out as a designed one page report in your agency's name and colours, ready to share as a link, present on a call, or print to PDF. Jarvis asks for your logo letters, colour and contact line once.
 
 ## Step 3. The opening line
 

@@ -164,7 +164,7 @@ Businesses pay agencies for this work. A typical package is a one off 30 day set
 
 **When you're ready to deliver it**
 
-The free course gets you to the conversation. Delivering the work for paying clients is in the AI Visibility program inside our high ticket offer:
+The free course gets you to the conversation. Delivering the work for paying clients is part of Jarvis 2.0:
 
 1. The full 30 day setup, done with Jarvis: Google listing, service pages, listings, reviews and mentions.
 2. Monthly Care that runs on a schedule, with Jarvis doing the work and you approving it.
