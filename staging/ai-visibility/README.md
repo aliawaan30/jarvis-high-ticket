@@ -1,4 +1,6 @@
-# AI Visibility (staging, not live)
+# AI Visibility (staging)
+
+Update 2 Dec 2026: the full skill is live as Module 8. It moved to skills/jarvis-ai-visibility, ships in the visibility pack, and lessons 00 to 12 are hub Training (course/studio/data/lessons/m8-*.json). Still staged here: the lite skill, Skool text, test kit, samples and the markdown lesson sources.
 
 Staged on 2 December 2026. Nothing in this folder ships: it sits outside the paths Netlify watches (hub, skills, apps, scripts, course/studio/data, docs/jarvis-2), and the skills are not in hub/content/packs.json.
 

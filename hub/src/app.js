@@ -124,7 +124,7 @@
           const p = packById(b.id);
           const installed = progress['pack:' + p.id];
           const badge = needsUpdate(p) ? `<span class="badge update">Update available</span>` : installed ? `<span class="badge installed">Installed</span>` : '';
-          const skills = p.skills.length ? `${p.skills.length} skills, ` : '';
+          const skills = p.skills.length ? `${p.skills.length} skill${p.skills.length === 1 ? "" : "s"}, ` : '';
           return `<div class="pack"><div class="pack-icon">ZIP</div><div class="pack-info"><b>${esc(p.title)}${badge}</b><small>${skills}version ${esc(p.version)}, ${kb(p.size)}. Don't unzip it.</small></div><button class="btn primary" data-dl="${esc(p.id)}">Download</button></div>`;
         }
         case 'link': {
@@ -201,7 +201,7 @@
         <div class="hero-core">${core(pct)}<div class="core-label"><b>${pct}%</b><span>${t.done} of ${t.total} steps</span></div></div>
       </section>
       ${s.video_url ? video(s.video_url, 'Start here: a quick welcome') : ''}
-      <div class="block-title"><h2>Your journey</h2><span>7 modules to your first client live</span></div>
+      <div class="block-title"><h2>Your journey</h2><span>Modules 1 to 7 get your first client live</span></div>
       <div class="journey">${journey}</div>
       ${s.sections.map((sec) => `<div class="section"><h2>${esc(sec.title)}</h2>${blocks(sec.blocks)}</div>`).join('')}`;
   }

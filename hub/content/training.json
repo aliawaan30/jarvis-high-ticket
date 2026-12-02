@@ -6,5 +6,6 @@
   "outreach": ["m3-the-whole-system-on-one-page", "m3-build-the-account-list", "m3-enrich-it", "m3-cold-calling", "m3-linkedin", "m3-dm-outreach", "m3-email-and-sms", "m3-package-it-all-together"],
   "ads": ["m4-how-ads-actually-work", "m4-the-ad-skills"],
   "sales": ["m6-one-conversation-two-calls", "m6-call-one-find-the-pain", "m6-prescribe-the-solution", "m6-the-proposal-and-demo-generator", "m6-call-two-present-and-close", "m6-objections", "m6-get-your-calls-reviewed"],
-  "fulfilment": ["m7-two-ways-to-deliver", "m7-arbitrage-find-and-vet-developers", "m7-arbitrage-scope-hand-off-keep-the-margin", "m7-self-fulfilment-build-it-with-jarvis", "m7-self-fulfilment-test-it-like-the-client-will", "m7-onboard-hand-over-get-paid", "m7-support-retainer-and-raising-the-price"]
+  "fulfilment": ["m7-two-ways-to-deliver", "m7-arbitrage-find-and-vet-developers", "m7-arbitrage-scope-hand-off-keep-the-margin", "m7-self-fulfilment-build-it-with-jarvis", "m7-self-fulfilment-test-it-like-the-client-will", "m7-onboard-hand-over-get-paid", "m7-support-retainer-and-raising-the-price"],
+  "visibility": ["m8-00-track-overview", "m8-01-why-owners-pay", "m8-02-set-up-the-skill", "m8-03-your-first-snapshot", "m8-04-snapshots-to-calls", "m8-05-kick-off-a-client", "m8-06-fix-the-google-listing", "m8-07-fix-the-website", "m8-08-listings-and-reviews", "m8-09-mentions-and-ai-tracking", "m8-10-monthly-care", "m8-11-rules-sheet", "m8-12-graduation-checklist"]
 }

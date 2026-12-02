@@ -1,6 +1,6 @@
 # Jarvis 2.0 skill index
 
-29 skills, one folder each. Each SKILL.md carries its own Version line, so versions are not repeated here. Install order follows the course: core first, then one module at a time. Every lesson prompt names its skill, so Jarvis loads exactly the skill below. Retired skills (offer discovery, opportunity finder and earlier ones) are listed in docs/jarvis-2/INSTALL.md so upgrades remove them.
+30 skills, one folder each. Each SKILL.md carries its own Version line, so versions are not repeated here. Install order follows the course: core first, then one module at a time. Every lesson prompt names its skill, so Jarvis loads exactly the skill below. Retired skills (offer discovery, opportunity finder and earlier ones) are listed in docs/jarvis-2/INSTALL.md so upgrades remove them.
 
 | Module | Skill | What it does | Student prompt | Tested |
 | --- | --- | --- | --- | --- |
@@ -31,6 +31,7 @@
 | 6 Sales | [jarvis-solution-design](jarvis-solution-design/SKILL.md) | What to build, who builds it, running cost, price check with market band and phase 1 | Use the solution design skill to design the solution for [business]. |  |
 | 6 Sales | [jarvis-proposal-builder](jarvis-proposal-builder/SKILL.md) | One page proposal with a phase 1 option, built as an artifact from a fixed template, plus call two notes | Use the proposal builder skill to write the proposal for [business]. | Local tests; Base44 test next |
 | 6 Sales | [jarvis-workflow-demo](jarvis-workflow-demo/SKILL.md) | Clickable mock up of one job and one exception for call two, as an artifact for Present mode | Use the workflow demo skill to build the demo for [business]. | New; Base44 test next |
+| 8 AI Visibility | [jarvis-ai-visibility](jarvis-ai-visibility/SKILL.md) | Snapshot, Full audit, Foundation Sprint, Monthly Care, Sell and Coach for local AI and Google visibility, with a premium branded report | Use the AI visibility skill to run a Snapshot on [business] in [city]. | Base44 tested: install, checker, Snapshot, AI visibility test. Report artifact, site edits, scheduled Care and Coach not yet |
 | Websites | [jarvis-website-research](jarvis-website-research/SKILL.md) | Researches a client's market, buyers, rules and competitors, then plans every section of the site | Use the website research skill to research my client's website. Ask me what you need first. | Local review; Base44 test next |
 | Websites | [jarvis-brand-guide](jarvis-brand-guide/SKILL.md) | Three brand directions from the research; the member picks one and it becomes the brand guideline | Use the brand guide skill to create three brand directions from my research. | Local review; Base44 test next |
 | Websites | [jarvis-premium-website](jarvis-premium-website/SKILL.md) | Builds, tests and delivers the client's premium site with Higgsfield media, real enquiries, SEO and handover | Use the premium website skill to build a website for my client. Ask me what you need first. | v3 engine tested locally on 5 sites; v4 Base44 test next |

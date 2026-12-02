@@ -19,7 +19,7 @@
           "as": "INSTALL.md"
         }
       ],
-      "note": "Leads, deals and campaigns now go straight into your Agency HQ app. No need to ask Jarvis to send them."
+      "note": "Jarvis now knows Module 8, AI Visibility, and tells you when a new module is ready to install."
     },
     {
       "id": "hud",
@@ -96,6 +96,16 @@
         "jarvis-workflow-demo"
       ],
       "note": "After a win, Jarvis offers the Module 7 build plan."
+    },
+    {
+      "id": "visibility",
+      "module": 8,
+      "title": "Module 8: AI Visibility",
+      "file": "jarvis-skills-module-8-visibility.zip",
+      "skills": [
+        "jarvis-ai-visibility"
+      ],
+      "note": "New: AI Visibility. Free Snapshots for prospects, the 30 day setup, Monthly Care on a schedule and premium branded reports."
     },
     {
       "id": "websites",
