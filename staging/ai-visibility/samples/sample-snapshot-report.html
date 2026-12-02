@@ -1,0 +1,87 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ridgeway Plumbing: AI Visibility Snapshot</title><meta name="robots" content="noindex"><style>
+:root{--brand:#1F6F5C;--on-brand:#FFFFFF;--brand-text:#1F6F5C;--ink:#14213D;--ink-2:#4B5568;--ink-3:#7A8599;
+--line:#E3E7ED;--sunk:#F5F7FA;--track:#E8ECF2;--paper:#fff;--page:#EEF1F5;--good:#0F7B4F;--bad:#B42318;--warn:#B54708}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--page);font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);padding:28px 14px}
+.doc{max-width:880px;margin:0 auto;background:var(--paper);border-radius:14px;padding:40px 46px 30px;box-shadow:0 1px 2px rgba(20,33,61,.06),0 12px 40px rgba(20,33,61,.08)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+.agency{display:flex;align-items:center;gap:10px;font-weight:600}
+.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--brand);color:var(--on-brand);font-size:13px;letter-spacing:.04em}
+.meta{display:flex;flex-direction:column;align-items:flex-end;font-size:12px;color:var(--ink-3)}
+.kind{color:var(--brand-text);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:11px}
+h1{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;font-weight:600;font-size:31px;line-height:1.15;letter-spacing:-.01em;margin:22px 0 8px}
+.lead{font-size:16px;color:var(--ink-2);margin:0 0 18px}.muted{color:var(--ink-3);font-size:13px}
+h3{font-size:11px;text-transform:uppercase;letter-spacing:.09em;color:var(--ink-3);margin:0 0 10px;font-weight:600}
+h4{margin:0 0 3px;font-size:14.5px}
+section{margin-top:20px}
+.scorebox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;align-items:center;background:var(--sunk);border-radius:12px;padding:18px 22px}
+.score{display:flex;align-items:center;gap:16px}.score.mini{justify-content:center}
+.ring-n{font:700 30px/1 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;fill:var(--ink)}
+.ring-d{font-size:10px;fill:var(--ink-3)}
+.band{font-weight:700;font-size:17px;margin:0 0 4px}.band.good{color:var(--good)}.band.mid{color:var(--brand-text)}.band.warn{color:var(--warn)}.band.bad{color:var(--bad)}
+.small{font-size:12px;color:var(--ink-3);margin:0}
+.cat{display:grid;grid-template-columns:118px 1fr 82px;align-items:center;gap:10px;font-size:12.5px;padding:3px 0}
+.bar{height:7px;background:var(--track);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--brand);border-radius:4px}
+.num{text-align:right;font-variant-numeric:tabular-nums;color:var(--ink-2)}.nc{text-align:right;color:var(--ink-3);font-size:11px;white-space:nowrap}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+.ai{border:1px solid var(--line);border-radius:10px;padding:9px 12px;margin-bottom:8px}
+.ai-top{display:flex;justify-content:space-between;align-items:center}
+.eng{font-weight:600;font-size:13px}.q{margin:4px 0 2px;font-size:13px;color:var(--ink-2)}.who{margin:0;font-size:12px;color:var(--ink-3)}
+.pill{font-size:11px;font-weight:600;border-radius:99px;padding:2px 9px}.pill.no{background:#FEECEB;color:var(--bad)}.pill.ok{background:#E3F4EC;color:var(--good)}
+table.comp{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+.comp th{font-size:11px;font-weight:600;color:var(--ink-3);text-align:right;padding:0 0 6px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+.comp th:first-child,.comp td:first-child{text-align:left}
+.comp td{padding:8px 0 8px 10px;border-bottom:1px solid var(--line);text-align:right;color:var(--ink-2)}.comp td:first-child{padding-left:0}
+.comp tr.you td{color:var(--ink);font-weight:600;background:linear-gradient(var(--sunk),var(--sunk))}
+.comp em{font-style:normal;font-size:10px;font-weight:600;color:var(--on-brand);background:var(--brand);border-radius:4px;padding:1px 5px;margin-left:6px;vertical-align:1px}
+.gaps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.gap{display:flex;gap:10px;border-top:3px solid var(--brand);padding-top:10px}
+.gap p{margin:0 0 4px;font-size:12.5px;color:var(--ink-2)}.gap .why{color:var(--ink)}
+.gn{font:600 22px/1 "Iowan Old Style",Georgia,serif;color:var(--brand-text)}
+a{color:var(--brand-text);text-decoration:none;font-weight:600}
+.fixes,.did{margin:0;padding-left:18px}.fixes li,.did li{margin-bottom:5px;color:var(--ink-2)}
+.note{background:var(--sunk);border-radius:12px;padding:14px 16px}.note p{margin:0;color:var(--ink-2);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.kpi{background:var(--sunk);border-radius:12px;padding:12px 14px}
+.kl{margin:0;font-size:11.5px;color:var(--ink-3);font-weight:600}.kv{margin:2px 0;font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.kd{margin:0;font-size:12px;font-weight:600}.kd.up{color:var(--good)}.kd.down{color:var(--bad)}.kd.flat{color:var(--ink-3)}
+.ks{margin:4px 0 0;font-size:10.5px;color:var(--ink-3)}
+.trend{display:flex;align-items:stretch;gap:14px;height:150px;margin-bottom:8px}
+.col{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0}
+.bt{flex:1;width:100%;max-width:56px;display:flex;align-items:flex-end;border-bottom:1px solid var(--line)}
+.bt i{display:block;width:100%;border-radius:5px 5px 0 0}.bt i.old{background:var(--track)}.bt i.cur{background:var(--brand)}
+.bv{font-size:12px;font-weight:600;color:var(--ink-2);font-variant-numeric:tabular-nums}.bl{font-size:11.5px;color:var(--ink-3)}
+footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:22px;padding-top:12px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-3)}
+@media (max-width:720px){.doc{padding:26px 20px}.top{align-items:flex-start}.kind{font-size:10px;white-space:nowrap}h1{font-size:25px}.scorebox,.two{grid-template-columns:1fr}.gaps{grid-template-columns:1fr}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.cat{grid-template-columns:100px 1fr 58px}}
+@media print{
+ @page{size:A4;margin:0}
+ body{padding:0;background:#fff;font-size:12.5px}
+ .doc{max-width:none;width:210mm;height:296mm;overflow:hidden;border-radius:0;box-shadow:none;padding:11mm 14mm 7mm}
+ body{font-size:11.5px}h1{font-size:23px;margin:10px 0 4px}.ring{width:96px;height:96px}
+ .ai .q{font-size:12px}.who{font-size:11px}h3{margin-bottom:7px}.cat{font-size:11.5px}.lead{font-size:13.5px;margin-bottom:10px}
+ section{margin-top:11px}.scorebox{padding:10px 16px;gap:22px}.cat{padding:2px 0}.ai{padding:6px 10px;margin-bottom:5px}
+ .q{margin:2px 0 1px}.comp td{padding:4px 0}.gap p{font-size:11px;margin-bottom:2px}h4{font-size:13px}.gaps{gap:12px}
+ .fixes li,.did li{margin-bottom:3px}.note{padding:10px 14px}.note p{font-size:12px}
+ .kv{font-size:22px}.trend{height:118px}footer{margin-top:10px;padding-top:8px}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style></head><body><main class="doc">
+<header class="top"><div class="agency"><span class="mark">LS</span><span class="aname">Lone Star Visibility</span></div><div class="meta"><span class="kind">AI Visibility Snapshot</span><span>2 December 2026</span></div></header>
+<h1>How Ridgeway Plumbing shows up when Charlotte searches</h1>
+<p class="lead">Customers who ask AI for a plumber in Charlotte are sent to your competitors. <span class="muted">Checked for "water heater replacement in Charlotte".</span></p>
+<section class="scorebox">
+  <div class="score"><svg class="ring" width="118" height="118" viewBox="0 0 118 118" role="img" aria-label="Score 58 out of 100"><circle cx="59.0" cy="59.0" r="54.0" fill="none" stroke="var(--track)" stroke-width="10"/><circle cx="59.0" cy="59.0" r="54.0" fill="none" stroke="var(--brand)" stroke-width="10" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="142.5" transform="rotate(-90 59.0 59.0)"/><text x="50%" y="50%" text-anchor="middle" dy="0.1em" class="ring-n">58</text><text x="50%" y="50%" text-anchor="middle" dy="1.75em" class="ring-d">out of 100</text></svg><div><p class="band warn">Leaking</p><p class="small">Checked 78 of 100 points. The rest needs access to your accounts.</p></div></div>
+  <div class="cats"><div class="cat"><span>Google listing</span><span class="bar"><i style="width:76%"></i></span><span class="num">19/25</span></div><div class="cat"><span>Reviews</span><span class="bar"><i style="width:40%"></i></span><span class="num">8/20</span></div><div class="cat"><span>Website</span><span class="bar"><i style="width:55%"></i></span><span class="num">11/20</span></div><div class="cat"><span>Listings</span><span class="bar"><i style="width:60%"></i></span><span class="num">6/10</span></div><div class="cat"><span>Mentions</span><span class="bar"><i style="width:20%"></i></span><span class="num">2/10</span></div><div class="cat"><span>AI answers</span><span class="bar"><i style="width:0"></i></span><span class="nc">not checked</span></div></div>
+</section>
+<section class="two">
+  <div><h3>What AI assistants answer</h3><div class="ai"><div class="ai-top"><span class="eng">Google AI Mode</span><span class="pill no">Not named</span></div><p class="q">"Who replaces water heaters in Charlotte?"</p><p class="who">Named: Atlas Plumbing, Queen City Rooter, Piedmont Pros</p></div><div class="ai"><div class="ai-top"><span class="eng">Bing AI answer</span><span class="pill no">Not named</span></div><p class="q">"Best emergency plumber in Charlotte tonight"</p><p class="who">Named: Atlas Plumbing, Benjamin Franklin Plumbing</p></div><div class="ai"><div class="ai-top"><span class="eng">Google AI Overview</span><span class="pill ok">Named</span></div><p class="q">"What do people say about Ridgeway Plumbing?"</p></div></div>
+  <div><h3>You and the top of the map</h3>
+    <table class="comp"><thead><tr><th>Business</th><th>Rating</th><th>Reviews</th><th>New, 30 days</th></tr></thead><tbody><tr class=""><td>Atlas Plumbing</td><td>4.8</td><td>412</td><td>9</td></tr><tr class=""><td>Queen City Rooter</td><td>4.9</td><td>287</td><td>6</td></tr><tr class=""><td>Piedmont Pros</td><td>4.7</td><td>198</td><td>4</td></tr><tr class="you"><td>Ridgeway Plumbing <em>you</em></td><td>4.7</td><td>64</td><td>0</td></tr></tbody></table>
+  </div>
+</section>
+<section><h3>The 3 biggest gaps</h3><div class="gaps"><div class="gap"><span class="gn">1</span><div><h4>Reviews have stalled</h4><p>64 Google reviews, newest 7 weeks ago. The top 3 average 299 and get 4 to 9 new ones a month. <a href="https://www.google.com/maps">google.com</a></p><p class="why">Why it matters: AI answers and the map both favour businesses with steady, recent reviews.</p></div></div><div class="gap"><span class="gn">2</span><div><h4>No page for your main service</h4><p>Water heater replacement is listed on one services page. Each competitor above has its own page with prices. <a href="https://ridgewayplumbing.example">ridgewayplumbing.example</a></p><p class="why">Why it matters: Service pages are the top factor for local results and number 2 for AI.</p></div></div><div class="gap"><span class="gn">3</span><div><h4>Missing from the lists AI quotes</h4><p>Google AI Mode cited Expertise.com and a Charlotte Observer best plumbers list. You are on neither. <a href="https://www.expertise.com">expertise.com</a></p><p class="why">Why it matters: These lists are where AI assistants find who to recommend.</p></div></div></div></section>
+<section class="two last">
+  <div><h3>The first 3 fixes</h3><ol class="fixes"><li>Start asking every customer for a review the same day, the right way.</li><li>Build a water heater page with your real prices and recent jobs.</li><li>Get listed on the 3 sites AI assistants cite for Charlotte plumbers.</li></ol></div>
+  <div class="note"><h3>Honest timeline</h3><p>Set-up takes about 30 days. Most businesses see more calls and AI mentions within 2 to 6 months. Nobody can guarantee a position on Google or in AI.</p></div>
+</section>
+<footer><span>Jake Turner, (512) 555 0110, jake@lonestarvisibility.com</span><span>Every point has a source. Ask us for any of them.</span></footer></main></body></html>

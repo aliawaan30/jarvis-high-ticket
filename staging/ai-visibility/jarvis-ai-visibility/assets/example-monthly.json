@@ -1,0 +1,28 @@
+{
+ "type": "monthly",
+ "agency": {"name": "Lone Star Visibility", "logo_text": "LS", "color": "#1F6F5C", "contact": "Jake Turner, (512) 555 0110, jake@lonestarvisibility.com"},
+ "business": {"name": "Ridgeway Plumbing", "city": "Charlotte"},
+ "date": "2 February 2027", "month": "January 2027",
+ "headline": "23 enquiries in January, up from 15. Google's AI now names you for water heaters.",
+ "score": 71, "score_delta": 13,
+ "kpis": [
+  {"label": "Enquiries", "value": "23", "delta": "+8", "good": true, "source": "AI receptionist log"},
+  {"label": "Calls from Google", "value": "61", "delta": "+19", "good": true, "source": "Google listing insights"},
+  {"label": "New reviews", "value": "11", "delta": "+9", "good": true, "source": "Google listing"},
+  {"label": "Rating", "value": "4.8", "delta": "+0.1", "good": true, "source": "Google listing"}
+ ],
+ "ai_trend": [{"month": "Oct", "rate": 0}, {"month": "Nov", "rate": 0}, {"month": "Dec", "rate": 17}, {"month": "Jan", "rate": 33}],
+ "ai_detail": "Named in 4 of 12 runs in January. Engines: ChatGPT, Gemini and Claude, through the Base44 AI visibility test.",
+ "did": [
+  {"text": "Published the water heater replacement page with prices and 3 recent jobs", "url": "https://ridgewayplumbing.example/water-heater-replacement"},
+  {"text": "Listed you on Expertise.com and fixed 2 wrong addresses on directories"},
+  {"text": "Review requests sent after all 31 jobs; every new review answered"},
+  {"text": "4 Google posts and 12 new job photos"}
+ ],
+ "moved": "AI mentions rose because the new service page and the Expertise.com listing gave assistants something to cite. Map calls rose with the review pace. Drain cleaning searches did not move yet; that page is next.",
+ "next": [
+  "Build the drain cleaning page from a 10 minute owner chat.",
+  "Pitch the Charlotte Observer on the frozen pipe story.",
+  "Keep review requests at every job and answer each one."
+ ]
+}

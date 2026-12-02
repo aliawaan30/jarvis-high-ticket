@@ -1,0 +1,130 @@
+{
+ "type": "snapshot",
+ "agency": {
+  "name": "Lone Star Visibility",
+  "logo_text": "LS",
+  "color": "#1F6F5C",
+  "contact": "Jake Turner, (512) 555 0110, jake@lonestarvisibility.com"
+ },
+ "business": {
+  "name": "Ridgeway Plumbing",
+  "city": "Charlotte",
+  "service": "water heater replacement"
+ },
+ "date": "2 December 2026",
+ "score": 58,
+ "checked": 78,
+ "headline": "Customers who ask AI for a plumber in Charlotte are sent to your competitors.",
+ "categories": [
+  {
+   "name": "Google listing",
+   "score": 19,
+   "max": 25
+  },
+  {
+   "name": "Reviews",
+   "score": 8,
+   "max": 20
+  },
+  {
+   "name": "Website",
+   "score": 11,
+   "max": 20
+  },
+  {
+   "name": "Listings",
+   "score": 6,
+   "max": 10
+  },
+  {
+   "name": "Mentions",
+   "score": 2,
+   "max": 10
+  },
+  {
+   "name": "AI answers",
+   "score": null,
+   "max": 10
+  }
+ ],
+ "ai_answers": [
+  {
+   "engine": "Google AI Mode",
+   "prompt": "Who replaces water heaters in Charlotte?",
+   "named": false,
+   "named_list": [
+    "Atlas Plumbing",
+    "Queen City Rooter",
+    "Piedmont Pros"
+   ]
+  },
+  {
+   "engine": "Bing AI answer",
+   "prompt": "Best emergency plumber in Charlotte tonight",
+   "named": false,
+   "named_list": [
+    "Atlas Plumbing",
+    "Benjamin Franklin Plumbing"
+   ]
+  },
+  {
+   "engine": "Google AI Overview",
+   "prompt": "What do people say about Ridgeway Plumbing?",
+   "named": true,
+   "named_list": []
+  }
+ ],
+ "competitors": [
+  {
+   "name": "Atlas Plumbing",
+   "rating": 4.8,
+   "reviews": 412,
+   "last30": 9
+  },
+  {
+   "name": "Queen City Rooter",
+   "rating": 4.9,
+   "reviews": 287,
+   "last30": 6
+  },
+  {
+   "name": "Piedmont Pros",
+   "rating": 4.7,
+   "reviews": 198,
+   "last30": 4
+  },
+  {
+   "name": "Ridgeway Plumbing",
+   "rating": 4.7,
+   "reviews": 64,
+   "last30": 0,
+   "you": true
+  }
+ ],
+ "gaps": [
+  {
+   "title": "Reviews have stalled",
+   "proof": "64 Google reviews, newest 7 weeks ago. The top 3 average 299 and get 4 to 9 new ones a month.",
+   "why": "AI answers and the map both favour businesses with steady, recent reviews.",
+   "source_url": "https://www.google.com/maps"
+  },
+  {
+   "title": "No page for your main service",
+   "proof": "Water heater replacement is listed on one services page. Each competitor above has its own page with prices.",
+   "why": "Service pages are the top factor for local results and number 2 for AI.",
+   "source_url": "https://ridgewayplumbing.example"
+  },
+  {
+   "title": "Missing from the lists AI quotes",
+   "proof": "Google AI Mode cited Expertise.com and a Charlotte Observer best plumbers list. You are on neither.",
+   "why": "These lists are where AI assistants find who to recommend.",
+   "source_url": "https://www.expertise.com"
+  }
+ ],
+ "fixes": [
+  "Start asking every customer for a review the same day, the right way.",
+  "Build a water heater page with your real prices and recent jobs.",
+  "Get listed on the 3 sites AI assistants cite for Charlotte plumbers."
+ ],
+ "timeline": "Set-up takes about 30 days. Most businesses see more calls and AI mentions within 2 to 6 months. Nobody can guarantee a position on Google or in AI."
+}
