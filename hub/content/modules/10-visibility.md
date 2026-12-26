@@ -12,6 +12,8 @@ missions: none
 
 When someone asks Google or ChatGPT for the best plumber in town, a few names come back. Owners pay to be one of them. Jarvis does the research, the checks, the writing and the reports. You make the calls and keep it honest.
 
+Start with step 1 below: install the skill. Every lesson and prompt on this page needs it.
+
 Prices to start with, one location, in USD: Snapshot free, Foundation Sprint 1,500 to 3,000, Monthly Care 500 to 1,500 a month with a 6 month minimum.
 
 # Get started

@@ -19,7 +19,7 @@
           "as": "INSTALL.md"
         }
       ],
-      "note": "Jarvis now knows Module 8, AI Visibility, and tells you when a new module is ready to install."
+      "note": "If a skill is missing, Jarvis now tells you which module it comes with and where to get it."
     },
     {
       "id": "hud",
