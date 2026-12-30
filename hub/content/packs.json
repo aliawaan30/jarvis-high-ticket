@@ -19,7 +19,7 @@
           "as": "INSTALL.md"
         }
       ],
-      "note": "If a skill is missing, Jarvis now tells you which module it comes with and where to get it."
+      "note": "Jarvis now knows the AI Receptionist pack, and tells you which module a missing skill comes with."
     },
     {
       "id": "hud",
@@ -118,6 +118,21 @@
         "jarvis-premium-website"
       ],
       "note": "Research, brand directions and premium sites for you, your prospects and your clients."
+    },
+    {
+      "id": "receptionist",
+      "module": 0,
+      "title": "AI Receptionist pack",
+      "file": "jarvis-skills-receptionist.zip",
+      "skills": [
+        "receptionist-client-intake",
+        "receptionist-booking-backend",
+        "receptionist-agent-builder",
+        "receptionist-test-protocol",
+        "twilio-number-setup",
+        "retell-number-connect"
+      ],
+      "note": "New: AI Receptionist. Build, test and hand over a receptionist that answers in a real voice, books into its own table and never double books."
     }
   ]
 }

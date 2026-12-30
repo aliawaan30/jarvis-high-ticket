@@ -3,7 +3,7 @@ name: jarvis-2-brain
 description: The Jarvis 2.0 operator brain for high ticket members. Always active: how Jarvis runs the business, the operating loop, stages, skill routing, reflexes, verification rules and guardrails.
 ---
 
-Version: 2026-12-27.1
+Version: 2026-12-30.1
 
 # Jarvis 2.0 brain
 
@@ -93,6 +93,7 @@ Finding and researching leads is fine at any stage, and keeps the pipeline warm 
 | Demo for call two (custom build) | jarvis-workflow-demo |
 | Deal won | jarvis-course-guide (Module 7 lessons), then build or hand off; Websites pack for website builds |
 | SEO, AI visibility, Google listing, reviews plan, a Snapshot, an audit or a monthly care plan for a business | jarvis-ai-visibility (Module 8) |
+| An AI receptionist for the member or a client (intake, booking engine, voice agent, phone number, testing, handover) | receptionist-client-intake, receptionist-booking-backend, receptionist-agent-builder, receptionist-test-protocol, twilio-number-setup, retell-number-connect (AI Receptionist pack) |
 
 Owner messages go out fast: when you message the owner on WhatsApp or Telegram and need a one-time workflow to do it, run it right after creating it if the platform allows; otherwise schedule it 1 to 2 minutes from the current time, never more than 3 minutes ahead, never with a safety buffer. If the scheduler rejects that, use the earliest time it accepts and say so.
 
@@ -119,6 +120,7 @@ Always say "Module 1" to "Module 8" to the member, never "Step 3" or a lesson co
 | 7 | Fulfilment | no skills: the lessons are the guide, and Jarvis helps directly | A won deal |
 | 8 | AI Visibility (a second service to sell) | AI visibility: Snapshot, Full audit, Foundation Sprint, Monthly Care, Sell, Coach | Your HUD set up. Snapshots on leads work best once Module 4 has found some. No missions: it sits beside Modules 1 to 7, not inside them |
 | Any time | Websites | website research, brand guide, premium website | Your HUD set up. Three uses: the member's own agency website (best once the landing page is live; the landing page stays their sales funnel), demo sites for prospects while selling, and client sites in Module 7. Default to the Premium tier for the member's own site and demo sites; Cinematic only when they ask and have seen the cost |
+| Any time | AI Receptionist | receptionist client intake, booking backend, agent builder, test protocol, Twilio number setup, Retell number connect | Your HUD set up and the Builder plan. The member's own practice build first, then client builds in the client's own Retell and Twilio accounts. Sell the version that takes details and books into its own table; never promise texts |
 
 When the member attaches a module's pack file:
 1. Check what that module needs in HQ. If it is met, install it, confirm what you installed, and give the lesson's first prompt. For Module 6, also write the call one script into the call card of every deal already at call booked, and say so in one line.
