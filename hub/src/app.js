@@ -160,7 +160,7 @@
         <div class="nav-label">Modules</div>
         ${modules().map((p) => item(p, p.module)).join('')}
         <div class="nav-label">Any time</div>
-        ${extra.map((p) => item(p, p.slug === 'help' ? '?' : 'W')).join('')}
+        ${[...extra.filter((p) => p.slug !== 'help'), ...extra.filter((p) => p.slug === 'help')].map((p) => item(p, ({ help: '?', websites: 'W', receptionist: 'R' })[p.slug] || p.title.charAt(0).toUpperCase())).join('')}
       </nav>
       ${supportUrl() ? `<div class="help-card"><b>Stuck on a build?</b><span>Book a call with our tech specialist.</span>${supportBtn('btn primary')}</div>` : ''}
       ${siteUrl('discord_url') ? `<div class="side-links">${linkBtn('discord_url', 'Open your Discord', 'btn ghost')}</div>` : ''}
